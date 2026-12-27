@@ -1,0 +1,53 @@
+{
+  "cartesian_fp16": {
+    "max_abs_err": 4.055904136965311,
+    "mean_abs_err": 0.5328917889348583,
+    "max_rel_err": 0.04055904136965311,
+    "mean_rel_err": 0.005328917889348583,
+    "max_norm_dev_from_100": 3.6304469316329886,
+    "mean_norm": 100.44913007340162,
+    "max_angle_err_deg": 1.0227925190673923,
+    "mean_angle_err_deg": 0.15666329392190903
+  },
+  "eisenstein_coord_fp16": {
+    "max_abs_err_ab": 0.0,
+    "mean_abs_err_ab": 0.0
+  },
+  "single_vector_cartesian_fp16": {
+    "norms_at_steps": {
+      "1": 100.01945123324762,
+      "10": 100.05797635777219,
+      "5000": 100.06635005866107,
+      "10000": 100.05797635777219
+    },
+    "final_abs_err": 0.09052581621216628,
+    "final_rel_err": 0.0009052581621216628
+  },
+  "cartesian_fp32": {
+    "max_abs_err": 0.000246769848305758,
+    "mean_abs_err": 2.4788737104236366e-05,
+    "max_rel_err": 2.46769848305758e-06,
+    "mean_rel_err": 2.4788737104236364e-07,
+    "max_norm_dev_from_100": 0.00021070731068562054,
+    "mean_norm": 99.99998081484313,
+    "max_angle_err_deg": 8.554396411492944e-05,
+    "mean_angle_err_deg": 7.439276012127499e-06
+  },
+  "eisenstein_coord_fp32": {
+    "max_abs_err_ab": 0.0,
+    "mean_abs_err_ab": 0.0
+  },
+  "single_vector_cartesian_fp32": {
+    "norms_at_steps": {
+      "1": 99.99999886035918,
+      "10": 99.99999886035918,
+      "5000": 99.99999886035918,
+      "10000": 99.99999886035918
+    },
+    "final_abs_err": 0.0,
+    "final_rel_err": 0.0
+  },
+  "eisenstein_exact_int64": {
+    "max_abs_err_ab": 0
+  }
+}

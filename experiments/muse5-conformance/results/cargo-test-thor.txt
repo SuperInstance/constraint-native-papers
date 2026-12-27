@@ -1,0 +1,54 @@
+   Compiling muse5-conformance v0.1.0 (/home/caseydigennaro/muse5-conformance/crate)
+    Finished `release` profile [optimized] target(s) in 0.97s
+     Running unittests src/lib.rs (target/release/build/muse5-conformance/465dc2ed5783c204/out/muse5_conformance-465dc2ed5783c204)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/invariants.rs (target/release/build/muse5-conformance/caa23712111f4e7c/out/invariants-caa23712111f4e7c)
+
+running 7 tests
+test permutohedral_d2 ... FAILED
+test permutohedral_d11 ... FAILED
+test permutohedral_d3 ... FAILED
+test permutohedral_d64 ... FAILED
+test eisenstein_rot60_six_is_identity_and_norm_invariant ... ok
+test rns_homomorphism_below_2_pow_62 ... ok
+test rns_crt_round_trip_and_wrap_boundary ... ok
+
+failures:
+
+---- permutohedral_d2 stdout ----
+
+thread 'permutohedral_d2' (908278) panicked at tests/invariants.rs:194:13:
+assertion `left == right` failed: D=2 sample 0: reconstruction failed at coord 0, x=[1, 22]
+  left: -2
+ right: 0
+
+---- permutohedral_d11 stdout ----
+
+thread 'permutohedral_d11' (908277) panicked at src/permutohedral.rs:71:23:
+index out of bounds: the len is 12 but the index is 18446744073709551615
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- permutohedral_d3 stdout ----
+
+thread 'permutohedral_d3' (908279) panicked at src/permutohedral.rs:71:23:
+index out of bounds: the len is 4 but the index is 18446744073709551615
+
+---- permutohedral_d64 stdout ----
+
+thread 'permutohedral_d64' (908280) panicked at src/permutohedral.rs:79:23:
+index out of bounds: the len is 65 but the index is 65
+
+
+failures:
+    permutohedral_d11
+    permutohedral_d2
+    permutohedral_d3
+    permutohedral_d64
+
+test result: FAILED. 3 passed; 4 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.12s
+
+error: test failed, to rerun pass `--test invariants`

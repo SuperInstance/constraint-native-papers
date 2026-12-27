@@ -1,0 +1,19 @@
+EISENSTEIN samples=200000 rot60^6_identity_failures=0 norm_failures=0
+RNS M=55185783079729031945152039969591845120 log2M=125.375636
+RNS M>2^124: true
+RNS pairs_below_2^62=100000 homomorphism_failures=0 crt_product_roundtrip_failures=0
+RNS probe x-M=-1 reconstructs_to-M=-1
+RNS probe x-M=0 reconstructs_to-M=-55185783079729031945152039969591845120
+RNS probe x-M=1 reconstructs_to-M=-55185783079729031945152039969591845119
+RNS product_probe a=7428713420218135552 b=7428713420218135552 product=55185783079729029405090598799046344704 product_lt_M=true roundtrip_exact=true
+RNS product_probe a=7428713420218135553 b=7428713420218135553 product=55185783079729029419948025639482615809 product_lt_M=true roundtrip_exact=true
+RNS product_probe a=55185783079729031945152039969591845119 b=1 product=55185783079729031945152039969591845119 product_lt_M=true roundtrip_exact=true
+RNS product_probe a=55185783079729031945152039969591845119 b=2 product=110371566159458063890304079939183690238 product_lt_M=false roundtrip_exact=false
+PERM D=2 samples=20000 weight_sum_failures=0 negative_weight_failures=0 reconstruction_failures=1869 panics=17958
+PERM D=2 first_failure: sample 0: reconstruction x=[1, 22] weights=[1, 2, 0]
+PERM D=3 samples=20000 weight_sum_failures=0 negative_weight_failures=0 reconstruction_failures=2332 panics=17610
+PERM D=3 first_failure: sample 0: PANIC in permutohedral_simplex, x=[32, 27, -30]
+PERM D=11 samples=5000 weight_sum_failures=0 negative_weight_failures=0 reconstruction_failures=932 panics=4061
+PERM D=11 first_failure: sample 0: PANIC in permutohedral_simplex, x=[46, -32, 19, 19, 2, 9, 27, -29, 46, 11, -32]
+PERM D=64 samples=500 weight_sum_failures=0 negative_weight_failures=0 reconstruction_failures=183 panics=317
+PERM D=64 first_failure: sample 0: PANIC in permutohedral_simplex, x=[42, -13, -11, -30, -35, 42, 4, -40, 37, 35, -28, 18, -49, 10, 10, 1, -38, 40, 25, -46, -42, -7, -11, -7, 27, 18, 1, -9, -17, -37, -40, -39, -22, -5, 42, 41, -27, -32, -31, 36, 19, -20, 7, 4, 11, 41, 33, 30, -29, -29, 6, 16, -15, -29, 24, -1, -28, -18, 41, -6, 1, 7, 37, 33]

@@ -1,0 +1,9 @@
+seed: ~/workspace/user/muse-seeds-2026-12-27/muse5.md
+82492 /home/hatch/workspace/user/muse-seeds-2026-12-27/muse5.md
+01d661528f04e65e23335976694e859391d592517312620c852837321630f1b8  /home/hatch/workspace/user/muse-seeds-2026-12-27/muse5.md
+3982443d18c7f3d1ae9215290a9bc4aa6f072e03448d39e33e2920b57dfefb66  crate/src/lattice.rs
+c9f4289fbfa8b12ddb140e857f125e137b6b49496abf7b909891da78ec8a1933  crate/src/permutohedral.rs
+3502 crate/src/lattice.rs
+3486 crate/src/permutohedral.rs
+6988 total
+extraction method: slice from '#![no_std]' after each core/src/*.rs heading to 'Use code with caution.'; then removed the leading #![no_std] line from each module (moved to lib.rs). No other changes.

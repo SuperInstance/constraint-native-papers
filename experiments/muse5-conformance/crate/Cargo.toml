@@ -1,0 +1,8 @@
+[package]
+name = "muse5-conformance"
+version = "0.1.0"
+edition = "2021"
+description = "Conformance crate extracted verbatim from the muse5 seed: Eisenstein rot60, Rns128, permutohedral simplex"
+license = "MIT"
+
+[dependencies]
