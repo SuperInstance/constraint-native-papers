@@ -1,0 +1,40 @@
+# ESP32-S3 bring-up on the Thor — 2026-12-27
+
+## Layout (Casey, 2026-12-27 14:04 AKST)
+
+- ESP32-S3-WROOM-1 dev board (dual USB-C, from Casey's photo: middle board of five) plugged into the **Thor** by USB.
+- The **Thor is ~20 ft from the ProArt**, which has the **Arduino Uno Q** plugged in — a ~20 ft baseline between the two edge nodes.
+- The **Orin** is also on the LAN (192.168.0.50). Three-substrate edge geometry: S3-on-Thor ↔ Uno-Q-on-ProArt (~20 ft), Orin on LAN.
+
+## Detection — NOT DETECTED on the Thor (checked twice, 14:05–14:08 AKST)
+
+- `lsusb` and `/sys/bus/usb/devices/*/idVendor`: only the Thor's known devices (Bluetooth 13d3:3586, Realtek USB2/USB3 hubs 0bda:5489/0489, Holtek 04d9:a0be, Toshiba external drive 0480:0901). **No Espressif 303a, no CP210x (10c4), no CH340/CH343 (1a86)** — no ESP32-class device at any USB tier.
+- No `/dev/ttyACM*` or `/dev/ttyUSB*` exists.
+- Kernel log shows no new USB enumeration event.
+
+Interpretation (inference, labelled): the board is not electrically visible to the Thor. Candidate causes, in order: (1) the cable is charge-only (no data lines) — the classic for this symptom; (2) the cable is in the board's native-USB port while its current firmware does not enable USB, and the board's UART-bridge port is the unconnected one — bridge chips enumerate regardless of firmware, native ports do not; (3) the plug went into a hub/dock not connected to the Thor. Next physical step: a known data cable into the board's UART-labelled USB-C port, then re-run detection.
+
+## Toolchain on the Thor — absent
+
+- Present: python3, pip3 only.
+- Absent: esp-idf (`idf.py`), arduino-cli, platformio, esptool. No `~/esp`, no `~/.arduino15`.
+- Needed: `pip install esptool` (minutes, gives chip_id/flash over serial once the board enumerates) and, for CSI work, the esp-idf install (large; single-stream download discipline applies) — or arduino-cli + the esp32 core as the lighter path for hello-world, with esp-idf reserved for the CSI firmware.
+
+## Hello-world — not run
+
+Blocked on detection (above), not on toolchain: esptool alone would suffice for a chip_id + MAC read and a serial heartbeat check once the board appears. No measurements claimed.
+
+## WiFi CSI feasibility — path clear in principle, two conditions
+
+- The ESP32-S3 supports WiFi CSI under esp-idf (`esp_wifi_set_csi` / `esp_wifi_set_csi_config`); the S3 is the right silicon for the csi-snap on-device ladder (paper 08, E1→E3).
+- The Thor's WiFi (wlP1p1s0) is associated to the home AP on **channel 149 (5 GHz, 80 MHz)**. CSI capture happens on the channel the ESP32 is associated/promiscuous on; the ESP32-S3 is 2.4 GHz-only, so **the Thor's 5 GHz association cannot be the CSI traffic source directly**. Workable sources: (a) the ESP joins the same AP's 2.4 GHz band and captures CSI of its own/others' 2.4 GHz traffic; (b) a second ESP32 (Casey has WROOM-32 boards) as a dedicated 2.4 GHz traffic generator — the cleanest controlled source; (c) the Thor's radio is not usable as a 2.4 GHz source while associated at 5 GHz. Verdict: CSI path is clear via (a) or (b); option (b) is the designed experiment (fixed geometry, known packet rate).
+
+## Status summary
+
+| Step | State |
+|---|---|
+| Board detected on Thor | **No** — not on USB |
+| Chip confirmed (esptool chip_id / MAC) | Not possible until detection |
+| Toolchain | Absent — esptool via pip is the first install |
+| Hello-world / heartbeat | Not run — blocked on detection |
+| CSI path | Clear in principle (esp-idf on S3); traffic source = 2.4 GHz (second board preferred) |
