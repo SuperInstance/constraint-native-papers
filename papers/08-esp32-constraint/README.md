@@ -44,6 +44,10 @@ of fixed-rate streaming with the savings argued afterwards.
   before any external claim.
 - `OPEN-QUESTIONS.md` — ranked falsifiable questions, smallest settling
   tests sized for a minimal agent, incl. cross-topic questions.
+- `ON-DEVICE-UNOQ.md` — on-device addendum (2026-12-27): an Arduino
+  Uno Q is now on the ProArt bench; bring-up is partial and NO
+  on-device measurements exist yet — blockers and the queued E1
+  experiments are recorded there honestly.
 
 Near-miss routing: timing doctrine → paper 02; umbrella frame → paper
 01; fleet monitoring → paper 05; minimal-agent bootstrapping → paper 06.
