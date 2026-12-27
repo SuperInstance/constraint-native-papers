@@ -6,6 +6,12 @@
 - The **Thor is ~20 ft from the ProArt**, which has the **Arduino Uno Q** plugged in — a ~20 ft baseline between the two edge nodes.
 - The **Orin** is also on the LAN (192.168.0.50). Three-substrate edge geometry: S3-on-Thor ↔ Uno-Q-on-ProArt (~20 ft), Orin on LAN.
 
+## ROM download-mode attempt — NOT ENUMERATED (2026-12-27 ~14:28–14:33 AKST)
+
+- Photo evidence (Casey, 14:26 AKST): the board's two ports are labelled **USB** and **COM**. The good cord in the **USB** port lights the board's LED; the **COM** port lit nothing.
+- Casey performed the BOOT+RST download-mode sequence at ~14:28 AKST (cable in the USB-labelled port). A Thor-side loop then polled `lsusb` every ~4 s for 2 minutes (plus earlier VM-side polls): **no Espressif 303a:1001, no /dev/ttyACM\*** — the ROM bootloader did not enumerate either. The USB device set was byte-identical to before.
+- Interpretation (inference, labelled): either the sequence did not enter download mode (timing/release order), the board was reset or unplugged before the scan window (the scan connection itself took ~3 min to establish over the saturated pipe), or this clone board's native port/boot strapping differs. Most reliable retry: **hold BOOT, plug the cable in while holding it, release BOOT after ~2 s** — power-on strapping rather than RST timing. esptool chip_id/MAC and any flashing remain blocked on enumeration; no measurements claimed.
+
 ## Detection — NOT DETECTED on the Thor (checked twice, 14:05–14:08 AKST)
 
 - `lsusb` and `/sys/bus/usb/devices/*/idVendor`: only the Thor's known devices (Bluetooth 13d3:3586, Realtek USB2/USB3 hubs 0bda:5489/0489, Holtek 04d9:a0be, Toshiba external drive 0480:0901). **No Espressif 303a, no CP210x (10c4), no CH340/CH343 (1a86)** — no ESP32-class device at any USB tier.
