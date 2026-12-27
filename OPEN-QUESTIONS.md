@@ -270,3 +270,27 @@ monotone in T and invisible to the system's own metrics.
   Formalise both over one constraint model. Kill if no shared
   construction emerges — the two boundary literatures stay separate.
   Touches: 01×03.
+
+## Relam programme — Phase B questions (2026-12-27, relam programme lane)
+
+- R7: Training hysteresis survived on the ProArt (gap −0.594 ± 0.027 at
+  LR 3e-4, tiny transformer) but was killed by variance on the Thor,
+  where the LR ladder's top rung is chaotically stability-edge. With the
+  ladder capped at 1.92e-2 and a denser low end, does the Thor verdict
+  flip to SUPPORTED with the same sign structure? Kill the
+  training-technology branch's tiny-scale claim if the capped re-run
+  still shows |gap| < 2·sd at every matched LR on either substrate.
+  Touches: relam programme Branch 1(a).
+- R8: Substrate numerics as branch selector — near a stability edge,
+  torch-build floating-point differences choose which branch a seed
+  lands on. Can "distance from the stability edge" be measured cheaply
+  enough (e.g. top-rung loss variance across 3 probe seeds) to become a
+  required reported quantity for relam training claims? Kill if the
+  probe's variance does not predict down-arm inheritance failure on a
+  held-out ladder. Touches: relam programme Branch 1(a)(ii).
+- R9: "Reset restores state, not behaviour" now holds on two substrates
+  and two models for the ledger governor. Does it hold for TRAINING
+  checkpoints (Branch 1(b): weights restored, optimiser wiped)? Kill if
+  the wiped-optimiser branch tracks the untouched branch within seed
+  noise at every matched step. Touches: relam programme Branch 1(b),
+  paper 09.
