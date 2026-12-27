@@ -1,0 +1,2 @@
+{"arm": "fp32", "wall_s": 24.63, "init_loss": 4.005172252655029, "final_loss": 1.3504177331924438e-07, "checksum": "dbfa74f928b40c0c"}
+{"arm": "lattice-carry-adam", "wall_s": 41.61, "init_loss": 4.004006674431875, "final_loss": 2.6110261692709568e-05, "refused": 63376892, "applied": 44182397, "refusal_rate": 0.5892, "checksum": "c5f49c25a695a2e6"}
