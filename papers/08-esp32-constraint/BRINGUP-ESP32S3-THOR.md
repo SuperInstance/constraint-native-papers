@@ -38,3 +38,10 @@ Blocked on detection (above), not on toolchain: esptool alone would suffice for 
 | Toolchain | Absent — esptool via pip is the first install |
 | Hello-world / heartbeat | Not run — blocked on detection |
 | CSI path | Clear in principle (esp-idf on S3); traffic source = 2.4 GHz (second board preferred) |
+
+## Re-scan — 2026-12-27 ~14:15 AKST (after Casey adjusted the connection)
+
+- `lsusb`: unchanged device set (Bluetooth 13d3:3586, Realtek hubs 0bda:5489/0489, Holtek 04d9:a0be, Toshiba drive 0480:0901). **Still no Espressif 303a, no CP210x, no CH340-class bridge.**
+- No `/dev/ttyACM*` or `/dev/ttyUSB*`.
+- Kernel log: no new host-side USB attach event in the minutes before the scan (the only USB activity is the Thor's own tegra-xudc device-mode interface at 14:13).
+- Verdict: board still not electrically visible to the Thor after the adjustment. Same candidate causes as the first scan: charge-only cable, cable in the board's native-USB port instead of the UART-bridge port, or an unconnected hub in between. esptool chip_id/MAC remains blocked on enumeration.
