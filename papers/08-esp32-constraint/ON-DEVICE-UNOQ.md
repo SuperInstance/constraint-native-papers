@@ -61,3 +61,23 @@ its own client's `kill-server`. Full detail in the bring-up record.
   energy basics if instrumentation allows.
 
 Each will be reported measured-vs-sim side by side, negatives kept.
+
+## Update — replacement cord retry, 2026-12-27 ~13:19 AKST
+
+Casey swapped the USB cord; the board was re-attached (GlideX grab
+cleared by its own kill-server, as recorded) and re-tested.
+
+- **Enumeration is now clean:** single attach, cdc_acm bind, no
+  disconnect/brownout cycling in dmesg. The cord was plausibly part
+  of the problem.
+- **adb is still `offline`** — persistent across an adb-server
+  restart, a 45 s boot wait, and `adb reconnect offline`. Serial
+  remains silent (0 bytes in an 8 s listen).
+- Revised reading: clean enumeration with zero brownout resets
+  weakens the under-power theory. Prime suspect is now the board's
+  Debian userspace/adbd never completing first-boot provisioning;
+  next step is the Arduino App Lab first-run on the Windows desktop.
+- The arduino:zephyr core download continues (~21% of the 97 MB
+  toolchain, ETA ~46 min at check time); the MCU route may open
+  independently of the Linux side once it lands.
+- Still no on-device measurements. E1a–E1c remain queued, unchanged.
