@@ -1,0 +1,103 @@
+== bursty
+  fixed          mse=0.1139±0.0164 stale=0.024 worst=44 used=200 jlat=23.3
+  snap           mse=0.0169±0.0024 stale=0.004 worst=16 used=22 jlat=10.2
+  snap_deadline  mse=0.0111±0.0014 stale=0.003 worst=13 used=78 jlat=2.0
+  snap_level     mse=0.0169±0.0024 stale=0.004 worst=16 used=22 jlat=10.2
+  snap_paced     mse=0.0111±0.0014 stale=0.003 worst=13 used=78 jlat=2.0
+  adaptive       mse=0.5397±0.0685 stale=0.125 worst=254 used=45 jlat=141.3
+  adaptive_aimd  mse=0.2112±0.0342 stale=0.046 worst=86 used=112 jlat=45.0
+  oracle_snap    mse=0.0072±0.0020 stale=0.001 worst=14 used=22 jlat=8.2
+== uniform
+  fixed          mse=0.0276±0.0003 stale=0.005 worst=2 used=200 jlat=None
+  snap           mse=0.0408±0.0004 stale=0.011 worst=11 used=144 jlat=None
+  snap_deadline  mse=0.0402±0.0004 stale=0.005 worst=6 used=144 jlat=None
+  snap_level     mse=0.0408±0.0004 stale=0.011 worst=11 used=144 jlat=None
+  snap_paced     mse=0.0402±0.0004 stale=0.005 worst=6 used=144 jlat=None
+  adaptive       mse=0.2633±0.0237 stale=0.038 worst=44 used=137 jlat=None
+  adaptive_aimd  mse=0.0334±0.0028 stale=0.005 worst=2 used=194 jlat=None
+  oracle_snap    mse=0.0383±0.0002 stale=0.012 worst=12 used=152 jlat=None
+== smooth
+  fixed          mse=0.0114±0.0001 stale=0.003 worst=15 used=200 jlat=None
+  snap           mse=0.0336±0.0006 stale=0.006 worst=24 used=66 jlat=None
+  snap_deadline  mse=0.0298±0.0003 stale=0.009 worst=33 used=99 jlat=None
+  snap_level     mse=0.0336±0.0006 stale=0.006 worst=24 used=66 jlat=None
+  snap_paced     mse=0.0298±0.0003 stale=0.009 worst=33 used=99 jlat=None
+  adaptive       mse=0.2437±0.0106 stale=0.073 worst=213 used=62 jlat=None
+  adaptive_aimd  mse=0.0216±0.0004 stale=0.005 worst=23 used=154 jlat=None
+  oracle_snap    mse=0.0329±0.0005 stale=0.006 worst=23 used=68 jlat=None
+== chirp
+  fixed          mse=0.1276±0.0002 stale=0.062 worst=40 used=200 jlat=None
+  snap           mse=0.1257±0.0164 stale=0.047 worst=120 used=200 jlat=None
+  snap_deadline  mse=0.1980±0.0268 stale=0.066 worst=124 used=200 jlat=None
+  snap_level     mse=0.1291±0.0169 stale=0.047 worst=119 used=200 jlat=None
+  snap_paced     mse=0.1980±0.0268 stale=0.066 worst=124 used=200 jlat=None
+  adaptive       mse=0.7072±0.0746 stale=0.168 worst=174 used=154 jlat=None
+  adaptive_aimd  mse=0.5075±0.0746 stale=0.172 worst=167 used=200 jlat=None
+  oracle_snap    mse=0.1719±0.0206 stale=0.058 worst=123 used=200 jlat=None
+== miss30
+  fixed          mse=0.1139±0.0164 stale=0.024 worst=44 used=200 jlat=23.3
+  snap           mse=0.6991±0.2183 stale=0.159 worst=819 used=16 jlat=177.3
+  snap_deadline  mse=0.1181±0.0326 stale=0.026 worst=104 used=75 jlat=22.2
+  snap_level     mse=0.0576±0.0128 stale=0.013 worst=50 used=21 jlat=33.7
+  snap_paced     mse=0.1181±0.0326 stale=0.026 worst=104 used=75 jlat=22.2
+  adaptive       mse=0.5397±0.0685 stale=0.125 worst=254 used=45 jlat=141.3
+  adaptive_aimd  mse=0.2112±0.0342 stale=0.046 worst=86 used=112 jlat=45.0
+  oracle_snap    mse=0.0072±0.0020 stale=0.001 worst=14 used=22 jlat=8.2
+== miss70
+  fixed          mse=0.1139±0.0164 stale=0.024 worst=44 used=200 jlat=23.3
+  snap           mse=1.4226±0.3077 stale=0.328 worst=1468 used=7 jlat=955.6
+  snap_deadline  mse=0.2373±0.0351 stale=0.053 worst=126 used=70 jlat=53.0
+  snap_level     mse=0.2394±0.0454 stale=0.050 worst=160 used=19 jlat=93.6
+  snap_paced     mse=0.2373±0.0351 stale=0.053 worst=126 used=70 jlat=53.0
+  adaptive       mse=0.5397±0.0685 stale=0.125 worst=254 used=45 jlat=141.3
+  adaptive_aimd  mse=0.2112±0.0342 stale=0.046 worst=86 used=112 jlat=45.0
+  oracle_snap    mse=0.0072±0.0020 stale=0.001 worst=14 used=22 jlat=8.2
+== cuts_dead_tell
+  fixed          mse=0.1139±0.0164 stale=0.024 worst=44 used=200 jlat=23.3
+  snap           mse=2.4291±0.6769 stale=0.441 worst=1840 used=1 jlat=5108.1
+  snap_deadline  mse=0.3157±0.0487 stale=0.069 worst=131 used=67 jlat=71.3
+  snap_level     mse=2.4291±0.6769 stale=0.441 worst=1840 used=1 jlat=5108.1
+  snap_paced     mse=0.3157±0.0487 stale=0.069 worst=131 used=67 jlat=71.3
+  adaptive       mse=0.5397±0.0685 stale=0.125 worst=254 used=45 jlat=141.3
+  adaptive_aimd  mse=0.2112±0.0342 stale=0.046 worst=86 used=112 jlat=45.0
+  oracle_snap    mse=0.0072±0.0020 stale=0.001 worst=14 used=22 jlat=8.2
+== false_tells
+  fixed          mse=0.1139±0.0164 stale=0.024 worst=44 used=200 jlat=23.3
+  snap           mse=0.0143±0.0018 stale=0.004 worst=18 used=41 jlat=4.0
+  snap_deadline  mse=0.0111±0.0014 stale=0.003 worst=15 used=88 jlat=2.0
+  snap_level     mse=0.0143±0.0018 stale=0.004 worst=18 used=41 jlat=4.0
+  snap_paced     mse=0.0111±0.0014 stale=0.003 worst=15 used=88 jlat=2.0
+  adaptive       mse=0.5397±0.0685 stale=0.125 worst=254 used=45 jlat=141.3
+  adaptive_aimd  mse=0.2112±0.0342 stale=0.046 worst=86 used=112 jlat=45.0
+  oracle_snap    mse=0.0072±0.0020 stale=0.001 worst=14 used=22 jlat=8.2
+abl deadline_sweep {'deadline': 75}: mse=0.0103 stale=0.003 used=144
+abl deadline_sweep {'deadline': 150}: mse=0.0111 stale=0.003 used=78
+abl deadline_sweep {'deadline': 300}: mse=0.0121 stale=0.004 used=46
+abl deadline_sweep {'deadline': 600}: mse=0.0140 stale=0.005 used=30
+abl delta_sweep {'delta': 0.15}: mse=0.0101 stale=0.002 used=25
+abl delta_sweep {'delta': 0.25}: mse=0.0126 stale=0.003 used=24
+abl delta_sweep {'delta': 0.35}: mse=0.0169 stale=0.004 used=22
+abl delta_sweep {'delta': 0.6}: mse=0.0467 stale=0.034 used=19
+abl delta_sweep {'delta': 1.0}: mse=0.1596 stale=0.083 used=14
+abl latency_sweep {'lat': 0}: mse=0.0072 stale=0.001 used=22
+abl latency_sweep {'lat': 2}: mse=0.0169 stale=0.004 used=22
+abl latency_sweep {'lat': 10}: mse=0.0557 stale=0.012 used=22
+abl latency_sweep {'lat': 30}: mse=0.1421 stale=0.031 used=22
+abl miss_sweep {'p_miss': 0}: mse=0.0169 stale=0.004 used=22
+abl miss_sweep {'p_miss': 0.1}: mse=0.2012 stale=0.063 used=20
+abl miss_sweep {'p_miss': 0.3}: mse=0.6991 stale=0.159 used=16
+abl miss_sweep {'p_miss': 0.5}: mse=1.1740 stale=0.247 used=12
+abl miss_sweep {'p_miss': 0.7}: mse=1.4226 stale=0.328 used=7
+abl miss_sweep {'p_miss': 0.9}: mse=1.8979 stale=0.399 used=3
+abl miss_sweep {'p_miss': 1.0}: mse=2.4291 stale=0.441 used=1
+budget bursty N=25: fixed mse=0.7320 used=25 snap mse=0.1143 used=21 snap_deadline mse=1.1735 used=25 snap_paced mse=0.5763 used=25 snap_level mse=0.1143 used=21
+budget bursty N=50: fixed mse=0.3970 used=50 snap mse=0.0169 used=22 snap_deadline mse=0.8421 used=50 snap_paced mse=0.0344 used=50 snap_level mse=0.0169 used=22
+budget bursty N=100: fixed mse=0.2278 used=100 snap mse=0.0169 used=22 snap_deadline mse=0.0111 used=78 snap_paced mse=0.0111 used=78 snap_level mse=0.0169 used=22
+budget bursty N=200: fixed mse=0.1139 used=200 snap mse=0.0169 used=22 snap_deadline mse=0.0111 used=78 snap_paced mse=0.0111 used=78 snap_level mse=0.0169 used=22
+budget bursty N=400: fixed mse=0.0574 used=400 snap mse=0.0169 used=22 snap_deadline mse=0.0111 used=78 snap_paced mse=0.0111 used=78 snap_level mse=0.0169 used=22
+budget uniform N=25: fixed mse=1.1544 used=25 snap mse=1.0454 used=25 snap_deadline mse=1.0730 used=25 snap_paced mse=1.0507 used=25 snap_level mse=1.0454 used=25
+budget uniform N=50: fixed mse=0.3845 used=50 snap mse=1.0773 used=50 snap_deadline mse=1.1179 used=50 snap_paced mse=1.1179 used=50 snap_level mse=1.0773 used=50
+budget uniform N=100: fixed mse=0.1083 used=100 snap mse=0.5045 used=100 snap_deadline mse=0.4839 used=100 snap_paced mse=0.4839 used=100 snap_level mse=0.5045 used=100
+budget uniform N=200: fixed mse=0.0276 used=200 snap mse=0.0408 used=144 snap_deadline mse=0.0402 used=144 snap_paced mse=0.0402 used=144 snap_level mse=0.0408 used=144
+budget uniform N=400: fixed mse=0.0069 used=400 snap mse=0.0408 used=144 snap_deadline mse=0.0402 used=144 snap_paced mse=0.0402 used=144 snap_level mse=0.0408 used=144
+wrote results.json

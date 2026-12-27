@@ -1,0 +1,10 @@
+2026-12-27 review seats attempted:
+- ProArt claude -p: "You've hit your weekly limit, resets Jan 1 2027" (no review)
+- ProArt zcode (GLM): ProviderBusinessError 1113 insufficient balance (no review)
+- Substituted: ProArt ollama qwen2.5-coder:7b (review-3), cf-ask llama-3.3-70b
+  via fleet-brain Worker (review-2), thor-ask qwen3-coder (review-1)
+- thor-ask qwen3-coder: timed out at 280 s, empty output (Thor contended 97-98%)
+- Substituted review-1: ProArt ollama gemma2:2b. Delivered reviews are from
+  3 distinct models: gemma2:2b, llama-3.3-70b (cf-ask), qwen2.5-coder:7b.
+  All are small/local-class reviewers; a frontier-model round is still owed
+  (claude weekly limit resets Jan 1; zcode balance exhausted).

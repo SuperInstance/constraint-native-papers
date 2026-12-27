@@ -1,0 +1,4 @@
+domain,lambda,p_viol_rate,c_viol_rate,p_payoff,c_payoff,p_adj,c_adj,c_refusals
+allocation,100.0,0.725,0.0,55.9924,55.9918,55.9305,55.9918,18.93
+trajectory,1.0,1.0,0.0,-0.8151,-0.8669,-0.9863,-0.8669,37.34
+decision,1.5,0.665,0.0,197.591,179.7241,162.3142,179.7241,40.74
