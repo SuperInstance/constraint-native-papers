@@ -47,13 +47,20 @@ init (`q2_common.py`). lr 3e-3, β (0.9, 0.999), 10,000 steps, batch 8.
 
 ## Result 1 — H1 confirmed at block scale: bit-identity
 
-Lattice final-weight checksum identical on all three devices:
+Lattice final-weight checksum identical on all five devices:
 
 | device | arch | checksum | wall | final loss |
 |---|---|---|---|---|
 | Thor | ARM (aarch64) | `c5f49c25a695a2e6` | 41.6 s | 2.6110261692709568e-05 |
 | Oracle | ARM (Ampere) | `c5f49c25a695a2e6` | 83.2 s | 2.6110261692709568e-05 |
 | VM | x86-64 | `c5f49c25a695a2e6` | 143.3 s | 2.6110261692709568e-05 |
+| ProArt | x86-64 (WSL) | `c5f49c25a695a2e6` | 38.0 s | 2.6110261692709568e-05 |
+| Orin Nano | ARM (Cortex-A78AE) | `c5f49c25a695a2e6` | 92.0 s | 2.6110261692709568e-05 |
+
+The Orin row was added 2026-12-27 (third-substrate run): the full
+10,000-step standard config on the Orin's Cortex-A78AE cores
+(`experiments/q2_lattice_orin.json`), checksum and refusal counts
+identical to the other four devices.
 
 Refusal counts also identical (63,376,892 refused / 44,182,397
 applied). The fp32 arm is **not** bit-identical across devices (VM
