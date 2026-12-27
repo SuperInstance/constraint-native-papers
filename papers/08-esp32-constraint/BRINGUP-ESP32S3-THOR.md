@@ -45,3 +45,10 @@ Blocked on detection (above), not on toolchain: esptool alone would suffice for 
 - No `/dev/ttyACM*` or `/dev/ttyUSB*`.
 - Kernel log: no new host-side USB attach event in the minutes before the scan (the only USB activity is the Thor's own tegra-xudc device-mode interface at 14:13).
 - Verdict: board still not electrically visible to the Thor after the adjustment. Same candidate causes as the first scan: charge-only cable, cable in the board's native-USB port instead of the UART-bridge port, or an unconnected hub in between. esptool chip_id/MAC remains blocked on enumeration.
+
+## Re-scan — 2026-12-27 ~14:20 AKST (known-good Uno Q cord, power LED lit)
+
+- Casey reconnected the S3 with the known-good cord previously used for the Uno Q; his photo (14:19 AKST) shows the board's **red power LED lit** — the board has power.
+- `lsusb` on the Thor: **unchanged** (Bluetooth 13d3:3586, Realtek hubs 0bda:5489/0489, Holtek 04d9:a0be, Toshiba 0480:0901). No Espressif 303a, no CP210x/CH340/CH343 bridge.
+- No `/dev/ttyACM*` or `/dev/ttyUSB*`; no new host-side USB attach event in dmesg (only the Thor's own tegra-xudc device-mode activity at 14:13).
+- Verdict: **power is reaching the board but no data is enumerating.** With a known data-capable cord, the prime suspect is now the **board's native-USB port**: this board has two USB-C ports — one routes to the USB-UART bridge (enumerates with stock firmware), the other to the S3's native USB pins (invisible to the host until firmware enables USB). Next step: move the cord to the port silkscreened **UART** and re-scan.
