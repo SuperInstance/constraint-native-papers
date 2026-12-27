@@ -34,9 +34,11 @@ it touches.
 | 05 anytime-valid fleets | 11 | Calibrated-budget comparison still open | proof-carrying alerts 04×05; joint budget frontier 01×02×05 |
 | 06 greenhorn | 12 | Does selector ranking survive external authorship? | recipe-of-recipes; e-process pricing disclosure failure |
 | 07 freecps GPU | 11 | Does I4′ hold in the Rust simulate path? | wrong-exponent audit 01–06; removable Haar rotations |
+| 09 exact training | 6 | Does refusal rate predict the generalization gap? | greenhorn-verified runs 06×09; ESP32 micro-training 07×09 |
 | 08 esp32 constraint (seed, 2026-12-27) | 10 | Does the preliminary byte saving survive a proper rerun? | watcher power in milliamps 02×08; ledger vs 80 B MTU 04×08; refusals on a silent node 01×05×08 |
+| 10 seeded logic (seed, 2026-12-27) | 7 | Does geometric distance predict behavioural distance better than parameter distance on a real seed family? | covering 01×10; picker transfer 09×10; arc-as-law 06×08×10 |
 
-**Iteration 1 total: 75 ranked falsifiable questions**, each with a
+**Iteration 1 total: 75 ranked falsifiable questions** (+6 from paper 09 seed, 2026-12-27), each with a
 smallest settling test sized for a minimal agent. Cross-topic questions
 count double in re-ranking. Settled/refuted entries stay listed with
 their result — a falsified claim is a result, not a deletion.
@@ -241,3 +243,30 @@ monotone in T and invisible to the system's own metrics.
   memory-wipe (k=20) control; kill the claim if wiping erases <70%
   of the advantage. Touches: 06×all. (Negative-space: applies to
   every other W-question's memory arm.)
+
+## Relam-boundary questions (2026-12-27, RELAM-BOUNDARIES lane)
+
+- R1: Is hysteresis general? Paired up/down soundings on 10 live
+  constraints, 14 days. Kill the direction programme if median band
+  <2% of declared on 9/10, or band width adds <0.05 AUC over refusal
+  count for predicting 72h workarounds. Touches: 01×02.
+- R2: What is the sounding back-action bound? Probes must not actuate;
+  measure drift induced per probe class. Kill a probe design if its
+  own back-action exceeds 10% of the band it reports. Touches: 02.
+- R3: Does boundary rotation exist in the wild? Monument-mesh resurvey
+  on one class, 4 weekly surveys. Kill if displacement never exceeds
+  bootstrap noise, or rotation component is always <10% of translation.
+  Touches: 01×06.
+- R4: Is there a succession index threshold that predicts incidents?
+  Native-vs-foreign differential, 50 tasks × 3 classes, quarterly.
+  Kill the controlled-burn programme if post-burn drift is not ≥20%
+  lower over 30 days at equal task success. Touches: 05×06.
+- R5: Census vs counter — which finds undeclared leakage first?
+  Green-lane seizure census (3% random inspection of the waved-through)
+  vs the passive undeclared-failure counter, same lane, 14 days.
+  Kill the loser as primary instrument; keep as cross-check. Touches: 05.
+- R6: Is a RelAM exploitation witness (ACES, arXiv:2612.26905) the same
+  object as a hysteresis sign-crossing, seen from the other side?
+  Formalise both over one constraint model. Kill if no shared
+  construction emerges — the two boundary literatures stay separate.
+  Touches: 01×03.

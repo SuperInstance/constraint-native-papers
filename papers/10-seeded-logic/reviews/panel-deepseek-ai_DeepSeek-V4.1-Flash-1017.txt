@@ -1,0 +1,21 @@
+**1. NOVEL CONNECTION**
+
+The thesis treats the seed as a point and the law as fixed, but the constraint-native programme's sharpest measured result is that *refusals are the signal* — snap-on-time beat fixed-rate because it counted what it couldn't sample. The missing mechanism: **the seed's refusal set is itself a geometric object, and it is what should be searched, not the seed's behaviour.** Concretely — for each seed, the set of (law, budget, floor) triples under which it refuses to certify is a region in constraint space; neighbouring seeds with overlapping refusal regions are behaviourally equivalent *on the feasible set* even if their outputs differ off it. So seed-picking under a budget is really **refusal-region covering**: pick the smallest set of seeds whose union of refusal regions covers the task's feasible set, with each seed's certificate bounding the uncovered remainder. This is a set-cover over certificates, not a search over behaviours — and it makes the "population ecology" judging criterion concrete (a season is a covering problem; a seed that never uniquely covers anything is culled regardless of how good its single hook looks). This is also why the Greenhorn result holds: recipes are covering certificates, catalogues are not.
+
+**2. FALSIFIABLE EXPERIMENT**
+
+Two arms, same seed family (say the six named seeds × parameter grid), same evaluation budget B per episode, same task distribution (bursty signals + a constraint-projection task + a publish-sequencer task, since those are already measured).
+
+- **Arm A (learned picker):** an agent selects seeds sequentially using anytime-valid e-process evaluation; stops when a candidate certifies or budget exhausts (refusal).
+- **Arm B (baseline):** uniform random seed from the same family, same budget, same stopping rule.
+- **Arm C (oracle):** best seed per task, computed offline.
+
+Metric: **certified-success rate per unit budget**, averaged over ≥200 episodes, with e-process CIs. Season-over-season: repeat with frozen rosters, measure improvement of Arm A relative to its own prior season.
+
+**Pre-stated KILL NUMBER:** if Arm A's certified-success-per-budget is **not ≥1.5× Arm B** with the lower e-process bound above 1.0 after two seasons, the "learnable seed-picking skill" claim is dead — it's noise around random. Separately, for the continuity claim: if **≥30% of adjacent seed pairs (L1-neighbours in the lattice) show behaviour divergence larger than the median non-adjacent pair divergence** on the same task, geometric continuity is falsified and the "seed space is searchable" premise collapses to "seed space is a lookup table."
+
+**3. WARNING**
+
+The strongest failure mode: **seed-picking is hyperparameter search with a geometric vocabulary bolted on**, and the geometry is decorative. Lattice points, ternary cells, Eisenstein points, origin-centric frames — these are four *different* embeddings, and the thesis never says which one the law lives in or why behaviour should be continuous in *that* one rather than any other. If continuity holds in all four, it's because the parameterisation is smooth, not because the geometry is load-bearing — and then "seed = constraint object" is a relabelling of "seed = parameter vector with a certificate."
+
+What would distinguish it, if anything can: **the certificate must be computable from the seed's coordinates alone, before running, and must be tight enough to prune.** That is, given a seed's lattice point, you predict a bound on its behaviour (success rate, refusal region, budget-to-certify) that is *correct* and *strictly tighter than the population prior* — and this prediction must beat what you'd get from the seed's raw parameter vector fed to the same predictor. If the geometric coordinates add no predictive power over the parameter vector, the thesis is trivial. If they do — if, say, Eisenstein distance predicts behavioural distance better than Euclidean distance in parameter space, out of sample — then the geometry is real and the programme has something. The experiment in (2) should include this **coordinate-vs-parameter ablation** as a co-primary endpoint, not an afterthought; without it, a positive result on seed-picking is uninterpretable.
