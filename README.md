@@ -4,6 +4,11 @@ Research proposals, repeatable experiment packages, and papers on
 constraint-native computation: **declare the budget, put the feasible set in
 the construction, count refusals.**
 
+> **Consolidated home:** this programme is also consolidated, full trees
+> intact, in [SuperInstance-papers](https://github.com/SuperInstance/SuperInstance-papers)
+> under `constraint-native/` (indexed as entries 6–19 there). This repo
+> remains the programme's working home; nothing here is removed.
+
 This is not a one-shot writing exercise. Every paper here is worked like a
 postgraduate research programme:
 
