@@ -1,0 +1,7 @@
+{
+ "int64_matmul_cuda": "fails: RuntimeError: \"addmm_cuda\" not implemented for 'Long'",
+ "int64_matmul_bitexact": null,
+ "int64_chain_bitexact": true,
+ "float64_sqrt_bitexact": false,
+ "device": "NVIDIA GeForce RTX 4050 Laptop GPU"
+}
