@@ -1,0 +1,8 @@
+[package]
+name = "e4-mid-refinement"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[dependencies]
+constraint-diffusion = { git = "https://github.com/SuperInstance/constraint-diffusion", rev = "087bf959b4877c22dba5e0708ff582396e123c37" }
