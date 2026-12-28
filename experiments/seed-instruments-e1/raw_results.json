@@ -1,0 +1,1117 @@
+{
+ "battery": "seed-instruments-e1/battery-v0",
+ "question": "root",
+ "passes": {
+  "up": [
+   {
+    "id": "L1",
+    "raw": {
+     "neg": 0.0394,
+     "zero": 0.1465,
+     "pos": 0.8141,
+     "verdict": "settled +",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 9.84
+    },
+    "ms": 32.8
+   },
+   {
+    "id": "L2",
+    "raw": {
+     "neg": 0.0373,
+     "zero": 0.1152,
+     "pos": 0.8475,
+     "verdict": "settled +",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 4.6
+    },
+    "ms": 6.8
+   },
+   {
+    "id": "L3",
+    "raw": {
+     "neg": 0.0589,
+     "zero": 0.1464,
+     "pos": 0.7947,
+     "verdict": "settled +",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 4.46
+    },
+    "ms": 6.2
+   },
+   {
+    "id": "L4",
+    "raw": {
+     "neg": 0.0325,
+     "zero": 0.1598,
+     "pos": 0.8077,
+     "verdict": "settled +",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 5.23
+    },
+    "ms": 7.1
+   },
+   {
+    "id": "L5",
+    "raw": {
+     "neg": 0.0539,
+     "zero": 0.3097,
+     "pos": 0.6364,
+     "verdict": "settled +",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 4.31
+    },
+    "ms": 6.0
+   },
+   {
+    "id": "L6",
+    "raw": {
+     "neg": 0.0848,
+     "zero": 0.2086,
+     "pos": 0.7065,
+     "verdict": "settled +",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 4.25
+    },
+    "ms": 6.1
+   },
+   {
+    "id": "S1",
+    "raw": {
+     "neg": 0.0891,
+     "zero": 0.2626,
+     "pos": 0.6482,
+     "verdict": "settled +",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 4.59
+    },
+    "ms": 6.9
+   },
+   {
+    "id": "S2",
+    "raw": {
+     "neg": 0.0106,
+     "zero": 0.0731,
+     "pos": 0.9163,
+     "verdict": "settled +",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 4.37
+    },
+    "ms": 6.3
+   },
+   {
+    "id": "S3",
+    "raw": {
+     "neg": 0.1289,
+     "zero": 0.2823,
+     "pos": 0.5888,
+     "verdict": "lean",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 4.25
+    },
+    "ms": 6.0
+   },
+   {
+    "id": "S4",
+    "raw": {
+     "neg": 0.0199,
+     "zero": 0.1125,
+     "pos": 0.8676,
+     "verdict": "settled +",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 4.28
+    },
+    "ms": 6.1
+   },
+   {
+    "id": "S5",
+    "raw": {
+     "neg": 0.214,
+     "zero": 0.1296,
+     "pos": 0.6564,
+     "verdict": "settled +",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 4.43
+    },
+    "ms": 6.5
+   },
+   {
+    "id": "S6",
+    "raw": {
+     "neg": 0.0568,
+     "zero": 0.2144,
+     "pos": 0.7288,
+     "verdict": "settled +",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 5.9
+    },
+    "ms": 7.6
+   },
+   {
+    "id": "B1",
+    "raw": {
+     "neg": 0.0541,
+     "zero": 0.2097,
+     "pos": 0.7362,
+     "verdict": "settled +",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 4.46
+    },
+    "ms": 6.8
+   },
+   {
+    "id": "B2",
+    "raw": {
+     "neg": 0.0422,
+     "zero": 0.1774,
+     "pos": 0.7804,
+     "verdict": "settled +",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 6.51
+    },
+    "ms": 8.8
+   },
+   {
+    "id": "B3",
+    "raw": {
+     "neg": 0.0904,
+     "zero": 0.3923,
+     "pos": 0.5173,
+     "verdict": "lean",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 4.63
+    },
+    "ms": 6.4
+   },
+   {
+    "id": "B4",
+    "raw": {
+     "neg": 0.0471,
+     "zero": 0.2001,
+     "pos": 0.7528,
+     "verdict": "settled +",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 4.37
+    },
+    "ms": 6.5
+   },
+   {
+    "id": "B5",
+    "raw": {
+     "neg": 0.0405,
+     "zero": 0.1748,
+     "pos": 0.7846,
+     "verdict": "settled +",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 5.11
+    },
+    "ms": 7.1
+   },
+   {
+    "id": "B6",
+    "raw": {
+     "neg": 0.0492,
+     "zero": 0.1958,
+     "pos": 0.755,
+     "verdict": "settled +",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 4.52
+    },
+    "ms": 6.8
+   },
+   {
+    "id": "W1",
+    "raw": {
+     "neg": 0.0255,
+     "zero": 0.0778,
+     "pos": 0.8967,
+     "verdict": "settled +",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 4.27
+    },
+    "ms": 6.2
+   },
+   {
+    "id": "W2",
+    "raw": {
+     "neg": 0.1345,
+     "zero": 0.2452,
+     "pos": 0.6202,
+     "verdict": "settled +",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 4.23
+    },
+    "ms": 6.1
+   },
+   {
+    "id": "W3",
+    "raw": {
+     "neg": 0.025,
+     "zero": 0.0923,
+     "pos": 0.8827,
+     "verdict": "settled +",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 4.25
+    },
+    "ms": 6.2
+   },
+   {
+    "id": "W4",
+    "raw": {
+     "neg": 0.0596,
+     "zero": 0.1527,
+     "pos": 0.7878,
+     "verdict": "settled +",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 4.68
+    },
+    "ms": 6.7
+   },
+   {
+    "id": "W5",
+    "raw": {
+     "neg": 0.0415,
+     "zero": 0.2128,
+     "pos": 0.7457,
+     "verdict": "settled +",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 4.34
+    },
+    "ms": 6.4
+   },
+   {
+    "id": "W6",
+    "raw": {
+     "neg": 0.0763,
+     "zero": 0.2349,
+     "pos": 0.6888,
+     "verdict": "settled +",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 4.62
+    },
+    "ms": 6.6
+   },
+   {
+    "id": "D1",
+    "raw": {
+     "neg": 0.0484,
+     "zero": 0.116,
+     "pos": 0.8356,
+     "verdict": "settled +",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 5.32
+    },
+    "ms": 7.6
+   },
+   {
+    "id": "D2",
+    "raw": {
+     "neg": 0.0572,
+     "zero": 0.2226,
+     "pos": 0.7202,
+     "verdict": "settled +",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 4.07
+    },
+    "ms": 6.1
+   },
+   {
+    "id": "D3",
+    "raw": {
+     "neg": 0.0537,
+     "zero": 0.1936,
+     "pos": 0.7528,
+     "verdict": "settled +",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 4.29
+    },
+    "ms": 6.4
+   },
+   {
+    "id": "D4",
+    "raw": {
+     "neg": 0.0569,
+     "zero": 0.1854,
+     "pos": 0.7577,
+     "verdict": "settled +",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 4.26
+    },
+    "ms": 6.1
+   },
+   {
+    "id": "D5",
+    "raw": {
+     "neg": 0.0751,
+     "zero": 0.2856,
+     "pos": 0.6392,
+     "verdict": "settled +",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 5.25
+    },
+    "ms": 7.2
+   },
+   {
+    "id": "D6",
+    "raw": {
+     "neg": 0.0392,
+     "zero": 0.1245,
+     "pos": 0.8363,
+     "verdict": "settled +",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 4.38
+    },
+    "ms": 6.4
+   }
+  ],
+  "down": [
+   {
+    "id": "D6",
+    "raw": {
+     "neg": 0.0392,
+     "zero": 0.1245,
+     "pos": 0.8363,
+     "verdict": "settled +",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 4.43
+    },
+    "ms": 6.8
+   },
+   {
+    "id": "D5",
+    "raw": {
+     "neg": 0.0751,
+     "zero": 0.2856,
+     "pos": 0.6392,
+     "verdict": "settled +",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 4.41
+    },
+    "ms": 6.3
+   },
+   {
+    "id": "D4",
+    "raw": {
+     "neg": 0.0569,
+     "zero": 0.1854,
+     "pos": 0.7577,
+     "verdict": "settled +",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 4.21
+    },
+    "ms": 6.4
+   },
+   {
+    "id": "D3",
+    "raw": {
+     "neg": 0.0537,
+     "zero": 0.1936,
+     "pos": 0.7528,
+     "verdict": "settled +",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 4.38
+    },
+    "ms": 6.3
+   },
+   {
+    "id": "D2",
+    "raw": {
+     "neg": 0.0572,
+     "zero": 0.2226,
+     "pos": 0.7202,
+     "verdict": "settled +",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 4.13
+    },
+    "ms": 6.2
+   },
+   {
+    "id": "D1",
+    "raw": {
+     "neg": 0.0484,
+     "zero": 0.116,
+     "pos": 0.8356,
+     "verdict": "settled +",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 4.67
+    },
+    "ms": 6.7
+   },
+   {
+    "id": "W6",
+    "raw": {
+     "neg": 0.0763,
+     "zero": 0.2349,
+     "pos": 0.6888,
+     "verdict": "settled +",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 5.17
+    },
+    "ms": 7.2
+   },
+   {
+    "id": "W5",
+    "raw": {
+     "neg": 0.0415,
+     "zero": 0.2128,
+     "pos": 0.7457,
+     "verdict": "settled +",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 4.44
+    },
+    "ms": 6.7
+   },
+   {
+    "id": "W4",
+    "raw": {
+     "neg": 0.0596,
+     "zero": 0.1527,
+     "pos": 0.7878,
+     "verdict": "settled +",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 4.41
+    },
+    "ms": 6.2
+   },
+   {
+    "id": "W3",
+    "raw": {
+     "neg": 0.025,
+     "zero": 0.0923,
+     "pos": 0.8827,
+     "verdict": "settled +",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 5.0
+    },
+    "ms": 7.5
+   },
+   {
+    "id": "W2",
+    "raw": {
+     "neg": 0.1345,
+     "zero": 0.2452,
+     "pos": 0.6202,
+     "verdict": "settled +",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 4.15
+    },
+    "ms": 6.0
+   },
+   {
+    "id": "W1",
+    "raw": {
+     "neg": 0.0255,
+     "zero": 0.0778,
+     "pos": 0.8967,
+     "verdict": "settled +",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 4.14
+    },
+    "ms": 6.0
+   },
+   {
+    "id": "B6",
+    "raw": {
+     "neg": 0.0492,
+     "zero": 0.1958,
+     "pos": 0.755,
+     "verdict": "settled +",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 4.03
+    },
+    "ms": 5.9
+   },
+   {
+    "id": "B5",
+    "raw": {
+     "neg": 0.0405,
+     "zero": 0.1748,
+     "pos": 0.7846,
+     "verdict": "settled +",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 4.89
+    },
+    "ms": 6.8
+   },
+   {
+    "id": "B4",
+    "raw": {
+     "neg": 0.0471,
+     "zero": 0.2001,
+     "pos": 0.7528,
+     "verdict": "settled +",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 4.09
+    },
+    "ms": 5.9
+   },
+   {
+    "id": "B3",
+    "raw": {
+     "neg": 0.0904,
+     "zero": 0.3923,
+     "pos": 0.5173,
+     "verdict": "lean",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 4.27
+    },
+    "ms": 6.3
+   },
+   {
+    "id": "B2",
+    "raw": {
+     "neg": 0.0422,
+     "zero": 0.1774,
+     "pos": 0.7804,
+     "verdict": "settled +",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 5.01
+    },
+    "ms": 6.8
+   },
+   {
+    "id": "B1",
+    "raw": {
+     "neg": 0.0541,
+     "zero": 0.2097,
+     "pos": 0.7362,
+     "verdict": "settled +",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 4.61
+    },
+    "ms": 6.8
+   },
+   {
+    "id": "S6",
+    "raw": {
+     "neg": 0.0568,
+     "zero": 0.2144,
+     "pos": 0.7288,
+     "verdict": "settled +",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 4.13
+    },
+    "ms": 5.9
+   },
+   {
+    "id": "S5",
+    "raw": {
+     "neg": 0.214,
+     "zero": 0.1296,
+     "pos": 0.6564,
+     "verdict": "settled +",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 4.74
+    },
+    "ms": 6.5
+   },
+   {
+    "id": "S4",
+    "raw": {
+     "neg": 0.0199,
+     "zero": 0.1125,
+     "pos": 0.8676,
+     "verdict": "settled +",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 4.13
+    },
+    "ms": 5.9
+   },
+   {
+    "id": "S3",
+    "raw": {
+     "neg": 0.1289,
+     "zero": 0.2823,
+     "pos": 0.5888,
+     "verdict": "lean",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 4.38
+    },
+    "ms": 6.5
+   },
+   {
+    "id": "S2",
+    "raw": {
+     "neg": 0.0106,
+     "zero": 0.0731,
+     "pos": 0.9163,
+     "verdict": "settled +",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 4.99
+    },
+    "ms": 6.8
+   },
+   {
+    "id": "S1",
+    "raw": {
+     "neg": 0.0891,
+     "zero": 0.2626,
+     "pos": 0.6482,
+     "verdict": "settled +",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 4.11
+    },
+    "ms": 6.1
+   },
+   {
+    "id": "L6",
+    "raw": {
+     "neg": 0.0848,
+     "zero": 0.2086,
+     "pos": 0.7065,
+     "verdict": "settled +",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 4.08
+    },
+    "ms": 5.8
+   },
+   {
+    "id": "L5",
+    "raw": {
+     "neg": 0.0539,
+     "zero": 0.3097,
+     "pos": 0.6364,
+     "verdict": "settled +",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 4.44
+    },
+    "ms": 6.4
+   },
+   {
+    "id": "L4",
+    "raw": {
+     "neg": 0.0325,
+     "zero": 0.1598,
+     "pos": 0.8077,
+     "verdict": "settled +",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 4.0
+    },
+    "ms": 5.9
+   },
+   {
+    "id": "L3",
+    "raw": {
+     "neg": 0.0589,
+     "zero": 0.1464,
+     "pos": 0.7947,
+     "verdict": "settled +",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 5.0
+    },
+    "ms": 6.9
+   },
+   {
+    "id": "L2",
+    "raw": {
+     "neg": 0.0373,
+     "zero": 0.1152,
+     "pos": 0.8475,
+     "verdict": "settled +",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 4.82
+    },
+    "ms": 6.5
+   },
+   {
+    "id": "L1",
+    "raw": {
+     "neg": 0.0394,
+     "zero": 0.1465,
+     "pos": 0.8141,
+     "verdict": "settled +",
+     "judge": "intuition-student-v1",
+     "question": "root",
+     "latency_ms": 4.04
+    },
+    "ms": 6.2
+   }
+  ]
+ },
+ "sentinels": [
+  {
+   "id": "L1",
+   "rep": 0,
+   "raw": {
+    "neg": 0.0394,
+    "zero": 0.1465,
+    "pos": 0.8141,
+    "verdict": "settled +",
+    "judge": "intuition-student-v1",
+    "question": "root",
+    "latency_ms": 4.3
+   }
+  },
+  {
+   "id": "S3",
+   "rep": 0,
+   "raw": {
+    "neg": 0.1289,
+    "zero": 0.2823,
+    "pos": 0.5888,
+    "verdict": "lean",
+    "judge": "intuition-student-v1",
+    "question": "root",
+    "latency_ms": 4.49
+   }
+  },
+  {
+   "id": "B2",
+   "rep": 0,
+   "raw": {
+    "neg": 0.0422,
+    "zero": 0.1774,
+    "pos": 0.7804,
+    "verdict": "settled +",
+    "judge": "intuition-student-v1",
+    "question": "root",
+    "latency_ms": 4.57
+   }
+  },
+  {
+   "id": "W3",
+   "rep": 0,
+   "raw": {
+    "neg": 0.025,
+    "zero": 0.0923,
+    "pos": 0.8827,
+    "verdict": "settled +",
+    "judge": "intuition-student-v1",
+    "question": "root",
+    "latency_ms": 4.31
+   }
+  },
+  {
+   "id": "D3",
+   "rep": 0,
+   "raw": {
+    "neg": 0.0537,
+    "zero": 0.1936,
+    "pos": 0.7528,
+    "verdict": "settled +",
+    "judge": "intuition-student-v1",
+    "question": "root",
+    "latency_ms": 4.32
+   }
+  },
+  {
+   "id": "L1",
+   "rep": 1,
+   "raw": {
+    "neg": 0.0394,
+    "zero": 0.1465,
+    "pos": 0.8141,
+    "verdict": "settled +",
+    "judge": "intuition-student-v1",
+    "question": "root",
+    "latency_ms": 4.13
+   }
+  },
+  {
+   "id": "S3",
+   "rep": 1,
+   "raw": {
+    "neg": 0.1289,
+    "zero": 0.2823,
+    "pos": 0.5888,
+    "verdict": "lean",
+    "judge": "intuition-student-v1",
+    "question": "root",
+    "latency_ms": 4.69
+   }
+  },
+  {
+   "id": "B2",
+   "rep": 1,
+   "raw": {
+    "neg": 0.0422,
+    "zero": 0.1774,
+    "pos": 0.7804,
+    "verdict": "settled +",
+    "judge": "intuition-student-v1",
+    "question": "root",
+    "latency_ms": 4.16
+   }
+  },
+  {
+   "id": "W3",
+   "rep": 1,
+   "raw": {
+    "neg": 0.025,
+    "zero": 0.0923,
+    "pos": 0.8827,
+    "verdict": "settled +",
+    "judge": "intuition-student-v1",
+    "question": "root",
+    "latency_ms": 4.19
+   }
+  },
+  {
+   "id": "D3",
+   "rep": 1,
+   "raw": {
+    "neg": 0.0537,
+    "zero": 0.1936,
+    "pos": 0.7528,
+    "verdict": "settled +",
+    "judge": "intuition-student-v1",
+    "question": "root",
+    "latency_ms": 5.3
+   }
+  },
+  {
+   "id": "L1",
+   "rep": 2,
+   "raw": {
+    "neg": 0.0394,
+    "zero": 0.1465,
+    "pos": 0.8141,
+    "verdict": "settled +",
+    "judge": "intuition-student-v1",
+    "question": "root",
+    "latency_ms": 4.44
+   }
+  },
+  {
+   "id": "S3",
+   "rep": 2,
+   "raw": {
+    "neg": 0.1289,
+    "zero": 0.2823,
+    "pos": 0.5888,
+    "verdict": "lean",
+    "judge": "intuition-student-v1",
+    "question": "root",
+    "latency_ms": 4.4
+   }
+  },
+  {
+   "id": "B2",
+   "rep": 2,
+   "raw": {
+    "neg": 0.0422,
+    "zero": 0.1774,
+    "pos": 0.7804,
+    "verdict": "settled +",
+    "judge": "intuition-student-v1",
+    "question": "root",
+    "latency_ms": 5.25
+   }
+  },
+  {
+   "id": "W3",
+   "rep": 2,
+   "raw": {
+    "neg": 0.025,
+    "zero": 0.0923,
+    "pos": 0.8827,
+    "verdict": "settled +",
+    "judge": "intuition-student-v1",
+    "question": "root",
+    "latency_ms": 4.29
+   }
+  },
+  {
+   "id": "D3",
+   "rep": 2,
+   "raw": {
+    "neg": 0.0537,
+    "zero": 0.1936,
+    "pos": 0.7528,
+    "verdict": "settled +",
+    "judge": "intuition-student-v1",
+    "question": "root",
+    "latency_ms": 4.41
+   }
+  },
+  {
+   "id": "L1",
+   "rep": 3,
+   "raw": {
+    "neg": 0.0394,
+    "zero": 0.1465,
+    "pos": 0.8141,
+    "verdict": "settled +",
+    "judge": "intuition-student-v1",
+    "question": "root",
+    "latency_ms": 4.43
+   }
+  },
+  {
+   "id": "S3",
+   "rep": 3,
+   "raw": {
+    "neg": 0.1289,
+    "zero": 0.2823,
+    "pos": 0.5888,
+    "verdict": "lean",
+    "judge": "intuition-student-v1",
+    "question": "root",
+    "latency_ms": 4.31
+   }
+  },
+  {
+   "id": "B2",
+   "rep": 3,
+   "raw": {
+    "neg": 0.0422,
+    "zero": 0.1774,
+    "pos": 0.7804,
+    "verdict": "settled +",
+    "judge": "intuition-student-v1",
+    "question": "root",
+    "latency_ms": 6.34
+   }
+  },
+  {
+   "id": "W3",
+   "rep": 3,
+   "raw": {
+    "neg": 0.025,
+    "zero": 0.0923,
+    "pos": 0.8827,
+    "verdict": "settled +",
+    "judge": "intuition-student-v1",
+    "question": "root",
+    "latency_ms": 4.88
+   }
+  },
+  {
+   "id": "D3",
+   "rep": 3,
+   "raw": {
+    "neg": 0.0537,
+    "zero": 0.1936,
+    "pos": 0.7528,
+    "verdict": "settled +",
+    "judge": "intuition-student-v1",
+    "question": "root",
+    "latency_ms": 4.45
+   }
+  },
+  {
+   "id": "L1",
+   "rep": 4,
+   "raw": {
+    "neg": 0.0394,
+    "zero": 0.1465,
+    "pos": 0.8141,
+    "verdict": "settled +",
+    "judge": "intuition-student-v1",
+    "question": "root",
+    "latency_ms": 4.37
+   }
+  },
+  {
+   "id": "S3",
+   "rep": 4,
+   "raw": {
+    "neg": 0.1289,
+    "zero": 0.2823,
+    "pos": 0.5888,
+    "verdict": "lean",
+    "judge": "intuition-student-v1",
+    "question": "root",
+    "latency_ms": 4.37
+   }
+  },
+  {
+   "id": "B2",
+   "rep": 4,
+   "raw": {
+    "neg": 0.0422,
+    "zero": 0.1774,
+    "pos": 0.7804,
+    "verdict": "settled +",
+    "judge": "intuition-student-v1",
+    "question": "root",
+    "latency_ms": 4.51
+   }
+  },
+  {
+   "id": "W3",
+   "rep": 4,
+   "raw": {
+    "neg": 0.025,
+    "zero": 0.0923,
+    "pos": 0.8827,
+    "verdict": "settled +",
+    "judge": "intuition-student-v1",
+    "question": "root",
+    "latency_ms": 5.7
+   }
+  },
+  {
+   "id": "D3",
+   "rep": 4,
+   "raw": {
+    "neg": 0.0537,
+    "zero": 0.1936,
+    "pos": 0.7528,
+    "verdict": "settled +",
+    "judge": "intuition-student-v1",
+    "question": "root",
+    "latency_ms": 4.32
+   }
+  }
+ ]
+}
