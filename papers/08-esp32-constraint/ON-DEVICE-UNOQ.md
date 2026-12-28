@@ -381,3 +381,38 @@ The Orin move unblocked everything except serial readback:
   route is a client speaking the arduino-router monitor protocol,
   which owns the stream. On-device metrics are still owed; nothing
   above claims them.
+
+## Board #2 — second Uno Q on the ProArt (attempted 2026-12-27 ~15:53–16:05 AKST)
+
+Casey plugged a **second Arduino Uno Q** into the ProArt at 15:44
+AKST, for parallel/distributed experimentation alongside board #1
+(serial 577674802, now on the Orin). Bring-up result so far:
+**the board has not enumerated on the ProArt's Windows host at all** —
+this is a physical-layer stop, not a software one. Checks performed
+from WSL + Windows (via the Thor hub, `ssh proart-lan`):
+
+- `usbipd list`: connected devices are only the ASUS input device,
+  MediaTek Bluetooth, the ESP32-S3 (BUSID 2-1, 303a:1001, COM14),
+  and the webcam. No 2341:0078. The persisted entry
+  (ADB Interface / COM7) is board #1's, currently not present.
+- `Get-PnpDevice -PresentOnly` filtered on VID_2341 / "Arduino":
+  zero matches.
+- Full USB/Ports device inventory: no Arduino, no Qualcomm EDL
+  (05C6:9008), no unknown/problem device.
+- `Get-PnpDevice` (all, incl. not-present) for VID_2341 returns only
+  board #1's three ghost entries (serial 577674802, Present=False).
+  Board #2 has therefore **never** enumerated on this host — it is
+  not an adb-offline case (board #1's ProArt failure mode) and not a
+  driver case; nothing has reached the host electrically.
+- WSL sees no new ttyACM/ttyUSB (nothing to attach until Windows
+  sees the board).
+
+Next steps are physical and take seconds at the desk: reseat the
+cable at both ends; try the known-good Uno Q cord (the replacement
+cord that enumerated board #1 cleanly); try a different USB port on
+the laptop; confirm the board's power LED is lit. Once it enumerates
+(2341:0078), the remaining bring-up is fully remote and follows
+board #1's proven recipe: kill the GlideX adb server if it grabs
+the board, `adb` online check, shell as `arduino`, inventory
+(serial recorded distinctly from 577674802), `arduino-passwd`
+posture per the fleet PoC ruling, heartbeat flash.
