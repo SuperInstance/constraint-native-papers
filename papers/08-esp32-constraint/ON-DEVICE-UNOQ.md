@@ -332,3 +332,52 @@ The Orin move unblocked everything except serial readback:
   execution, not numbers. Next steps recorded in BRINGUP.md
   (router RPC monitor session; vendor App path; brief router stop
   to read ttyHS1 — the last needs the board's sudo password).
+
+## Password expiry resolved + serial retries (2026-12-27 ~15:37–15:45 AKST)
+
+- **The blocker is retired.** The board's `arduino` account was in
+  the factory "password must be changed" state, which made sudo
+  refuse everything. Routes tried, in order: `adb root` — refused
+  (adbd will not restart as root on this build); sudo with the
+  current password — authentication accepted, then sudo aborted at
+  the forced password-change prompts; **the board's own
+  `arduino-passwd` helper, which the board's sudoers file already
+  allows passwordlessly (`NOPASSWD: /usr/local/bin/arduino-passwd`)
+  — this worked.** The helper reads a password silently from stdin
+  and applies it with `chpasswd`. Afterwards `chage -l arduino`
+  reads "Password expires: never" with a real last-change date, and
+  sudo was verified end-to-end (a sudo command returned uid=0).
+- **This board runs a deliberate generic password, on purpose.**
+  It is proof-of-concept software on a lab bench, and the password
+  is the board-family conventional default: `arduino`. That is a
+  documented convenience for PoC work, **not** a deployment
+  posture: any real deployment of this board must change it before
+  the board is trusted with anything.
+- **How to change the password** (complete steps; needs a computer
+  with `adb` installed and the board connected by USB):
+  1. Open a terminal on the computer and run: `adb shell`
+     (you should land in a shell on the board as user `arduino`).
+  2. In that shell, run: `sudo arduino-passwd`
+     (no password is asked for this command).
+  3. Type the new password and press Enter. Nothing appears on
+     screen while you type — that is expected; the helper reads
+     silently and applies the password immediately.
+  4. Verify: run `sudo id`. It will ask for a password — type the
+     new one. If it prints `uid=0(root)`, the new password works.
+  5. Type `exit` to leave the board's shell.
+- **Serial readback: three more attempts, still 0 bytes.** With
+  sudo recovered, the router was stopped and the port read
+  directly: (1) listen on /dev/ttyHS1 for 20 s — 0 bytes;
+  (2) listen across an OpenOCD reset of the MCU (reset verified in
+  the OpenOCD log) — 0 bytes; (3) fresh-flash the known heartbeat
+  sketch (`HELLO-UNOQ n`, 1 print/second, 115200 baud — flash write
+  to 0x080F0000 verified) and listen on both ttyHS1 and the Orin's
+  /dev/ttyACM0 for 30 s — 0 bytes on both; a further 20 s listen on
+  ttyACM0 with the router running also gave 0 bytes. The router
+  service was restarted and verified active after every stop. The
+  heartbeat sketch is the firmware currently flashed. Conclusion so
+  far: in this Zephyr build the sketch's Serial output does not
+  appear on the raw HS1 UART or the raw gadget port — the remaining
+  route is a client speaking the arduino-router monitor protocol,
+  which owns the stream. On-device metrics are still owed; nothing
+  above claims them.
