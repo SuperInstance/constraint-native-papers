@@ -1,0 +1,7 @@
+{
+  "embedder": "jev-rack I-JEPA vith14 (POST /embed/image, 1280-dim) — substitution for CLIP, stated in PREREG/RESULTS",
+  "tight": {"n": 16, "mean_pairwise_cosine_distance": 0.16089257629289472, "median_pairwise_cosine_distance": 0.15227561095436937, "min_pairwise": 0.05578872979578231, "max_pairwise": 0.37297593355660796, "centroid_norm": 0.9215005207407163},
+  "loose": {"n": 16, "mean_pairwise_cosine_distance": 0.120303529427903, "median_pairwise_cosine_distance": 0.11122623300300954, "min_pairwise": 0.04712305473440881, "max_pairwise": 0.29855841562378815, "centroid_norm": 0.9419211438126555},
+  "adversarial": {"n": 16, "mean_pairwise_cosine_distance": 0.34599587352270106, "median_pairwise_cosine_distance": 0.35267819999026645, "min_pairwise": 0.12714870212433682, "max_pairwise": 0.5470327695840944, "centroid_norm": 0.821966464384325},
+  "ratios": {"loose_over_tight": 0.748, "adversarial_over_tight": 2.15, "adversarial_over_loose": 2.88}
+}
