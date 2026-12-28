@@ -76,3 +76,52 @@ Casey moved the board to the ProArt (photo 14:43 AKST: module silkscreen **ESP32
 - **1200-baud touch** (Arduino-style bootloader trigger): port opened at 1200 baud, DTR dropped — device did **not** re-enumerate (still 303a:4001). This firmware does not implement that either.
 - **Serial read at 115200 baud: the chip is alive and talking.** It streams `50%B / 50%R / 50%G` lines continuously — a demo sketch cycling the onboard RGB LED at 50% (matches the lit LED in Casey's photos). So: genuine ESP32-S3 (silkscreen + Espressif VID + live firmware console), running an RGB-demo firmware over native USB CDC.
 - **Chip confirmed?** By silkscreen/VID/live console: yes, ESP32-S3-WROOM-1 N16R8. esptool chip_id / read_mac: **not yet** — both need the ROM bootloader, which needs a physical BOOT-held reset on this host: hold BOOT, tap RST (or BOOT held while plugging in), then esptool against the re-enumerated 303a:1001 port within the same session. Casey action, ~10 seconds at the desk.
+
+## Actualization pass — 2026-12-27 ~15:15–15:40 AKST (ProArt, permanent placement)
+
+Casey (15:13 AKST): the S3 stays plugged into the ProArt permanently; install whatever is needed and get to experiments. Casey also did the BOOT-held reset at the desk — when this pass started, the board was sitting in ROM download mode as **COM14 (303a:1001)**.
+
+### Toolchain — WORKING (command line, Windows side)
+
+- **arduino-cli 1.5.1** (the copy bundled with Arduino IDE 2.x: `C:\Program Files\Arduino IDE\resources\app\lib\backend\resources\arduino-cli.exe`) with **esp32:esp32 core 3.3.10** (the IDE's 3.3.11 install was still in flight; 3.3.10 was already complete and was used — no core upgrade attempted on the saturated pipe).
+- **esptool 5.3.1** via the Windows Python user install (`python -m esptool`).
+- **Chip confirmed by esptool** (sync on COM14): ESP32-S3 (QFN56) revision v0.2, Wi-Fi + BT 5 (LE), dual core + LP core @ 240 MHz, **embedded PSRAM 8 MB**, 40 MHz crystal, USB mode USB-Serial/JTAG, **MAC a0:85:e3:f1:09:d4** (matches the PnP serial number).
+
+### Milestone A — hello-world: flashed and flash-verified; serial output blocked on a stuck download-mode strap
+
+- `hello_s3.ino` (prints `HELLO-S3` boot line + 1 Hz tick with free heap) compiled clean (286,303 B) and **uploaded via arduino-cli → esptool: write + hash verify passed**. Upload auto-reset works fine whenever the chip is in download mode.
+- First build printed nothing on USB serial because with `CDCOnBoot` disabled, Arduino `Serial` is UART0, not USB. Rebuilt with `CDCOnBoot=cdc` (309,884 B), re-uploaded, hash verified again.
+- **The app image in flash is byte-identical to the build**: `read-flash 0x10000` first 4 KiB matches `build_hello2/hello_s3.ino.bin` exactly, magic 0xE9. The firmware is correctly on the chip.
+- **But no serial output has been observed, because the chip returns to ROM download mode after every reset.** Proof: `esptool --before no-reset chip_id` syncs instantly — with no reset issued, only a chip already sitting in the ROM bootloader (or stub) answers. OpenOCD over the built-in JTAG finds cpu0 but cpu1 will not examine (cpu1 is held in reset in ROM mode), consistent with the same state.
+- Software routes tried and exhausted: esptool `run`; DTR/RTS line-state kick sequences (GPIO0-high + EN pulses in three combinations, 0 bytes read after each); OpenOCD `reset run` (software core reset — download state persists across it). None boot the app.
+- Interpretation (inference, labelled): GPIO0 is being sampled LOW at every reset — the BOOT strap is held, electrically or by the USB-Serial-JTAG line-state latch — so the ROM chooses download mode over the (valid) app on every boot.
+- **Desk step that clears it (~10 s, Casey's hands):** unplug the board and plug it back in **without touching BOOT**, with no serial port open on the host — a clean power cycle with GPIO0 released should boot the flashed hello app, which will then print `HELLO-S3` ticks on COM14. Alternative equally good: move the cable to the board's **COM (UART-bridge) port** on the ProArt and re-scan — a bridge chip has real DTR/RTS auto-reset, no JTAG line-state latch, and with `CDCOnBoot` disabled `Serial`=UART0 would print on the bridge port. (On the Thor that port lit nothing, but the Thor's USB path was the faulty one; the ProArt is a different host.)
+- Working files on the ProArt: `C:\Users\casey\esp32-lab\` — `hello_s3\`, `build_hello\`, `build_hello2\`, `read_serial.py`, `read_dotnet.ps1`, `kick.py`, `cmp.py`.
+
+### Milestone B — CSI capture: firmware written and compiling; flash waits on the same boot fix
+
+- Route change, recorded: full esp-idf is **not** required for CSI. The Arduino core is built on ESP-IDF and exposes `esp_wifi_set_csi*` directly, so the CSI firmware is an Arduino sketch using IDF WiFi APIs — the same technique as the Uno Q queue work, and it unblocks CSI from the multi-GB esp-idf install.
+- `csi_capture.ino`: STA mode, scans, picks the strongest 2.4 GHz AP, parks on its channel, enables promiscuous CSI (`lltf/htltf/stbc` on, no channel filter), streams compact CSV (`CSI,<seq>,<mac>,<rssi>,<ch>,<len>,<first 8 subcarrier I/Q pairs>`) plus a 5 s `CSI-STAT` frame counter. **No AP credentials needed** (promiscuous overhearing, not association).
+- **Compiles clean** under the same arduino-cli route: 873,145 B (66% of the default app partition). Output dir `build_csi\`. Not yet flashed — flashing is pointless until the board will boot an app (Milestone A desk step); the moment it boots, flash `build_csi` and capture with `capture_to_file.py COM14 capture.csv 120`.
+- **First real CSI data file: not yet captured** — blocked on the boot fix, nothing else.
+
+### Milestone C — csi-snap vs the capture: not run (no capture exists yet)
+
+Blocked on B. The comparison is staged: capture file → csi-snap pipeline → bytes/state vs fixed-rate baseline, first rung of paper 08's E1 ladder, host now ProArt (this section is the record of that host change).
+
+### esp-idf on the ProArt — STAGED, pipe-bound
+
+- Shallow clone of esp-idf **v5.3.2** started detached in ProArt WSL (`~/esp32-stage/esp-idf`, log `~/esp32-stage/espidf-clone.log`). At check time only ~7 MB had landed — the house pipe is saturated (Coder-Next pull et al.), and the full install (submodules + toolchains) is multi-GB, so this is hours-scale at current rates. It is a background nicety, not a blocker: the Arduino route above already covers hello-world and CSI.
+
+### Status after this pass
+
+| Step | State |
+|---|---|
+| Toolchain (compile+upload from CLI) | **Working** — arduino-cli 1.5.1 + core 3.3.10 + esptool 5.3.1 |
+| Chip confirmed (esptool) | **Yes** — ESP32-S3 rev v0.2, MAC a0:85:e3:f1:09:d4, 8 MB PSRAM |
+| Hello-world flashed | **Yes** — hash-verified twice; flash contents byte-verified |
+| Hello-world serial observed | **No** — chip stuck in ROM download mode (GPIO0 strap); desk power-cycle needed |
+| CSI firmware | Written + compiles (873,145 B); not flashed |
+| First CSI capture | Not yet — waits on the boot fix |
+| csi-snap on real capture (E1 rung 1) | Not run — waits on capture |
+| esp-idf | Staged (detached shallow clone in WSL, ~7 MB in, pipe-saturated) |
