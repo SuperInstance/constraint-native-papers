@@ -1,0 +1,37 @@
+{
+ "stream_counts": {
+  "telemetry": 1153,
+  "bulk": 60,
+  "alarm": 6
+ },
+ "baseline": {
+  "mode": "baseline",
+  "packets": 599,
+  "bytes": 16184,
+  "drops": 660,
+  "alarms_delivered": 1,
+  "alarm_latency_s": [
+   18.4
+  ],
+  "alarm_latency_max_s": 18.4,
+  "telemetry_staleness_mean_s": 37.17,
+  "budget_refusals": 0
+ },
+ "deadband": {
+  "mode": "deadband",
+  "packets": 599,
+  "bytes": 19976,
+  "drops": 156,
+  "alarms_delivered": 5,
+  "alarm_latency_s": [
+   0.15,
+   0.16,
+   0.16,
+   0.17,
+   0.18
+  ],
+  "alarm_latency_max_s": 0.18,
+  "telemetry_staleness_mean_s": 31.61,
+  "budget_refusals": 0
+ }
+}

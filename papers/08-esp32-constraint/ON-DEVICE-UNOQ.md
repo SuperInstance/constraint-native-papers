@@ -200,3 +200,135 @@ The Orin move unblocked everything except serial readback:
   execution, not numbers. Next steps recorded in BRINGUP.md
   (router RPC monitor session; vendor App path; brief router stop
   to read ttyHS1 — the last needs the board's sudo password).
+## Update — full actualization on the Orin, 2026-12-27 ~15:14–15:35 AKST
+
+Casey placed the board permanently on the Orin. Both brains are now
+working from the Orin's adb shell; every step below was executed
+headless, no App Lab GUI.
+
+**Linux side (QRB2210).** adb online throughout (`577674802 device`).
+Board facts confirmed from the shell: Debian 13.1, kernel 6.16.7
+aarch64, 3.7 GB RAM, eMMC root 9.8 GB / 3.0 GB free; user `arduino`
+(sudo/docker/dialout). **Blocker found: the `arduino` account
+password is EXPIRED** — sudo demands a password reset before it
+will run anything, so all sudo-requiring board administration is
+blocked until Casey resets it (an `arduino-passwd` helper exists
+on the board). Nothing below needed sudo.
+
+**MCU side (STM32U5) — toolchain mapped and proven end to end:**
+
+- The board carries its own toolchain: arduino-cli 1.3.1 +
+  `arduino:zephyr` core 0.51.0 preinstalled. No host-side core
+  download is needed at all (retires blocker 2 for this host).
+- Compile quirk: arduino-cli defaults its temp dir to the missing
+  `/data/local/tmp`; setting `TMPDIR=/home/arduino/tmp` fixes it.
+- Flash path mapped: `arduino-flash <sketch.elf-zsk.bin>` is an
+  OpenOCD script (GPIOD SWD bitbang) writing the sketch image at
+  0x80F0000. It probed the STM32U5 unaided (Cortex-M33, DPIDR read).
+- **Hello-world compiled and flashed**: a serial-heartbeat sketch
+  (2,444 B) built with `arduino-cli compile --fqbn
+  arduino:zephyr:unoq` and written via `arduino-flash` — OpenOCD
+  reported the erase/write/reset sequence cleanly.
+- **App framework also proven**: `arduino-app-cli app new hello` +
+  `app start` (full path argument required) built, deployed, and
+  started the app; the Python side runs (logs show its output in
+  its container). Two framework gotchas recorded: the default
+  sketch profile pulls Bridge libraries (MsgPack etc.) from the
+  network — the board has no working route for that, so the
+  profile's library list was emptied for a no-Bridge sketch; and
+  the daemon shows the same `/Data/Local/Tmp` temp-path symptom
+  from its own environment.
+- **The one unmapped link: reading MCU Serial output.**
+  `Serial` traffic is owned by arduino-router on `/dev/ttyHS1`
+  (busy to any other reader); the host-side `/dev/ttyACM0` stayed
+  silent in repeated listens; `arduino-app-cli app monitor` (and
+  `app ps`) are literally `panic: not implemented` in this build;
+  the router's local listener (127.0.0.1:7500) accepts TCP but
+  answered neither a raw read nor a websocket handshake in
+  probing. So: compile ✓, flash ✓, app deploy ✓, Python side ✓ —
+  the sketch's serial stream itself is not yet observed. Candidate
+  remaining routes: App Lab GUI monitor, a router-protocol client,
+  or board sudo (expired password) to free ttyHS1.
+
+**First experiment — deadband-link queue remade ON the Uno Q
+(Linux side, first rung).** `deadband_link_unoq.py` (Python stdlib,
+archived in `experiments/unoq-2026-12-27/` with both result files)
+records a REAL stream from the board itself — CPU load, SoC
+temperature, free memory at 10 Hz for 120 s, plus 6 injected alarms
+and 60 bulk messages (200 B each) — then replays that one recorded
+stream through two packers under an 80 B MTU link draining at
+4 packets/s, queue cap 200 packets:
+
+| metric (120 s stream, ~1,153 telemetry) | FIFO baseline | deadband-link |
+|---|---|---|
+| drops | 660–661 | 156–198 (−70…−76%) |
+| alarms delivered in window | 1/6 | 5/6 and 6/6 (two runs) |
+| alarm latency | 18.4 s (the one) | ≤0.25 s max |
+| telemetry value-age staleness (mean) | 37.2 s | 31.6 s (−15%) |
+| packets sent | 599 | 599 (link-bound in both) |
+| bytes sent | 16,184 | 19,000–19,976 (more, not less) |
+
+Honest reading, measured-vs-sim: the sim claimed packets −40%,
+bytes down, staleness 82.9 s → 4.2 s. **None of those three
+reproduced as stated in this regime** — with a 10 Hz stream into a
+320 B/s link both arms saturate the link, so packet count is
+identical and the deadband arm actually moves more bytes (fewer
+24 B telemetry packets, more 80 B bulk fragments per slot). What
+DID reproduce, strongly, is the protection story: drops cut ~4×,
+and the alarm class goes from effectively lost (1/6, 18.4 s) to
+essentially immediate (≤0.25 s). The γ+H=C ledger was implemented
+and accounted in the deadband arm but never bound (0 refusals at
+these parameters) — it was bookkeeping here, not a constraint.
+Regime lesson: deadband-link's headline sim numbers belong to a
+link that is NOT saturated; under saturation its value is
+prioritisation and drop control, not traffic reduction. Run 1's
+staleness figure used a delivery-cadence proxy and is superseded
+by run 2's value-age metric; both files are kept.
+
+**Crate status:** the queue genuinely runs on-device (Linux side),
+which was Casey's bar for "worth a crate". The Rust crate port +
+sequencer enqueue is the named next step, not claimed here. The
+raw recorded stream is on the board at
+`/home/arduino/unoq-lab/recorded_stream.json`.
+
+## Update — BOARD PROGRAMMABLE; queue remade and flashed (2026-12-27 ~16:0x AKST)
+
+The Orin move unblocked everything except serial readback:
+
+- **adb is ONLINE from the Orin** (`577674802 device`, shell as
+  `arduino` on the board's Debian). The ProArt `offline` was a
+  ProArt-host fault (usbipd/GlideX path), not the board: no power
+  problem, no missing first-run. Both earlier theories are dead.
+- The board carries its own toolchain (arduino-cli + zephyr core
+  0.51.0, openocd). Working recipe, exact: push sketch to the board
+  over adb; compile and upload **on the board** with
+  `TMPDIR=/home/arduino/tmpbuild` (required — the board's
+  arduino-cli defaults to the nonexistent Android path
+  /data/local/tmp); upload flashes the STM32U5 via the board's own
+  openocd/gpiod path (idcode verified, sketch slot 0x080F0000,
+  reset run). Full record: `~/unoq-lab/BRINGUP.md` on the ProArt.
+- The ProArt x86_64 core (1.1.0) also finished installing (toolchain
+  sha256-verified against the official index and relayed into
+  staging), so the ProArt route is ready whenever the board is
+  plugged back into it.
+- **The queue was remade for the board** (Casey's direction: the
+  remake is its own innovation): `deadband-link-unoq` — a header-only
+  C++ port of the deadband-link policy (deadband+heartbeat admission,
+  priority store-and-forward, windowed packer, γ+H=C ledger) plus a
+  Rust mirror, pinned decision-for-decision by a cross-check test.
+  Its bench sketch runs the full deadband-link scenario (6 channels,
+  1800 s simulated time) on-device. Host run of the identical code:
+  naive 520 packets / 1,200 drops / 92.6 s alarm latency vs policy
+  325 / 0 / 1.0 s — the sim's verdicts (520→312, 1,201→0,
+  85.8→2.2 s) reproduced in direction and magnitude.
+- The bench sketch **compiled on the board and was flashed**;
+  CPU execution post-reset is evidenced (openocd halt on the hello
+  sketch: PC in flash, live stack, thread mode).
+- **Still missing: the serial capture.** MCU serial has not been
+  read on any channel (host ttyACM0 with DTR, board monitor proxy
+  :7500, ttyHS1 busy behind arduino-router). So E1a's on-device
+  metrics line — above all the wall-clock for the 1800 s scenario —
+  is still owed; what is claimed is verified flash + verified
+  execution, not numbers. Next steps recorded in BRINGUP.md
+  (router RPC monitor session; vendor App path; brief router stop
+  to read ttyHS1 — the last needs the board's sudo password).
