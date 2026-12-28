@@ -1,0 +1,62 @@
+[
+ {
+  "step": 100,
+  "checksum": "3e99fb4009eaecef",
+  "refused": 1998,
+  "applied": 321152
+ },
+ {
+  "step": 200,
+  "checksum": "0e848c9370d80743",
+  "refused": 13742,
+  "applied": 632601
+ },
+ {
+  "step": 300,
+  "checksum": "0fcd01a4f73a0c8c",
+  "refused": 41622,
+  "applied": 927891
+ },
+ {
+  "step": 400,
+  "checksum": "6fd715308b382a4d",
+  "refused": 86004,
+  "applied": 1206599
+ },
+ {
+  "step": 500,
+  "checksum": "9155bdb92d40b29f",
+  "refused": 146028,
+  "applied": 1469611
+ },
+ {
+  "step": 600,
+  "checksum": "788a38f77f8a9fc8",
+  "refused": 221683,
+  "applied": 1716906
+ },
+ {
+  "step": 700,
+  "checksum": "dbc83e0652b50afe",
+  "refused": 311972,
+  "applied": 1949445
+ },
+ {
+  "step": 800,
+  "checksum": "72eb6884efdc47ed",
+  "refused": 416320,
+  "applied": 2167812
+ },
+ {
+  "step": 900,
+  "checksum": "49109343a79cda08",
+  "refused": 533407,
+  "applied": 2373285
+ },
+ {
+  "step": 1000,
+  "checksum": "e68fd6346e8ef287",
+  "refused": 662791,
+  "applied": 2566376
+ }
+]
