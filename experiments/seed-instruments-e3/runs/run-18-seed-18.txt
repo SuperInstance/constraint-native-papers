@@ -1,0 +1,19 @@
+**Recommendation: Keep grounding rules simulated by language model**
+
+The core tension here is between determinism and flexibility in a creative, exploratory domain. While the grounding rules are well-defined, AI game mastering requires nuanced judgment that pure code cannot adequately capture.
+
+**Why simulation wins:**
+
+1. **Contextual interpretation**: Real game sessions demand judgment calls—what constitutes a "clean refusal"? How much detail qualifies as "measurable"? These require contextual understanding beyond deterministic rules.
+
+2. **Creative flexibility**: Engineering rehearsals benefit from emergent narrative elements. A rigid system might stifle spontaneous problem-solving or character development that emerges from the session.
+
+3. **Human-AI collaboration**: The team's "crystallization" process should focus on creating clear prompt frameworks and decision trees for the LLM, not enforcing mechanical compliance.
+
+4. **Error handling**: Pure code systems fail when faced with edge cases or ambiguous scenarios. Language models can gracefully handle uncertainty through probabilistic reasoning.
+
+**Implementation approach**: Create a comprehensive prompt library that guides the LLM through each grounding rule, with examples of proper application. This provides the structure while maintaining flexibility.
+
+**Code's role**: Use simple validation checks only for critical safety boundaries (e.g., preventing character sheet violations) rather than enforcing all rules. This hybrid approach leverages code's precision where it matters most while preserving the creative flexibility essential for effective engineering rehearsal.
+
+The goal is not to eliminate structure but to preserve the human-AI collaborative creativity that makes game nights valuable for engineering teams.

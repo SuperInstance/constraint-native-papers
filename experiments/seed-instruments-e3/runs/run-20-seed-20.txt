@@ -1,0 +1,15 @@
+**Recommendation: Keep rules simulated by language model**
+
+The grounding rules are best implemented as prose-guided LLM behavior rather than deterministic code. Here's why:
+
+**Flexibility for emergent gameplay**: Game night sessions require creative adaptation. A deterministic system would rigidly enforce rules, potentially breaking immersion when players explore unexpected narrative paths. The LLM can interpret and apply rules contextually, maintaining the spirit of role-playing while preserving core structures.
+
+**Complexity vs. Simplicity**: While the rules appear straightforward, their application involves nuanced judgment calls (e.g., "clean and explicit" refusals, "branch predictions"). These require human-like interpretation that's difficult to encode in rigid code without creating arbitrary edge cases.
+
+**Development Efficiency**: Implementing deterministic checks for each rule creates a brittle system prone to breaking when players find creative solutions. An LLM-based approach allows for rapid iteration and improvement, enabling the team to focus on core game mechanics rather than endless edge-case coding.
+
+**Maintainability**: As the team evolves, so will their understanding of these rules. A language-based system can be easily refined through prompt adjustments, while code-based systems require significant rewrites.
+
+**Core Value Preservation**: The team's goal is "engineering rehearsal" - using structured RPGs to test complex scenarios. The value lies in the emergent narratives and learning experiences, not in rigid enforcement. The LLM approach preserves this while still maintaining the essential structure and safety mechanisms through careful prompting and monitoring.
+
+The rules provide a framework for responsible AI interaction, not a deterministic constraint. This approach aligns with the team's goals while respecting the inherently creative nature of RPGs.

@@ -1,0 +1,17 @@
+**Recommendation: Keep grounding rules simulated by language model**
+
+The team should maintain rules as prose-guided simulation rather than deterministic code. Here's why:
+
+**Flexibility for emergent gameplay**: Role-play sessions thrive on unexpected twists and creative interpretation. A deterministic system would stifle improvisation and force rigid adherence to predefined paths, undermining the core purpose of using games as rehearsal tools.
+
+**Human judgment remains essential**: The AI's role is to facilitate structured exploration, not replace human decision-making. Keeping rules as prompts allows the model to apply nuanced judgment when players push boundaries or encounter edge cases that code cannot anticipate.
+
+**Maintaining the "game night" experience**: The social dynamics and collaborative storytelling depend on the human-AI interaction. Purely mechanistic rules would make sessions feel clinical and remove the organic flow that makes role-play effective for engineering rehearsal.
+
+**Practical considerations**: Code implementation would require extensive maintenance as rules evolve and new scenarios emerge. Language model prompts can be refined gradually without system-wide changes, allowing the team to iterate on what works.
+
+**Risk management**: The grounding rules exist to prevent chaos, not eliminate creativity. A simulated approach allows the AI to recognize when players are pushing the limits while maintaining the structured environment needed for effective engineering rehearsal.
+
+**Scalability**: This approach scales better for the team's small size and iterative nature. The AI can be trained on examples of appropriate rule application rather than having to encode every possible scenario.
+
+The key is that the AI should be a facilitator, not a rigid enforcer. This allows the team to preserve the emergent properties that make game-based learning valuable while maintaining the structured framework that makes it useful for engineering purposes.

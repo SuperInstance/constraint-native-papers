@@ -1,0 +1,19 @@
+**Recommendation: Keep grounding rules simulated by language model**
+
+The fundamental tension here is between determinism and the creative flexibility essential to role-playing. Game night's value lies in its structured yet emergent nature—rules provide boundaries for safe exploration, but the magic happens when players push against those boundaries creatively.
+
+**Why simulation wins:**
+
+1. **Preserves emergent storytelling** - Players need room to interpret character sheets, negotiate dice outcomes, and explore branches without rigid software constraints that might stifle creative play.
+
+2. **Maintains human agency** - The GM's role as interpreter, not just enforcer, is crucial. A language model can handle nuanced situations, like when a player wants to "refuse" an outcome in a way that's not explicitly covered by rules.
+
+3. **Scales better** - As teams grow or session complexity increases, deterministic code becomes unwieldy. Language models can adapt to arbitrary scenarios while maintaining core principles.
+
+4. **Supports the rehearsal function** - Engineering rehearsals benefit from flexible, human-in-the-loop systems that can model real-world unpredictability rather than rigid procedural constraints.
+
+5. **Enables meaningful failure modes** - The "prediction scoring" mechanism works better when players can actually make predictions in their own words, not just fit them into predetermined templates.
+
+**Implementation approach:** Use the language model as an intelligent assistant that guides players toward appropriate behaviors while preserving the human touch. The model can suggest rule applications, flag potential violations, but ultimately let human judgment govern the experience.
+
+The goal is not a fully automated system but a human-AI collaborative tool that preserves the essential human elements of role-playing while providing the structured framework needed for engineering rehearsal purposes.

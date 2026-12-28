@@ -1,0 +1,19 @@
+**Recommendation: Keep rules simulated by language model**
+
+The grounding rules are better served by LLM simulation rather than mechanistic code. Here's why:
+
+**Flexibility for emergent gameplay**: Game night sessions are engineering rehearsals where unexpected scenarios often reveal critical insights. Mechanistic code would rigidly constrain creative problem-solving and adaptive responses that emerge during complex technical discussions.
+
+**Natural language processing advantages**: LLMs excel at understanding context, nuance, and the subtle distinctions between "clean refusal" and ambiguous rejection that these rules require. They can interpret the spirit of the rules rather than just their letter.
+
+**Practical implementation challenges**: Converting nuanced rules like "refusals must be clean and explicit" into deterministic code would require extensive edge-case handling and would likely break down in real-time gameplay situations.
+
+**Maintainability**: LLM prompts can be iteratively refined and updated based on actual session feedback, while code changes require more extensive development cycles. This is crucial for an experimental tool like game night.
+
+**Human-AI collaboration**: The team benefits more from an AI that understands and enforces rules through conversation rather than rigid checks. This enables more natural interaction between the GM and players.
+
+**Risk mitigation**: If the GM fails to properly enforce rules, a language model can be easily re-prompted to re-engage with the team on rule interpretation and application.
+
+While code could provide consistency, it would sacrifice the very flexibility that makes game night effective for engineering rehearsal. The LLM approach preserves the dynamic, collaborative nature of these sessions while maintaining rule integrity through careful prompt engineering and human oversight.
+
+The key is refining prompts to ensure consistent interpretation, not constraining the system's adaptive capabilities.

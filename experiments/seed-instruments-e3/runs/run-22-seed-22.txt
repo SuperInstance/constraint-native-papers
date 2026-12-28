@@ -1,0 +1,15 @@
+**Recommendation: Keep rules simulated by language model**
+
+The grounding rules are better served by LLM simulation rather than deterministic code. Here's why:
+
+**Flexibility for emergent gameplay**: Game night thrives on improvisation and unexpected interactions. A deterministic system would rigidly constrain creative storytelling, defeating the purpose of using RPGs as rehearsal tools. The LLM can interpret and apply rules contextually, allowing for nuanced judgment calls that emerge during play.
+
+**Natural language processing advantages**: The team's core value is narrative interaction, not rigid rule enforcement. An LLM can handle the linguistic complexity of character interpretation, situational ethics, and creative edge cases that deterministic code would struggle with. It can understand "clean refusal" in context rather than just matching keywords.
+
+**Maintainability and iteration**: As the team evolves, so will their understanding of what makes good rehearsal. An LLM approach allows continuous refinement through better prompts and examples, while code changes would require significant reengineering. This agility is crucial for a small, experimental team.
+
+**Preserving human agency**: The team's purpose is to develop engineering judgment through role-play, not to validate software compliance. A language-based approach keeps the focus on human interaction and learning rather than system compliance.
+
+**Practical considerations**: Deterministic rules would require extensive testing, debugging, and maintenance of complex validation logic that could break easily with subtle variations in input. An LLM can handle edge cases and unexpected scenarios more gracefully.
+
+The grounding rules exist to create structure that supports learning, not to restrict creativity. A language model provides the flexibility to maintain this structure while enabling the exploratory, experimental nature of engineering rehearsal.

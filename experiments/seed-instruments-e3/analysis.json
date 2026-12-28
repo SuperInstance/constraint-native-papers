@@ -1,0 +1,1775 @@
+{
+ "embedder": "sentence-transformers/all-MiniLM-L6-v2 (mean-pooled, local on Thor)",
+ "semantic_cosine": {
+  "mean": 0.8152325723482214,
+  "min": 0.6645219326019287,
+  "max": 0.9065039157867432,
+  "std": 0.04727907336082398,
+  "mean_distance": 0.18476742765177856
+ },
+ "surface_jaccard_distance": {
+  "mean": 0.7345207096435138,
+  "min": 0.606694560669456,
+  "max": 0.8263888888888888,
+  "std": 0.033128415141282695
+ },
+ "n_pairs": 276,
+ "claim_clusters": [
+  {
+   "representative": "Engineering rehearsals require adaptable rules that can evolve over time.",
+   "n_claims": 7,
+   "n_runs": 7,
+   "runs": [
+    1,
+    3,
+    6,
+    10,
+    12,
+    15,
+    16
+   ],
+   "examples": [
+    "Engineering rehearsals require adaptable rules that can evolve over time.",
+    "Effective engineering rehearsal requires essential flexibility in rule application.",
+    "Engineering rehearsal requires flexible, adaptive play.",
+    "Engineering rehearsals require creative problem-solving flexibility"
+   ]
+  },
+  {
+   "representative": "Language models can maintain structure while allowing contextual interpretation.",
+   "n_claims": 6,
+   "n_runs": 6,
+   "runs": [
+    3,
+    4,
+    11,
+    15,
+    18,
+    22
+   ],
+   "examples": [
+    "Language models can maintain structure while allowing contextual interpretation.",
+    "Language models can interpret and apply rules contextually",
+    "Language models can apply rules while maintaining structure",
+    "Language models can interpret rules contextually better than rigid code"
+   ]
+  },
+  {
+   "representative": "Role-playing is inherently interpretive and emergent.",
+   "n_claims": 5,
+   "n_runs": 5,
+   "runs": [
+    6,
+    11,
+    16,
+    19,
+    21
+   ],
+   "examples": [
+    "Role-playing is inherently interpretive and emergent.",
+    "Role-playing requires exploration, creativity, and emergent problem-solving",
+    "Role-playing games derive value from structured yet emergent gameplay experiences.",
+    "Role-playing games require creative flexibility and emergent storytelling"
+   ]
+  },
+  {
+   "representative": "Language model simulation preserves behavioral consistency and interpretive clarity better than deterministic code.",
+   "n_claims": 4,
+   "n_runs": 4,
+   "runs": [
+    1,
+    2,
+    16,
+    23
+   ],
+   "examples": [
+    "Language model simulation preserves behavioral consistency and interpretive clarity better than deterministic code.",
+    "Language models can handle nuanced interpretation better than deterministic code",
+    "Language models can handle complex, unstructured situations better than deterministic code.",
+    "Language models can simulate flexible rule-following better than deterministic code"
+   ]
+  },
+  {
+   "representative": "Deterministic code creates false precision that undermines role-playing flexibility.",
+   "n_claims": 4,
+   "n_runs": 4,
+   "runs": [
+    1,
+    5,
+    11,
+    21
+   ],
+   "examples": [
+    "Deterministic code creates false precision that undermines role-playing flexibility.",
+    "Mechanistic code creates rigid constraints that undermine role-playing flexibility.",
+    "Deterministic code misunderstands role-playing as rehearsal tool",
+    "Deterministic code lacks flexibility for unexpected scenarios"
+   ]
+  },
+  {
+   "representative": "Human-AI collaboration needs flexibility to adjust rules mid-session.",
+   "n_claims": 4,
+   "n_runs": 4,
+   "runs": [
+    3,
+    7,
+    16,
+    18
+   ],
+   "examples": [
+    "Human-AI collaboration needs flexibility to adjust rules mid-session.",
+    "Human-AI collaboration depends on contextual understanding beyond deterministic rules.",
+    "Human-AI collaboration preserves essential human elements while providing structure.",
+    "Human-AI collaboration benefits from prompt frameworks rather than mechanical compliance."
+   ]
+  },
+  {
+   "representative": "Simulation allows for emergent problem-solving in engineering rehearsals",
+   "n_claims": 4,
+   "n_runs": 4,
+   "runs": [
+    4,
+    9,
+    13,
+    21
+   ],
+   "examples": [
+    "Simulation allows for emergent problem-solving in engineering rehearsals",
+    "LLM simulation preserves dynamic, collaborative nature of engineering rehearsals.",
+    "Engineering rehearsals should focus on creative problem-solving",
+    "Engineering rehearsals need creative problem-solving freedom"
+   ]
+  },
+  {
+   "representative": "Structured prompts ensure consistency while maintaining flexibility",
+   "n_claims": 3,
+   "n_runs": 3,
+   "runs": [
+    2,
+    7,
+    24
+   ],
+   "examples": [
+    "Structured prompts ensure consistency while maintaining flexibility",
+    "Prompt frameworks ensure consistent rule interpretation without exhaustive coding.",
+    "Structured prompts provide better consistency than rigid rule enforcement."
+   ]
+  },
+  {
+   "representative": "The tension between structure and freedom is essential to game night value",
+   "n_claims": 3,
+   "n_runs": 3,
+   "runs": [
+    2,
+    12,
+    17
+   ],
+   "examples": [
+    "The tension between structure and freedom is essential to game night value",
+    "Game night value comes from practicing decision-making under constraints with feedback.",
+    "Game night value depends on adapting to emergent storytelling while keeping structure."
+   ]
+  },
+  {
+   "representative": "Human judgment is essential for moral and narrative decisions.",
+   "n_claims": 3,
+   "n_runs": 3,
+   "runs": [
+    6,
+    13,
+    16
+   ],
+   "examples": [
+    "Human judgment is essential for moral and narrative decisions.",
+    "Human judgment is essential for interpreting rules properly",
+    "Human judgment remains essential for nuanced role-playing decisions and character interpretation."
+   ]
+  },
+  {
+   "representative": "Effective engineering rehearsal requires both structure and creativity balance.",
+   "n_claims": 3,
+   "n_runs": 3,
+   "runs": [
+    7,
+    13,
+    18
+   ],
+   "examples": [
+    "Effective engineering rehearsal requires both structure and creativity balance.",
+    "Flexibility enables genuine engineering rehearsal",
+    "Effective engineering rehearsals depend on human-AI collaborative creativity."
+   ]
+  },
+  {
+   "representative": "Mechanistic code would constrain creative problem-solving during unexpected scenarios.",
+   "n_claims": 4,
+   "n_runs": 3,
+   "runs": [
+    9,
+    11,
+    14
+   ],
+   "examples": [
+    "Mechanistic code would constrain creative problem-solving during unexpected scenarios.",
+    "Mechanistic code inherently constrains creative solutions",
+    "Mechanistic code creates false confidence in problem-solving",
+    "Mechanistic code creates rigid, predictable outcomes that undermine flexibility."
+   ]
+  },
+  {
+   "representative": "Current language models can reliably apply grounding rules",
+   "n_claims": 3,
+   "n_runs": 3,
+   "runs": [
+    13,
+    19,
+    21
+   ],
+   "examples": [
+    "Current language models can reliably apply grounding rules",
+    "Language models can simulate grounding rules effectively without rigid enforcement",
+    "Language models can simulate grounding rules effectively"
+   ]
+  },
+  {
+   "representative": "LLMs can generate meaningful variations while deterministic code cannot.",
+   "n_claims": 3,
+   "n_runs": 3,
+   "runs": [
+    14,
+    20,
+    22
+   ],
+   "examples": [
+    "LLMs can generate meaningful variations while deterministic code cannot.",
+    "LLMs can interpret rules contextually better than deterministic code",
+    "LLM simulation better handles emergent gameplay than deterministic code"
+   ]
+  },
+  {
+   "representative": "Flexible systems scale better than rigid rule implementations as complexity increases.",
+   "n_claims": 3,
+   "n_runs": 3,
+   "runs": [
+    16,
+    20,
+    23
+   ],
+   "examples": [
+    "Flexible systems scale better than rigid rule implementations as complexity increases.",
+    "Rigid rule systems create arbitrary edge cases and brittle implementations",
+    "The team's small size and iterative nature favors flexible, scalable approaches over rigid systems"
+   ]
+  },
+  {
+   "representative": "Deterministic rule enforcement requires extensive edge-case handling",
+   "n_claims": 2,
+   "n_runs": 2,
+   "runs": [
+    2,
+    9
+   ],
+   "examples": [
+    "Deterministic rule enforcement requires extensive edge-case handling",
+    "Converting rules into deterministic code requires extensive edge-case handling."
+   ]
+  },
+  {
+   "representative": "Structured prompts can guide LLM rule application while preserving meaning.",
+   "n_claims": 2,
+   "n_runs": 2,
+   "runs": [
+    3,
+    14
+   ],
+   "examples": [
+    "Structured prompts can guide LLM rule application while preserving meaning.",
+    "LLMs can interpret rules contextually rather than applying them mechanically."
+   ]
+  },
+  {
+   "representative": "Engineering rehearsals should focus on practicing real-world scenarios rather than testing compliance",
+   "n_claims": 2,
+   "n_runs": 2,
+   "runs": [
+    4,
+    6
+   ],
+   "examples": [
+    "Engineering rehearsals should focus on practicing real-world scenarios rather than testing compliance",
+    "Engineering rehearsals need exploration of \"what if\" scenarios."
+   ]
+  },
+  {
+   "representative": "AI game masters need to handle messy, interpretive storytelling elements.",
+   "n_claims": 2,
+   "n_runs": 2,
+   "runs": [
+    5,
+    16
+   ],
+   "examples": [
+    "AI game masters need to handle messy, interpretive storytelling elements.",
+    "Emergent storytelling requires room for player creativity and interpretation."
+   ]
+  },
+  {
+   "representative": "Language models can interpret player intent and creative deviations effectively.",
+   "n_claims": 2,
+   "n_runs": 2,
+   "runs": [
+    5,
+    17
+   ],
+   "examples": [
+    "Language models can interpret player intent and creative deviations effectively.",
+    "Language models can interpret character stats both literally and creatively."
+   ]
+  },
+  {
+   "representative": "Prompt engineering can make language models follow instructions precisely.",
+   "n_claims": 2,
+   "n_runs": 2,
+   "runs": [
+    5,
+    20
+   ],
+   "examples": [
+    "Prompt engineering can make language models follow instructions precisely.",
+    "Language-based systems are easier to refine through prompt adjustments"
+   ]
+  },
+  {
+   "representative": "Game sessions generate unpredictable interactions and narrative branches.",
+   "n_claims": 2,
+   "n_runs": 2,
+   "runs": [
+    6,
+    18
+   ],
+   "examples": [
+    "Game sessions generate unpredictable interactions and narrative branches.",
+    "Creative flexibility emerges from emergent narrative elements in game sessions."
+   ]
+  },
+  {
+   "representative": "Emergent storytelling requires unexpected interactions and creative problem-solving.",
+   "n_claims": 2,
+   "n_runs": 2,
+   "runs": [
+    7,
+    14
+   ],
+   "examples": [
+    "Emergent storytelling requires unexpected interactions and creative problem-solving.",
+    "Emergent narrative and creative interpretation are essential to these experiences."
+   ]
+  },
+  {
+   "representative": "Language models scale better with increasing interaction complexity.",
+   "n_claims": 2,
+   "n_runs": 2,
+   "runs": [
+    7,
+    13
+   ],
+   "examples": [
+    "Language models scale better with increasing interaction complexity.",
+    "Scalability favors language model approaches"
+   ]
+  },
+  {
+   "representative": "The human element in learning requires judgment over rigid rule enforcement.",
+   "n_claims": 2,
+   "n_runs": 2,
+   "runs": [
+    7,
+    23
+   ],
+   "examples": [
+    "The human element in learning requires judgment over rigid rule enforcement.",
+    "Human judgment is more valuable than automated rule enforcement in creative contexts"
+   ]
+  },
+  {
+   "representative": "LLMs can effectively interpret ambiguous player input and context.",
+   "n_claims": 2,
+   "n_runs": 2,
+   "runs": [
+    8,
+    9
+   ],
+   "examples": [
+    "LLMs can effectively interpret ambiguous player input and context.",
+    "LLMs can effectively interpret nuanced language and context better than deterministic code."
+   ]
+  },
+  {
+   "representative": "Deterministic code systems stifle creative deviations and improvisation.",
+   "n_claims": 2,
+   "n_runs": 2,
+   "runs": [
+    8,
+    19
+   ],
+   "examples": [
+    "Deterministic code systems stifle creative deviations and improvisation.",
+    "Deterministic systems constrain narrative flow and stifle improvisation"
+   ]
+  },
+  {
+   "representative": "Code-based systems require extensive testing and maintenance overhead.",
+   "n_claims": 2,
+   "n_runs": 2,
+   "runs": [
+    8,
+    21
+   ],
+   "examples": [
+    "Code-based systems require extensive testing and maintenance overhead.",
+    "Code-based enforcement creates maintenance overhead"
+   ]
+  },
+  {
+   "representative": "Game night sessions benefit from organic, exploratory gameplay rather than rigid structure.",
+   "n_claims": 2,
+   "n_runs": 2,
+   "runs": [
+    8,
+    9
+   ],
+   "examples": [
+    "Game night sessions benefit from organic, exploratory gameplay rather than rigid structure.",
+    "Game night sessions benefit from flexible, adaptive responses rather than rigid constraints."
+   ]
+  },
+  {
+   "representative": "Natural language processing enables understanding of subtle distinctions between refusal types.",
+   "n_claims": 2,
+   "n_runs": 2,
+   "runs": [
+    9,
+    17
+   ],
+   "examples": [
+    "Natural language processing enables understanding of subtle distinctions between refusal types.",
+    "Language models naturally handle nuanced refusal processes in narratives."
+   ]
+  },
+  {
+   "representative": "Human-AI collaboration through conversation enables more natural interaction.",
+   "n_claims": 2,
+   "n_runs": 2,
+   "runs": [
+    9,
+    23
+   ],
+   "examples": [
+    "Human-AI collaboration through conversation enables more natural interaction.",
+    "Social dynamics depend on human-AI interaction for effective collaboration"
+   ]
+  },
+  {
+   "representative": "Mechanistic code creates maintenance burden for evolving rules",
+   "n_claims": 2,
+   "n_runs": 2,
+   "runs": [
+    11,
+    23
+   ],
+   "examples": [
+    "Mechanistic code creates maintenance burden for evolving rules",
+    "Code maintenance becomes burdensome as rules evolve and new scenarios emerge"
+   ]
+  },
+  {
+   "representative": "Grounding rules enable social coordination and shared understanding rather than mere mechanical compliance.",
+   "n_claims": 2,
+   "n_runs": 2,
+   "runs": [
+    12,
+    19
+   ],
+   "examples": [
+    "Grounding rules enable social coordination and shared understanding rather than mere mechanical compliance.",
+    "Human judgment is necessary for interpreting ambiguous grounding rules"
+   ]
+  },
+  {
+   "representative": "AI systems should understand rule intent rather than just enforce mechanical compliance.",
+   "n_claims": 2,
+   "n_runs": 2,
+   "runs": [
+    12,
+    19
+   ],
+   "examples": [
+    "AI systems should understand rule intent rather than just enforce mechanical compliance.",
+    "Mechanical enforcement misses the spirit of rules in favor of strict compliance"
+   ]
+  },
+  {
+   "representative": "Rigid code would prevent exploration of edge cases",
+   "n_claims": 2,
+   "n_runs": 2,
+   "runs": [
+    13,
+    17
+   ],
+   "examples": [
+    "Rigid code would prevent exploration of edge cases",
+    "Code implementations create rigid systems that can't handle nuanced edge cases."
+   ]
+  },
+  {
+   "representative": "Role-playing requires flexibility to handle unexpected technical challenges",
+   "n_claims": 2,
+   "n_runs": 2,
+   "runs": [
+    15,
+    17
+   ],
+   "examples": [
+    "Role-playing requires flexibility to handle unexpected technical challenges",
+    "Roleplay serves as engineering rehearsal requiring flexible scenario unfolding."
+   ]
+  },
+  {
+   "representative": "Prompt-based rules are easier to modify than code-based implementations",
+   "n_claims": 2,
+   "n_runs": 2,
+   "runs": [
+    15,
+    24
+   ],
+   "examples": [
+    "Prompt-based rules are easier to modify than code-based implementations",
+    "Code changes are more expensive than prompt refinements for rule adaptation."
+   ]
+  },
+  {
+   "representative": "Players need creative freedom to interpret rules and explore scenarios without rigid constraints.",
+   "n_claims": 2,
+   "n_runs": 2,
+   "runs": [
+    16,
+    20
+   ],
+   "examples": [
+    "Players need creative freedom to interpret rules and explore scenarios without rigid constraints.",
+    "Creative gameplay requires flexible rule application rather than rigid enforcement"
+   ]
+  },
+  {
+   "representative": "GMs should maintain narrative integrity through creative interpretation rather than rigid systems.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    1
+   ],
+   "examples": [
+    "GMs should maintain narrative integrity through creative interpretation rather than rigid systems."
+   ]
+  },
+  {
+   "representative": "Players' uncertainty about character actions should be acknowledged rather than resolved deterministically.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    1
+   ],
+   "examples": [
+    "Players' uncertainty about character actions should be acknowledged rather than resolved deterministically."
+   ]
+  },
+  {
+   "representative": "Human-in-the-loop experiences require nuanced judgment and contextual interpretation.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    1
+   ],
+   "examples": [
+    "Human-in-the-loop experiences require nuanced judgment and contextual interpretation."
+   ]
+  },
+  {
+   "representative": "Code enforcement gives false control while missing collaborative interpretation value.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    1
+   ],
+   "examples": [
+    "Code enforcement gives false control while missing collaborative interpretation value."
+   ]
+  },
+  {
+   "representative": "\"Clean and explicit refusal\" rules need human judgment to distinguish genuine refusals from evasions.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    1
+   ],
+   "examples": [
+    "\"Clean and explicit refusal\" rules need human judgment to distinguish genuine refusals from evasions."
+   ]
+  },
+  {
+   "representative": "Well-trained language models can effectively evaluate nuanced GM judgment calls.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    1
+   ],
+   "examples": [
+    "Well-trained language models can effectively evaluate nuanced GM judgment calls."
+   ]
+  },
+  {
+   "representative": "Ambiguous situations in role-playing games create friction with clear-cut rules",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    2
+   ],
+   "examples": [
+    "Ambiguous situations in role-playing games create friction with clear-cut rules"
+   ]
+  },
+  {
+   "representative": "Players need to feel they're making meaningful choices within constraints",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    2
+   ],
+   "examples": [
+    "Players need to feel they're making meaningful choices within constraints"
+   ]
+  },
+  {
+   "representative": "Game nights should evolve organically rather than follow rigid structures",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    2
+   ],
+   "examples": [
+    "Game nights should evolve organically rather than follow rigid structures"
+   ]
+  },
+  {
+   "representative": "AI excels at narrative interpretation and contextual understanding",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    2
+   ],
+   "examples": [
+    "AI excels at narrative interpretation and contextual understanding"
+   ]
+  },
+  {
+   "representative": "Human agency is important for player engagement in games",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    2
+   ],
+   "examples": [
+    "Human agency is important for player engagement in games"
+   ]
+  },
+  {
+   "representative": "Realistic role-play requires nuanced interpretation that deterministic systems cannot provide.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    3
+   ],
+   "examples": [
+    "Realistic role-play requires nuanced interpretation that deterministic systems cannot provide."
+   ]
+  },
+  {
+   "representative": "GMs should interpret and adjudicate rather than mechanically enforce rules.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    3
+   ],
+   "examples": [
+    "GMs should interpret and adjudicate rather than mechanically enforce rules."
+   ]
+  },
+  {
+   "representative": "Scalable complexity requires systems that adapt naturally, not reprogram.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    3
+   ],
+   "examples": [
+    "Scalable complexity requires systems that adapt naturally, not reprogram."
+   ]
+  },
+  {
+   "representative": "Realistic character behavior depends on unpredictable interactions.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    3
+   ],
+   "examples": [
+    "Realistic character behavior depends on unpredictable interactions."
+   ]
+  },
+  {
+   "representative": "Safety protocols need deterministic enforcement mechanisms.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    3
+   ],
+   "examples": [
+    "Safety protocols need deterministic enforcement mechanisms."
+   ]
+  },
+  {
+   "representative": "Human engineers require nuanced decision-making for effective practice",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    4
+   ],
+   "examples": [
+    "Human engineers require nuanced decision-making for effective practice"
+   ]
+  },
+  {
+   "representative": "Code enforcement creates artificial boundaries that don't reflect real-world constraints",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    4
+   ],
+   "examples": [
+    "Code enforcement creates artificial boundaries that don't reflect real-world constraints"
+   ]
+  },
+  {
+   "representative": "Deterministic rules in code would be extremely complex and brittle to implement",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    4
+   ],
+   "examples": [
+    "Deterministic rules in code would be extremely complex and brittle to implement"
+   ]
+  },
+  {
+   "representative": "Adding mechanistic enforcement creates unnecessary overhead and complexity",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    4
+   ],
+   "examples": [
+    "Adding mechanistic enforcement creates unnecessary overhead and complexity"
+   ]
+  },
+  {
+   "representative": "The team's judgment should enforce rules rather than mechanical constraints",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    4
+   ],
+   "examples": [
+    "The team's judgment should enforce rules rather than mechanical constraints"
+   ]
+  },
+  {
+   "representative": "Engineering practice requires adaptability to unpredictable challenges",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    4
+   ],
+   "examples": [
+    "Engineering practice requires adaptability to unpredictable challenges"
+   ]
+  },
+  {
+   "representative": "LLMs can evaluate narrative consistency rather than just formal syntax.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    5
+   ],
+   "examples": [
+    "LLMs can evaluate narrative consistency rather than just formal syntax."
+   ]
+  },
+  {
+   "representative": "Human oversight ensures LLM interpretations remain consistent and interpretable.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    5
+   ],
+   "examples": [
+    "Human oversight ensures LLM interpretations remain consistent and interpretable."
+   ]
+  },
+  {
+   "representative": "Critical elements like dice outcomes require validation checks without rigid enforcement.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    5
+   ],
+   "examples": [
+    "Critical elements like dice outcomes require validation checks without rigid enforcement."
+   ]
+  },
+  {
+   "representative": "The hybrid approach preserves role-playing flexibility while providing structured feedback.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    5
+   ],
+   "examples": [
+    "The hybrid approach preserves role-playing flexibility while providing structured feedback."
+   ]
+  },
+  {
+   "representative": "Simulated rules through LLMs balance structure and creativity better than rigid systems.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    5
+   ],
+   "examples": [
+    "Simulated rules through LLMs balance structure and creativity better than rigid systems."
+   ]
+  },
+  {
+   "representative": "Code enforcement would create rigid frameworks that undermine role-playing.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    6
+   ],
+   "examples": [
+    "Code enforcement would create rigid frameworks that undermine role-playing."
+   ]
+  },
+  {
+   "representative": "AI can simulate nuanced refusal while maintaining deterministic rules.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    6
+   ],
+   "examples": [
+    "AI can simulate nuanced refusal while maintaining deterministic rules."
+   ]
+  },
+  {
+   "representative": "Iterative improvement requires rapid rule refinement without system rewrites.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    6
+   ],
+   "examples": [
+    "Iterative improvement requires rapid rule refinement without system rewrites."
+   ]
+  },
+  {
+   "representative": "A hybrid approach preserves flexibility while maintaining critical structure.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    6
+   ],
+   "examples": [
+    "A hybrid approach preserves flexibility while maintaining critical structure."
+   ]
+  },
+  {
+   "representative": "Language models can interpret and apply rules flexibly without rigid coding.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    7
+   ],
+   "examples": [
+    "Language models can interpret and apply rules flexibly without rigid coding."
+   ]
+  },
+  {
+   "representative": "Hard-coded rules constrain novel situation handling and dynamic difficulty adjustment.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    7
+   ],
+   "examples": [
+    "Hard-coded rules constrain novel situation handling and dynamic difficulty adjustment."
+   ]
+  },
+  {
+   "representative": "Engineering rehearsal needs \"what if\" scenario exploration and adaptability.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    7
+   ],
+   "examples": [
+    "Engineering rehearsal needs \"what if\" scenario exploration and adaptability."
+   ]
+  },
+  {
+   "representative": "Human agency and narrative flow are essential for effective role-play learning.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    8
+   ],
+   "examples": [
+    "Human agency and narrative flow are essential for effective role-play learning."
+   ]
+  },
+  {
+   "representative": "LLMs can gracefully handle ambiguous or boundary inputs without breaking.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    8
+   ],
+   "examples": [
+    "LLMs can gracefully handle ambiguous or boundary inputs without breaking."
+   ]
+  },
+  {
+   "representative": "Multiple concurrent sessions with varying complexity can be managed by LLMs.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    8
+   ],
+   "examples": [
+    "Multiple concurrent sessions with varying complexity can be managed by LLMs."
+   ]
+  },
+  {
+   "representative": "LLMs can maintain essential structure while preserving organic exploration.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    8
+   ],
+   "examples": [
+    "LLMs can maintain essential structure while preserving organic exploration."
+   ]
+  },
+  {
+   "representative": "Human-in-the-loop approaches yield better learning outcomes than fully automated systems.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    8
+   ],
+   "examples": [
+    "Human-in-the-loop approaches yield better learning outcomes than fully automated systems."
+   ]
+  },
+  {
+   "representative": "Code changes are more time-consuming than updating LLM prompts.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    9
+   ],
+   "examples": [
+    "Code changes are more time-consuming than updating LLM prompts."
+   ]
+  },
+  {
+   "representative": "LLMs can be easily re-prompted to address rule enforcement failures.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    9
+   ],
+   "examples": [
+    "LLMs can be easily re-prompted to address rule enforcement failures."
+   ]
+  },
+  {
+   "representative": "Language model simulation enables meaningful interaction better than mechanical compliance",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    10
+   ],
+   "examples": [
+    "Language model simulation enables meaningful interaction better than mechanical compliance"
+   ]
+  },
+  {
+   "representative": "Deterministic systems stifle spontaneous collaboration during team sessions",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    10
+   ],
+   "examples": [
+    "Deterministic systems stifle spontaneous collaboration during team sessions"
+   ]
+  },
+  {
+   "representative": "Natural language flow makes GM responses feel more conversational and authentic",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    10
+   ],
+   "examples": [
+    "Natural language flow makes GM responses feel more conversational and authentic"
+   ]
+  },
+  {
+   "representative": "Human judgment is needed for interpreting player intent and social dynamics",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    10
+   ],
+   "examples": [
+    "Human judgment is needed for interpreting player intent and social dynamics"
+   ]
+  },
+  {
+   "representative": "Software struggles with nuanced judgment calls in role-playing scenarios",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    10
+   ],
+   "examples": [
+    "Software struggles with nuanced judgment calls in role-playing scenarios"
+   ]
+  },
+  {
+   "representative": "Iterative improvement is easier with language models than code-based systems",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    10
+   ],
+   "examples": [
+    "Iterative improvement is easier with language models than code-based systems"
+   ]
+  },
+  {
+   "representative": "The grounding rules exist to create structure within creative processes",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    10
+   ],
+   "examples": [
+    "The grounding rules exist to create structure within creative processes"
+   ]
+  },
+  {
+   "representative": "Mechanical enforcement would make role-play feel constrained and less engaging",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    10
+   ],
+   "examples": [
+    "Mechanical enforcement would make role-play feel constrained and less engaging"
+   ]
+  },
+  {
+   "representative": "Mechanistic code prevents adaptation during sessions",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    11
+   ],
+   "examples": [
+    "Mechanistic code prevents adaptation during sessions"
+   ]
+  },
+  {
+   "representative": "Human judgment with consistent framework preserves core value",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    11
+   ],
+   "examples": [
+    "Human judgment with consistent framework preserves core value"
+   ]
+  },
+  {
+   "representative": "Role-playing should enable structured exploration, not deterministic simulation",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    11
+   ],
+   "examples": [
+    "Role-playing should enable structured exploration, not deterministic simulation"
+   ]
+  },
+  {
+   "representative": "AI game masters must interpret and adapt rules contextually rather than simply checking boxes.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    12
+   ],
+   "examples": [
+    "AI game masters must interpret and adapt rules contextually rather than simply checking boxes."
+   ]
+  },
+  {
+   "representative": "Deterministic rule enforcement would prevent creative exploration of engineering problems.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    12
+   ],
+   "examples": [
+    "Deterministic rule enforcement would prevent creative exploration of engineering problems."
+   ]
+  },
+  {
+   "representative": "Language models can maintain boundaries while allowing role-play flexibility.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    12
+   ],
+   "examples": [
+    "Language models can maintain boundaries while allowing role-play flexibility."
+   ]
+  },
+  {
+   "representative": "Reliable structure needs to remain flexible for unpredictable engineering problem-solving.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    12
+   ],
+   "examples": [
+    "Reliable structure needs to remain flexible for unpredictable engineering problem-solving."
+   ]
+  },
+  {
+   "representative": "Simulated guidance through language models is more valuable than coded constraint enforcement.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    12
+   ],
+   "examples": [
+    "Simulated guidance through language models is more valuable than coded constraint enforcement."
+   ]
+  },
+  {
+   "representative": "Language models can simulate GM decision-making effectively",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    13
+   ],
+   "examples": [
+    "Language models can simulate GM decision-making effectively"
+   ]
+  },
+  {
+   "representative": "Code enforcement requires extensive maintenance",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    13
+   ],
+   "examples": [
+    "Code enforcement requires extensive maintenance"
+   ]
+  },
+  {
+   "representative": "The goal is training reasoning, not automated compliance",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    13
+   ],
+   "examples": [
+    "The goal is training reasoning, not automated compliance"
+   ]
+  },
+  {
+   "representative": "Game night's value depends on role-play and engineering rehearsal experiences.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    14
+   ],
+   "examples": [
+    "Game night's value depends on role-play and engineering rehearsal experiences."
+   ]
+  },
+  {
+   "representative": "Human judgment by GM is valuable for handling edge cases effectively.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    14
+   ],
+   "examples": [
+    "Human judgment by GM is valuable for handling edge cases effectively."
+   ]
+  },
+  {
+   "representative": "Creative variations and unexpected outcomes enhance learning experiences.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    14
+   ],
+   "examples": [
+    "Creative variations and unexpected outcomes enhance learning experiences."
+   ]
+  },
+  {
+   "representative": "Rules should evolve organically through team feedback and experience.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    14
+   ],
+   "examples": [
+    "Rules should evolve organically through team feedback and experience."
+   ]
+  },
+  {
+   "representative": "Real-world engineering scenarios depend more on context than rigid rule adherence.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    14
+   ],
+   "examples": [
+    "Real-world engineering scenarios depend more on context than rigid rule adherence."
+   ]
+  },
+  {
+   "representative": "Natural language refusal preserves authentic team tension and dynamics",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    15
+   ],
+   "examples": [
+    "Natural language refusal preserves authentic team tension and dynamics"
+   ]
+  },
+  {
+   "representative": "AI systems work best with consistent language model interfaces",
+   "n_claims": 2,
+   "n_runs": 1,
+   "runs": [
+    15
+   ],
+   "examples": [
+    "AI systems work best with consistent language model interfaces",
+    "Current system already operates primarily through language model interfaces"
+   ]
+  },
+  {
+   "representative": "Procedural rules handle edge cases better through natural language interpretation",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    15
+   ],
+   "examples": [
+    "Procedural rules handle edge cases better through natural language interpretation"
+   ]
+  },
+  {
+   "representative": "Mechanistic code constrains learning processes in engineering teams",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    15
+   ],
+   "examples": [
+    "Mechanistic code constrains learning processes in engineering teams"
+   ]
+  },
+  {
+   "representative": "Meaningful failure modes depend on players expressing predictions in natural language.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    16
+   ],
+   "examples": [
+    "Meaningful failure modes depend on players expressing predictions in natural language."
+   ]
+  },
+  {
+   "representative": "Determinism conflicts with the flexibility needed for creative roleplay.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    17
+   ],
+   "examples": [
+    "Determinism conflicts with the flexibility needed for creative roleplay."
+   ]
+  },
+  {
+   "representative": "Character sheets function as narrative contracts beyond simple data storage.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    17
+   ],
+   "examples": [
+    "Character sheets function as narrative contracts beyond simple data storage."
+   ]
+  },
+  {
+   "representative": "Dice rolls involve tension and narrative flow beyond mechanical outcomes.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    17
+   ],
+   "examples": [
+    "Dice rolls involve tension and narrative flow beyond mechanical outcomes."
+   ]
+  },
+  {
+   "representative": "Code-based systems reduce storytelling to mere mechanical results.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    17
+   ],
+   "examples": [
+    "Code-based systems reduce storytelling to mere mechanical results."
+   ]
+  },
+  {
+   "representative": "Grounding rules require nuanced judgment beyond pure code implementation.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    18
+   ],
+   "examples": [
+    "Grounding rules require nuanced judgment beyond pure code implementation."
+   ]
+  },
+  {
+   "representative": "Pure code systems fail with edge cases and ambiguous scenarios.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    18
+   ],
+   "examples": [
+    "Pure code systems fail with edge cases and ambiguous scenarios."
+   ]
+  },
+  {
+   "representative": "Language models use probabilistic reasoning to handle uncertainty gracefully.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    18
+   ],
+   "examples": [
+    "Language models use probabilistic reasoning to handle uncertainty gracefully."
+   ]
+  },
+  {
+   "representative": "A hybrid approach uses code for safety boundaries while preserving creative flexibility.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    18
+   ],
+   "examples": [
+    "A hybrid approach uses code for safety boundaries while preserving creative flexibility."
+   ]
+  },
+  {
+   "representative": "Prompt libraries provide structure while maintaining narrative flexibility.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    18
+   ],
+   "examples": [
+    "Prompt libraries provide structure while maintaining narrative flexibility."
+   ]
+  },
+  {
+   "representative": "Technical implementation of deterministic checks is computationally expensive",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    19
+   ],
+   "examples": [
+    "Technical implementation of deterministic checks is computationally expensive"
+   ]
+  },
+  {
+   "representative": "Players might game deterministic systems and undermine learning objectives",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    19
+   ],
+   "examples": [
+    "Players might game deterministic systems and undermine learning objectives"
+   ]
+  },
+  {
+   "representative": "Language models allow rapid iteration and adaptation for better learning outcomes",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    19
+   ],
+   "examples": [
+    "Language models allow rapid iteration and adaptation for better learning outcomes"
+   ]
+  },
+  {
+   "representative": "The human element is essential for effective role-playing game nights",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    19
+   ],
+   "examples": [
+    "The human element is essential for effective role-playing game nights"
+   ]
+  },
+  {
+   "representative": "Deterministic systems break immersion when players explore unexpected paths",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    20
+   ],
+   "examples": [
+    "Deterministic systems break immersion when players explore unexpected paths"
+   ]
+  },
+  {
+   "representative": "Nuanced judgment calls in rule application are difficult to encode in code",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    20
+   ],
+   "examples": [
+    "Nuanced judgment calls in rule application are difficult to encode in code"
+   ]
+  },
+  {
+   "representative": "LLM-based approaches enable rapid iteration and improvement",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    20
+   ],
+   "examples": [
+    "LLM-based approaches enable rapid iteration and improvement"
+   ]
+  },
+  {
+   "representative": "Emergent narratives and learning experiences are more valuable than rigid enforcement",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    20
+   ],
+   "examples": [
+    "Emergent narratives and learning experiences are more valuable than rigid enforcement"
+   ]
+  },
+  {
+   "representative": "The team's goal prioritizes creative AI interaction over deterministic constraint enforcement",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    20
+   ],
+   "examples": [
+    "The team's goal prioritizes creative AI interaction over deterministic constraint enforcement"
+   ]
+  },
+  {
+   "representative": "Simulation better mirrors real-world ambiguous conditions",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    21
+   ],
+   "examples": [
+    "Simulation better mirrors real-world ambiguous conditions"
+   ]
+  },
+  {
+   "representative": "Human agency is essential for meaningful learning outcomes",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    21
+   ],
+   "examples": [
+    "Human agency is essential for meaningful learning outcomes"
+   ]
+  },
+  {
+   "representative": "Structured frameworks allow for experimentation and adaptation",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    21
+   ],
+   "examples": [
+    "Structured frameworks allow for experimentation and adaptation"
+   ]
+  },
+  {
+   "representative": "Deterministic systems undermine the flexibility needed for effective rehearsals",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    21
+   ],
+   "examples": [
+    "Deterministic systems undermine the flexibility needed for effective rehearsals"
+   ]
+  },
+  {
+   "representative": "Natural language processing is more suitable for narrative interaction than keyword matching",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    22
+   ],
+   "examples": [
+    "Natural language processing is more suitable for narrative interaction than keyword matching"
+   ]
+  },
+  {
+   "representative": "LLM approaches are more maintainable than code changes for evolving requirements",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    22
+   ],
+   "examples": [
+    "LLM approaches are more maintainable than code changes for evolving requirements"
+   ]
+  },
+  {
+   "representative": "Human agency is better preserved through language-based rule interpretation",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    22
+   ],
+   "examples": [
+    "Human agency is better preserved through language-based rule interpretation"
+   ]
+  },
+  {
+   "representative": "Deterministic systems require extensive testing and debugging for edge cases",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    22
+   ],
+   "examples": [
+    "Deterministic systems require extensive testing and debugging for edge cases"
+   ]
+  },
+  {
+   "representative": "LLM flexibility supports exploratory engineering rehearsal better than rigid rules",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    22
+   ],
+   "examples": [
+    "LLM flexibility supports exploratory engineering rehearsal better than rigid rules"
+   ]
+  },
+  {
+   "representative": "Small teams benefit more from iterative LLM refinement than code reengineering",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    22
+   ],
+   "examples": [
+    "Small teams benefit more from iterative LLM refinement than code reengineering"
+   ]
+  },
+  {
+   "representative": "LLM approaches maintain structure while enabling creative learning experiences",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    22
+   ],
+   "examples": [
+    "LLM approaches maintain structure while enabling creative learning experiences"
+   ]
+  },
+  {
+   "representative": "Role-playing benefits from unexpected twists and improvisation",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    23
+   ],
+   "examples": [
+    "Role-playing benefits from unexpected twists and improvisation"
+   ]
+  },
+  {
+   "representative": "AI should facilitate rather than replace human decision-making",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    23
+   ],
+   "examples": [
+    "AI should facilitate rather than replace human decision-making"
+   ]
+  },
+  {
+   "representative": "Structured exploration requires nuanced judgment beyond simple code rules",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    23
+   ],
+   "examples": [
+    "Structured exploration requires nuanced judgment beyond simple code rules"
+   ]
+  },
+  {
+   "representative": "Game-based learning requires emergent properties to be valuable for engineering rehearsal",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    23
+   ],
+   "examples": [
+    "Game-based learning requires emergent properties to be valuable for engineering rehearsal"
+   ]
+  },
+  {
+   "representative": "Contextual interpretation requires human judgment that code cannot reliably capture.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    24
+   ],
+   "examples": [
+    "Contextual interpretation requires human judgment that code cannot reliably capture."
+   ]
+  },
+  {
+   "representative": "Code cannot distinguish genuine refusals from hesitant responses without human nuance.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    24
+   ],
+   "examples": [
+    "Code cannot distinguish genuine refusals from hesitant responses without human nuance."
+   ]
+  },
+  {
+   "representative": "Character sheet claims can come from multiple sources including GM notes and narrative logic.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    24
+   ],
+   "examples": [
+    "Character sheet claims can come from multiple sources including GM notes and narrative logic."
+   ]
+  },
+  {
+   "representative": "Predictive branching needs narrative causality understanding that rigid systems lack.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    24
+   ],
+   "examples": [
+    "Predictive branching needs narrative causality understanding that rigid systems lack."
+   ]
+  },
+  {
+   "representative": "Human-like reasoning is more valuable than mechanical compliance for game experience.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    24
+   ],
+   "examples": [
+    "Human-like reasoning is more valuable than mechanical compliance for game experience."
+   ]
+  },
+  {
+   "representative": "Deterministic systems cannot navigate ambiguity through natural language negotiation.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    24
+   ],
+   "examples": [
+    "Deterministic systems cannot navigate ambiguity through natural language negotiation."
+   ]
+  },
+  {
+   "representative": "LLM simulation preserves human judgment while scaling effectively.",
+   "n_claims": 1,
+   "n_runs": 1,
+   "runs": [
+    24
+   ],
+   "examples": [
+    "LLM simulation preserves human judgment while scaling effectively."
+   ]
+  }
+ ]
+}

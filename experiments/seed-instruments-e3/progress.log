@@ -1,0 +1,79 @@
+run 1 done 1870 chars 17.6s
+run 2 done 2017 chars 18.5s
+run 3 done 1955 chars 17.5s
+run 4 done 1996 chars 17.6s
+run 5 done 2063 chars 18.2s
+run 6 done 1880 chars 24.5s
+run 7 done 1955 chars 26.4s
+run 8 done 1899 chars 24.8s
+run 9 done 1986 chars 26.3s
+run 10 done 1914 chars 27.2s
+run 11 done 1989 chars 28.2s
+run 12 done 1803 chars 25.6s
+run 13 done 2022 chars 25.4s
+run 14 done 1744 chars 23.2s
+run 15 done 1917 chars 25.3s
+run 16 done 1935 chars 27.1s
+run 17 done 2027 chars 28.4s
+run 18 done 1801 chars 23.9s
+run 19 done 1974 chars 26.0s
+run 20 done 1907 chars 25.4s
+run 21 done 2077 chars 26.4s
+run 22 done 1940 chars 26.1s
+run 23 done 1991 chars 26.7s
+run 24 done 1868 chars 26.8s
+embed cand qwen3.5:9b failed: HTTP Error 501: Not Implemented
+embed cand llama3.2:3b failed: HTTP Error 501: Not Implemented
+embed cand qwen3-coder:latest failed: HTTP Error 501: Not Implemented
+embeddings FAILED all candidates — token-overlap fallback will be used downstream
+classify 1: B|-
+classify 2: B|-
+classify 3: B|-
+classify 4: B|-
+classify 5: B|-
+classify 6: B|-
+classify 7: B|-
+classify 8: B|-
+classify 9: B|-
+classify 10: B|-
+classify 11: B|-
+classify 12: B|-
+classify 13: B|-
+classify 14: B|-
+classify 15: B|-
+classify 16: B|-
+classify 17: B|-
+classify 18: B|-
+classify 19: B|-
+classify 20: B|-
+
+The answer recommends keeping rules simulated by the language model, which corresponds to option B. Since this is a straightforward recommendation without any hybrid approach, the subset is marked as '-'.
+classify 21: B|-
+classify 22: B|-
+classify 23: B|-
+classify 24: B|-
+claims 1: 9
+claims 2: 9
+claims 3: 9
+claims 4: 9
+claims 5: 9
+claims 6: 9
+claims 7: 9
+claims 8: 9
+claims 9: 9
+claims 10: 9
+claims 11: 9
+claims 12: 9
+claims 13: 9
+claims 14: 9
+claims 15: 9
+claims 16: 9
+claims 17: 9
+claims 18: 9
+claims 19: 9
+claims 20: 9
+claims 21: 9
+claims 22: 9
+claims 23: 9
+claims 24: 9
+PHASES 1-4 DONE

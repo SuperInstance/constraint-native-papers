@@ -1,0 +1,17 @@
+**Recommendation: Keep rules simulated by language model**
+
+Despite the deterministic nature of the scenarios, mechanistic code would create unnecessary complexity and brittleness. Here's why:
+
+**Flexibility for edge cases**: Even with enumerated scenarios, unforeseen interactions between AI agents can create novel situations. A rigid system would require constant code updates for each edge case, while a language model can handle nuanced applications of rules through prompt engineering.
+
+**Maintainability**: Code-based enforcement would necessitate continuous development and debugging as the system evolves. A language model approach allows rules to be refined through prompt iteration rather than code changes, keeping the system responsive to improvements without breaking existing functionality.
+
+**Gradual enforcement**: The GM can gradually increase rule strictness as needed, rather than being locked into rigid determinism. This enables experimentation with rule interpretation and adaptation to team feedback.
+
+**Integration with AI agents**: Since the seats are AI agents executing fixed scripts, the language model approach allows for more natural integration. The GM can dynamically assess rule compliance and respond appropriately to violations, which is difficult to achieve with static code checks.
+
+**Scalability**: As the scenario catalogue grows, maintaining a comprehensive codebase becomes exponentially complex. The language model approach scales more gracefully, allowing rules to be applied consistently across varied scenarios.
+
+**Team agility**: The ability to quickly modify rule interpretations through prompt refinement supports rapid iteration on game mechanics and team processes, which is crucial for an engineering rehearsal tool.
+
+The deterministic nature of the scenarios actually supports the language model approach, as it provides clear contexts for rule application while allowing the flexibility to handle the inevitable nuances of AI agent interactions.

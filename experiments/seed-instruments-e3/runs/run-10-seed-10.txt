@@ -1,0 +1,19 @@
+**Recommendation: Keep grounding rules simulated by language model**
+
+The key insight is that these grounding rules are fundamentally about *meaningful interaction* rather than *mechanical compliance*. The team's core value is engineering rehearsal through role-play, not rule-enforcement automation.
+
+**Why simulation wins:**
+
+1. **Flexibility for emergent scenarios** - Engineering rehearsals often require creative problem-solving. A deterministic system would stifle spontaneous collaboration when teams need to adapt their approaches mid-session.
+
+2. **Natural language flow** - Players engage more authentically when the GM's responses feel conversational rather than rigidly rule-based. The model can naturally interpret context and maintain narrative coherence.
+
+3. **Human judgment remains critical** - The "clean and explicit refusals" rule requires human interpretation of player intent and social dynamics. Software struggles with nuanced judgment calls.
+
+4. **Iterative improvement** - A language model approach allows continuous refinement of the GM's performance through feedback loops and prompt tuning, whereas code changes require systematic updates.
+
+5. **Preserves the spirit of play** - The grounding rules exist to create structure *within* the creative process, not replace it. Mechanical enforcement would make the experience feel constrained and less engaging.
+
+The deterministic approach would create a rigid framework that undermines the very purpose of role-play as a rehearsal tool. Instead, the team should focus on prompt engineering and model fine-tuning to ensure the AI consistently applies these rules in a way that supports creative engineering collaboration.
+
+**Bottom line**: Preserve the human-in-the-loop nature of the experience while leveraging AI to enhance rather than replace the GM's role. The rules should guide the AI's behavior, not constrain it through rigid code.

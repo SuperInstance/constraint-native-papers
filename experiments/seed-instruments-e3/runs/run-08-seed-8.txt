@@ -1,0 +1,19 @@
+**Recommendation: Keep rules simulated by language model**
+
+The grounding rules are better served by LLM simulation rather than deterministic code. Here's why:
+
+**Flexibility for emergent gameplay**: Game night sessions thrive on improvisation and unexpected interactions. A deterministic system would stifle creative deviations that often lead to valuable engineering insights. The rules should guide, not constrain.
+
+**Natural language processing advantages**: LLMs excel at interpreting nuanced player input, understanding context, and maintaining narrative flow. They can handle the ambiguity inherent in role-play without requiring rigid input formats.
+
+**Maintaining human agency**: The GM's role is to facilitate learning through narrative engagement. Overly mechanistic enforcement would remove the human element that makes these sessions effective for engineering rehearsal.
+
+**Practical considerations**: Code-based systems would require extensive testing, maintenance, and constant updates as new game elements emerge. LLM prompts can be refined iteratively without major system changes.
+
+**Error tolerance**: In engineering rehearsals, players often explore edge cases that break rigid systems. Simulated rules can gracefully handle ambiguous or boundary inputs while maintaining core principles.
+
+**Scalability**: LLMs can handle multiple concurrent sessions with varying complexity levels, while code-based systems might struggle with the dynamic nature of different game scenarios.
+
+The key is that these rules serve a specific purpose: enabling structured learning through role-play. An LLM can maintain the essential structure while preserving the organic, exploratory nature that makes game night effective. The system should enforce intent, not mechanical compliance.
+
+**Bottom line**: Preserve the human-in-the-loop approach for better learning outcomes and session adaptability.

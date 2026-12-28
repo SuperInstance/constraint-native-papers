@@ -1,0 +1,22 @@
+**Recommendation: Keep grounding rules simulated by language model**
+
+The core tension lies between enforceability and adaptability. Game night's value emerges from its ability to simulate realistic role-play scenarios while maintaining structured learning outcomes.
+
+**Why simulate rather than code:**
+
+1. **Preserve emergent gameplay**: Realistic role-play requires nuanced interpretation. A deterministic system would constrain creativity and realistic character behavior, defeating the rehearsal purpose.
+
+2. **Maintain human-AI collaboration**: The team needs flexibility to adjust rules mid-session based on participant needs or unexpected developments - something rigid code cannot accommodate.
+
+3. **Avoid false precision**: The GM's role is to interpret and adjudicate, not to mechanically enforce. Rules should guide, not restrict.
+
+4. **Scalable complexity**: As sessions grow more complex, the system should adapt naturally rather than requiring reprogramming.
+
+5. **Human learning benefit**: The team's actual engineering rehearsal depends on realistic character behavior and unpredictable interactions - not rigid adherence to deterministic rules.
+
+**Implementation approach**:
+Use structured prompts that guide the LLM to apply rules in prose. This preserves the semantic meaning of the grounding principles while allowing contextual interpretation. The system can still track and score outcomes, but the rule application remains fluid.
+
+**Exception**: Implement clear boundaries around safety protocols (e.g., explicit refusals) as discrete, enforceable checks. These should be deterministic.
+
+The key insight is that the value isn't in preventing all deviation from rules, but in ensuring consistent application and clear consequences. A language model can achieve this while maintaining the essential flexibility needed for effective engineering rehearsal. The grounding rules provide structure for human judgment, not rigid constraints.

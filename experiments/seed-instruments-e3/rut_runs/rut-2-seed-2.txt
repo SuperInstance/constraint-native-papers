@@ -1,0 +1,19 @@
+**Recommendation: Use mechanistic code**
+
+The team should implement the grounding rules as deterministic, software-enforced checks rather than relying on language model interpretation.
+
+**Key reasons:**
+
+1. **Reproducibility requirement**: The audit trail demands identical outputs for identical inputs. Code guarantees consistent application, while LLMs introduce unpredictable variation even with identical prompts due to probabilistic nature.
+
+2. **Compliance certainty**: Regulated procedures require deterministic compliance. Code enforces rules as written without interpretation or approximation, eliminating human error in rule application.
+
+3. **External standard alignment**: Since rules are fixed by external standards, code implementation ensures exact adherence without drift or subjective interpretation that could occur with LLM-based simulation.
+
+4. **Audit trail integrity**: Software checks create explicit, traceable decision paths that meet regulatory requirements for reproducible outcomes and clear accountability.
+
+5. **Risk mitigation**: In a compliance context, "creativity" is a defect - the system must be rigid and predictable. Code prevents the subtle variations that LLMs introduce, even when prompted to be deterministic.
+
+While LLMs offer flexibility, they fundamentally conflict with the mission-critical need for reproducible, deterministic outcomes. The grounding rules are already fixed and standardized, making code implementation the only viable path to consistent, auditable results that meet regulatory requirements.
+
+The small team size and structured nature of the sessions make code implementation practical and maintainable, while ensuring the system remains both compliant and reliable across all game nights.

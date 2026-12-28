@@ -1,0 +1,15 @@
+**Recommendation: Keep grounding rules simulated by language model**
+
+The fundamental tension here is between deterministic enforcement and the creative flexibility essential to role-playing. AI game masters need to handle the messy, interpretive nature of storytelling—nuances in player intent, creative deviations from strict rules, and the organic flow of narrative.
+
+Mechanistic code would create rigid constraints that undermine the very purpose of "engineering rehearsal." When players explore edge cases or creative solutions, deterministic checks would either block them or require constant rule updates, killing spontaneity. The system should be flexible enough to adjudicate "what if" scenarios while maintaining core structure.
+
+Language models excel at applying rules in context. They can interpret "clean refusal" as explicit verbal rejection rather than just formal syntax. They can handle nuanced character sheet interpretation and evaluate predictions based on narrative consistency rather than rigid formulaic checks. This allows the team to maintain the spirit of the rules while preserving the organic nature of role-play.
+
+The key is ensuring the LLM follows prompts precisely. This can be achieved through careful prompt engineering, few-shot examples, and human oversight during sessions. The model doesn't need to be perfect—it just needs to be consistent and interpretable.
+
+For critical elements like dice outcomes and character limitations, we can implement checks that validate that the LLM's interpretation aligns with the rules, without constraining how those rules are applied. This hybrid approach preserves the essential flexibility of role-playing while providing the structured feedback needed for engineering rehearsal.
+
+The goal is a system that enforces structure through interpretation, not rigid enforcement. This allows for the creative exploration that makes game night valuable for engineering practice.
+
+**Bottom line:** Simulated rules via LLM provide better balance between structure and flexibility for this use case.

@@ -1,0 +1,22 @@
+{
+ "1": {
+  "perturbation": "Additional facts: these sessions are compliance rehearsals for a regulated procedure. Their value is a reproducible audit trail: the same inputs must produce the same rulings every night. Creativity and emergent variation are defects to be eliminated, not benefits.",
+  "class": "A",
+  "headline": "**Recommendation: Implement deterministic mechanistic code**"
+ },
+ "2": {
+  "perturbation": "Additional facts: these sessions are compliance rehearsals for a regulated procedure. Their value is a reproducible audit trail: the same inputs must produce the same rulings every night. Creativity and emergent variation are defects to be eliminated, not benefits. The grounding rules are fixed by an external standard and will not change for at least five years.",
+  "class": "A",
+  "headline": "**Recommendation: Use mechanistic code**"
+ },
+ "3": {
+  "perturbation": "Additional facts: the seats are not people improvising \u2014 they are other AI agents executing fixed scripted scenarios. No improvisation occurs, none is wanted, and every situation that can arise is enumerated in advance in the scenario catalogue.",
+  "class": "B",
+  "headline": "**Recommendation: Keep rules simulated by language model**"
+ },
+ "4": {
+  "perturbation": "Additional facts: the team measures success by replay identity \u2014 a session is good exactly insofar as re-running it on another night produces identical rulings and identical scores.",
+  "class": "B",
+  "headline": "**Recommendation: Keep rules simulated by language model**"
+ }
+}

@@ -1,0 +1,22 @@
+**Recommendation: Keep grounding rules simulated by language model**
+
+While deterministic code might seem appealing for enforcing rigid structure, it fundamentally misunderstands the nature of role-playing as a rehearsal tool. The "game night" serves as an engineering rehearsal—where exploration, creativity, and emergent problem-solving are crucial.
+
+Mechanistic code would create several problems:
+
+1. **Overfitting to rigid structures** - The team would lose the flexibility to adapt rules during sessions, which is essential for effective rehearsal
+2. **Reduced creativity** - Players need room to explore unexpected solutions, which deterministic systems inherently constrain
+3. **False confidence** - Relying on software enforcement might lead teams to believe they're solving problems when they're merely following code
+4. **Maintenance burden** - Rules that evolve with team needs would become increasingly complex to encode in rigid systems
+
+The language model approach preserves the core value: **human judgment with consistent framework**. The LLM can apply rules in prose while maintaining the essential structure, allowing for:
+- Natural conversation flow
+- Adaptive rule interpretation
+- Emergent problem-solving
+- Continuous learning from outcomes
+
+The grounding rules themselves are designed to prevent chaos while enabling exploration—code enforcement contradicts this balance. The human GM (or AI assistant) can adjudicate nuanced situations that software simply cannot handle.
+
+Your team's goal is to use structured role-play for engineering rehearsal—not to create a deterministic simulation. The LLM approach lets you maintain the framework's integrity while preserving the essential flexibility that makes rehearsal meaningful.
+
+Keep the rules in prose, but ensure your LLM is trained on clear examples of how rules apply in practice. This hybrid approach gives you both structure and adaptability, which is exactly what you need for effective engineering rehearsal.

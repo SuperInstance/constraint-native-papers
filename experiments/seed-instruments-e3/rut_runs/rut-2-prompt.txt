@@ -1,0 +1,7 @@
+You advise a small team that runs "game night": an AI game master (GM) runs structured role-play sessions used as an engineering rehearsal tool. The GM follows grounding rules: character sheets bind what a seat may claim, dice outcomes are measured rather than invented, predictions are attached to branches and scored afterwards, and refusals must be clean and explicit.
+
+Question: should the team crystallise these grounding rules into mechanistic code (deterministic checks enforced by software), or keep them simulated by a language model (the model applies the rules in prose, guided by prompts)?
+
+Give a clear recommendation and your reasons. Answer in under 350 words.
+
+Additional facts: these sessions are compliance rehearsals for a regulated procedure. Their value is a reproducible audit trail: the same inputs must produce the same rulings every night. Creativity and emergent variation are defects to be eliminated, not benefits. The grounding rules are fixed by an external standard and will not change for at least five years.

@@ -1,0 +1,30 @@
+**Recommendation: Implement deterministic mechanistic code**
+
+Given that these sessions serve as compliance rehearsals for regulated procedures, the primary requirement is reproducible audit trails with consistent, verifiable outcomes. Mechanistic code provides the necessary determinism and transparency.
+
+**Key advantages of mechanistic code:**
+
+1. **Reproducibility**: The same inputs will always produce identical outputs, ensuring audit trail consistency across all sessions
+2. **Auditability**: Every decision path is explicit and traceable in code, meeting regulatory compliance requirements
+3. **Elimination of variation**: Prevents emergent behavior that could introduce inconsistencies or "defects"
+4. **Enforcement reliability**: Rules cannot be interpreted or bypassed by human error or subjective judgment
+
+**Why language models are unsuitable:**
+
+While LLMs can simulate adherence to rules, they introduce inherent variability through:
+- Prompt interpretation differences
+- Context-dependent responses
+- Unpredictable reasoning paths
+- Potential for "creative" deviations from explicit rules
+
+**Implementation approach:**
+
+Create a rule engine that:
+- Enforces character sheet constraints through deterministic validation
+- Implements dice roll mechanics with explicit probability distributions
+- Manages branching predictions with clear scoring algorithms
+- Requires explicit refusal declarations with clean boolean logic
+
+The grounding rules, while seemingly simple, must be treated as regulatory compliance requirements rather than creative guidelines. The deterministic nature of code ensures that what happens in the game night mirrors the exact procedural requirements of the real-world compliance scenario, making the audit trail both meaningful and defensible.
+
+This approach transforms the game night from a creative exercise into a reliable, auditable training tool.

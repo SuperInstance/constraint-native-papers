@@ -1,0 +1,24 @@
+**Recommendation: Keep grounding rules simulated by language model**
+
+The core tension here is between determinism and flexibility. Game night's value lies in its ability to explore "what if" scenarios while maintaining structural integrity - the rules should constrain creativity, not eliminate it.
+
+**Why simulate rather than code:**
+
+1. **Preserves emergent storytelling** - AI models excel at nuanced interpretation, allowing for subtle variations in rule application that deterministic code cannot capture.
+
+2. **Handles ambiguity gracefully** - Role-playing involves gray areas where clear-cut rules create friction. Language models can navigate ambiguous situations without breaking the game.
+
+3. **Maintains human agency** - Players need to feel they're making meaningful choices within defined constraints, not navigating rigid software interfaces.
+
+4. **Adapts to evolving gameplay** - The best game nights evolve organically. A language model can adjust rule interpretation based on the session's needs while maintaining core structure.
+
+5. **Reduces technical complexity** - Implementing deterministic rule enforcement in a dynamic role-playing environment would require extensive edge-case handling that's difficult to anticipate.
+
+**Implementation approach:**
+Use a combination of LLM-based rule interpretation with clear prompt engineering and human oversight. The AI follows rules in prose, guided by structured prompts that ensure consistency while maintaining flexibility.
+
+**Example:** Instead of "dice rolls must be verified by code," the system prompts the AI to say "Rolls are determined by the dice, but the outcome is interpreted through the lens of character abilities and situational context."
+
+This approach leverages AI's strengths in narrative interpretation while maintaining the essential tension between structure and freedom that makes game night valuable for engineering rehearsal.
+
+**Bottom line:** Structure should guide, not constrain - the AI's role is to interpret, not enforce.

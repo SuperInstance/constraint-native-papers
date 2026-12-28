@@ -1,0 +1,13 @@
+**Recommendation: Keep grounding rules simulated by language model**
+
+The core tension lies in the difference between *what* you're enforcing versus *how* you're enforcing it. These rules are fundamentally about *behavioral consistency* and *interpretive clarity*, not about deterministic state management.
+
+A deterministic code implementation would create false precision. The GM's job isn't to run a rigid system—it's to maintain narrative integrity while allowing for creative interpretation. If a player claims they "don't know" what their character would do, the system should acknowledge that uncertainty, not force a deterministic resolution.
+
+The language model approach preserves the essential human-in-the-loop nature of the experience. It allows for nuanced judgment calls, contextual interpretation, and the kind of adaptive reasoning that makes role-playing engaging. When a player says "I can't do that," the GM needs to understand the *reasoning* behind the refusal, not just whether it's code-compliant.
+
+Code-based enforcement risks creating a false sense of control while missing the real value: the collaborative interpretation of constraints. The "clean and explicit refusal" rule, for example, requires human judgment about what constitutes a genuine refusal versus an evasion. A language model can be prompted to evaluate these nuances effectively.
+
+Moreover, the iterative nature of engineering rehearsals means you'll want to adapt and refine these rules over time. A code-based system would require constant rewrites and updates, while a language model can be refined through prompt engineering and training data.
+
+The key is ensuring the language model is well-trained on examples of good GM behavior, not just the rules themselves. This maintains the integrity while preserving the flexibility needed for meaningful collaborative storytelling.

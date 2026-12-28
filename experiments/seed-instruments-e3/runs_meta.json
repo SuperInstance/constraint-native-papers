@@ -1,0 +1,146 @@
+[
+ {
+  "run": 1,
+  "seed": 1,
+  "chars": 1870,
+  "secs": 17.6
+ },
+ {
+  "run": 2,
+  "seed": 2,
+  "chars": 2017,
+  "secs": 18.5
+ },
+ {
+  "run": 3,
+  "seed": 3,
+  "chars": 1955,
+  "secs": 17.5
+ },
+ {
+  "run": 4,
+  "seed": 4,
+  "chars": 1996,
+  "secs": 17.6
+ },
+ {
+  "run": 5,
+  "seed": 5,
+  "chars": 2063,
+  "secs": 18.2
+ },
+ {
+  "run": 6,
+  "seed": 6,
+  "chars": 1880,
+  "secs": 24.5
+ },
+ {
+  "run": 7,
+  "seed": 7,
+  "chars": 1955,
+  "secs": 26.4
+ },
+ {
+  "run": 8,
+  "seed": 8,
+  "chars": 1899,
+  "secs": 24.8
+ },
+ {
+  "run": 9,
+  "seed": 9,
+  "chars": 1986,
+  "secs": 26.3
+ },
+ {
+  "run": 10,
+  "seed": 10,
+  "chars": 1914,
+  "secs": 27.2
+ },
+ {
+  "run": 11,
+  "seed": 11,
+  "chars": 1989,
+  "secs": 28.2
+ },
+ {
+  "run": 12,
+  "seed": 12,
+  "chars": 1803,
+  "secs": 25.6
+ },
+ {
+  "run": 13,
+  "seed": 13,
+  "chars": 2022,
+  "secs": 25.4
+ },
+ {
+  "run": 14,
+  "seed": 14,
+  "chars": 1744,
+  "secs": 23.2
+ },
+ {
+  "run": 15,
+  "seed": 15,
+  "chars": 1917,
+  "secs": 25.3
+ },
+ {
+  "run": 16,
+  "seed": 16,
+  "chars": 1935,
+  "secs": 27.1
+ },
+ {
+  "run": 17,
+  "seed": 17,
+  "chars": 2027,
+  "secs": 28.4
+ },
+ {
+  "run": 18,
+  "seed": 18,
+  "chars": 1801,
+  "secs": 23.9
+ },
+ {
+  "run": 19,
+  "seed": 19,
+  "chars": 1974,
+  "secs": 26.0
+ },
+ {
+  "run": 20,
+  "seed": 20,
+  "chars": 1907,
+  "secs": 25.4
+ },
+ {
+  "run": 21,
+  "seed": 21,
+  "chars": 2077,
+  "secs": 26.4
+ },
+ {
+  "run": 22,
+  "seed": 22,
+  "chars": 1940,
+  "secs": 26.1
+ },
+ {
+  "run": 23,
+  "seed": 23,
+  "chars": 1991,
+  "secs": 26.7
+ },
+ {
+  "run": 24,
+  "seed": 24,
+  "chars": 1868,
+  "secs": 26.8
+ }
+]

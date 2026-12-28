@@ -1,0 +1,15 @@
+**Recommendation: Keep grounding rules simulated by language model**
+
+The grounding rules are better implemented as simulated prose rather than mechanistic code. Here's why:
+
+**Flexibility for emergent gameplay**: The "game night" purpose is engineering rehearsal, which requires adapting to unexpected technical challenges. Mechanistic code would rigidly enforce rules, potentially breaking immersion when teams encounter novel engineering problems. A language model can interpret and apply rules contextually, maintaining the spirit of role-playing while adapting to real engineering scenarios.
+
+**Preservation of creative tension**: The "clean and explicit refusals" rule works best when players can express refusal through natural language, not fixed code paths. This preserves the authentic tension between different engineering perspectives and team dynamics.
+
+**Cultural alignment with AI tools**: The system already operates with "language model" as the primary interface. Adding deterministic code would create an unnatural friction - the AI would become a hybrid of "rule enforcer" and "storyteller," potentially confusing users who expect consistent AI behavior.
+
+**Better error handling**: When rules are procedural and simulated, the system can gracefully handle edge cases and ambiguities through natural language interpretation, rather than requiring complex rule definitions that may not cover all scenarios.
+
+**Maintainability**: Rules that exist in prompts and prose are easier to modify as the team learns what works best for their engineering rehearsals, without requiring software updates.
+
+The core value of "game night" lies in structured yet flexible role-play for engineering teams. A language model preserves both structure and adaptability, which is essential for effective engineering rehearsal. Mechanistic code would constrain the system's ability to support the team's learning process.

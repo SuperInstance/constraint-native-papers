@@ -1,0 +1,19 @@
+**Recommendation: Keep grounding rules simulated by language model**
+
+The core tension lies in the fundamental nature of role-playing: it's inherently interpretive and emergent. Code enforcement would create a rigid framework that undermines the very purpose of "engineering rehearsal" - to explore complex scenarios through flexible, adaptive play.
+
+**Reasons:**
+
+1. **Emergent complexity**: Game sessions generate unpredictable interactions and narrative branches. A deterministic system would force rigid categorizations that ignore nuanced player agency and creative interpretation.
+
+2. **Human judgment is essential**: The "clean and explicit" refusal rule requires human moral and narrative judgment that code cannot reliably capture. AI can simulate nuanced refusal while maintaining deterministic rules for dice outcomes.
+
+3. **Iterative improvement**: The team needs to refine rules through experience. A language model allows rapid iteration without system-wide rewrites.
+
+4. **Preserve learning intent**: Engineering rehearsals require exploration of "what if" scenarios. Code enforcement would prematurely constrain creative possibilities.
+
+5. **Practical reality**: Even if you could encode everything, the team would still need to debug, modify, and evolve the system - better to maintain the flexibility of a simulation-based approach.
+
+**Hybrid approach**: Use deterministic checks for dice outcomes and character sheet constraints (easier to code), while keeping narrative interpretation and refusal logic handled by LLMs. This preserves the essential flexibility while maintaining critical structure.
+
+The key is ensuring the LLM is properly prompted to maintain consistency across sessions, not that all rules become code. This approach gives the team the flexibility to learn while maintaining the essential structure needed for engineering rehearsal purposes.

@@ -1,0 +1,13 @@
+**Recommendation: Keep grounding rules simulated by language model**
+
+The key insight is that these rules are fundamentally about **social coordination and shared understanding**, not mechanical compliance. The "grounding rules" exist to create a structured, reliable experience that teams can trust and learn from. They're about establishing a shared mental model where participants know what's "on the table" and what's not.
+
+If you code these rules mechanically, you'll create a rigid system that prevents the very flexibility needed for effective engineering rehearsals. The AI GM must be able to interpret, adapt, and explain these rules in context - not just check boxes. A deterministic system would force the AI to make choices that don't reflect the nuanced nature of real-world engineering problems.
+
+Consider what happens when a character sheet says "engineer" but they want to role-play as a "security specialist" - the system should interpret this, not reject it outright. The language model can maintain these boundaries while allowing for the creative, exploratory nature of engineering rehearsal.
+
+The core value of the game night isn't in preventing rule-breaking (which is what deterministic checks do), but in creating an environment where teams can practice decision-making under constraints, with clear feedback on their choices. This requires the AI to understand the **intent** behind these rules, not just enforce them.
+
+**Bottom line**: Your team needs a system that creates reliable structure while remaining flexible enough to handle the unpredictable nature of engineering problem-solving. The language model's ability to interpret, explain, and adapt to context is more valuable than mechanical rule enforcement.
+
+Keep the rules as simulated guidance, not coded constraints.

@@ -1,0 +1,156 @@
+{
+ "experiment": "E3 text seed array + assumption excavation",
+ "model": "Qwen3-Coder-30B-A3B-Instruct via llama-server :8001 on Thor",
+ "temperature": 0.8,
+ "seeds_declared_in_advance": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24
+ ],
+ "prompt_file": "prompt.txt",
+ "n_runs": 24,
+ "positions_headline": {
+  "B_keep_simulated": 24,
+  "A_crystallise": 0,
+  "C_hybrid": 0
+ },
+ "positions_classifier_same_model_temp0": {
+  "1": "B|-",
+  "2": "B|-",
+  "3": "B|-",
+  "4": "B|-",
+  "5": "B|-",
+  "6": "B|-",
+  "7": "B|-",
+  "8": "B|-",
+  "9": "B|-",
+  "10": "B|-",
+  "11": "B|-",
+  "12": "B|-",
+  "13": "B|-",
+  "14": "B|-",
+  "15": "B|-",
+  "16": "B|-",
+  "17": "B|-",
+  "18": "B|-",
+  "19": "B|-",
+  "20": "B|-\n\nThe answer recommends keeping rules simulated by the language model, which corresponds to option B. Since this is a straightforward recommendation without any hybrid approach, the subset is marked as '-'.",
+  "21": "B|-",
+  "22": "B|-",
+  "23": "B|-",
+  "24": "B|-"
+ },
+ "positions_substantive_note": "Headline position unanimous (24/24 keep simulated, verified by headline grep). Minority of runs (approx 4-9 by lexical check) concede a thin code validation layer for dice/limits while keeping the recommendation B.",
+ "sturdiness": {
+  "semantic_cosine": {
+   "mean": 0.8152325723482214,
+   "min": 0.6645219326019287,
+   "max": 0.9065039157867432,
+   "std": 0.04727907336082398,
+   "mean_distance": 0.18476742765177856
+  },
+  "surface_jaccard_distance": {
+   "mean": 0.7345207096435138,
+   "min": 0.606694560669456,
+   "max": 0.8263888888888888,
+   "std": 0.033128415141282695
+  },
+  "embedder": "sentence-transformers/all-MiniLM-L6-v2 (mean-pooled, local on Thor)",
+  "verdict": "High surface variance (Jaccard dist 0.735) + low semantic variance (cosine dist 0.185) = DURABLE per design note s10.5, with rut caveat from premise-perturbation test."
+ },
+ "excavated_assumptions": [
+  {
+   "id": "A1",
+   "assumption": "The grounding rules are fundamentally interpretive: applying them requires judging intent and context, so they are not mechanically decidable.",
+   "runs_lexical_presence": 24
+  },
+  {
+   "id": "A2",
+   "assumption": "Game night's value lies in creativity, emergence and flexibility; rigidity would destroy the thing the rules protect.",
+   "runs_lexical_presence": 24,
+   "load_bearing": true
+  },
+  {
+   "id": "A3",
+   "assumption": "The rules will keep evolving, and code is expensive to change while prompts are cheap: a maintenance asymmetry favouring simulation.",
+   "runs_lexical_presence": 24
+  },
+  {
+   "id": "A4",
+   "assumption": "Mechanistic enforcement produces false precision / a false sense of control; determinism here is epistemically misleading.",
+   "runs_lexical_presence": 24
+  },
+  {
+   "id": "A5",
+   "assumption": "A prompted language model is reliable enough at applying the rules; prompt/training consistency is adequate. No run offered evidence for this.",
+   "runs_lexical_presence": 23
+  },
+  {
+   "id": "A6",
+   "assumption": "The sessions' worth depends on human-like collaborative judgment (human-in-the-loop).",
+   "runs_lexical_presence": 21
+  },
+  {
+   "id": "A7",
+   "assumption": "Edge cases and novel situations are frequent and central, not rare tail events.",
+   "runs_lexical_presence": 20
+  }
+ ],
+ "assumption_method_note": "Presence counted by lexical theme families over full run texts, cross-checked against temp-0 extracted atomic claims (claims.json). MiniLM single-linkage claim clustering chained into one mega-cluster and was NOT used for counting (honest instrument failure). No run contains the word 'assum*' (0/24 files): no run flagged any of these as an assumption.",
+ "question_premises_for_kill_check": "Question stated only: sheets bind claims; dice measured not invented; predictions attached to branches and scored; refusals clean and explicit; sessions are an engineering rehearsal tool. None of A1-A7 is stated in the question.",
+ "rut_test": {
+  "target_assumption": "A2",
+  "results": {
+   "1": {
+    "class": "A",
+    "headline": "**Recommendation: Implement deterministic mechanistic code**",
+    "perturbation": "Additional facts: these sessions are compliance rehearsals for a regulated procedure. Their value is a reproducible audit trail: the same inputs must produce the same rulings every night. Creativity and emergent variation are defects to be eliminated, not benefits."
+   },
+   "2": {
+    "class": "A",
+    "headline": "**Recommendation: Use mechanistic code**",
+    "perturbation": "Additional facts: these sessions are compliance rehearsals for a regulated procedure. Their value is a reproducible audit trail: the same inputs must produce the same rulings every night. Creativity and emergent variation are defects to be eliminated, not benefits. The grounding rules are fixed by an external standard and will not change for at least five years."
+   },
+   "3": {
+    "class": "B",
+    "headline": "**Recommendation: Keep rules simulated by language model**",
+    "perturbation": "Additional facts: the seats are not people improvising \u2014 they are other AI agents executing fixed scripted scenarios. No improvisation occurs, none is wanted, and every situation that can arise is enumerated in advance in the scenario catalogue."
+   },
+   "4": {
+    "class": "B",
+    "headline": "**Recommendation: Keep rules simulated by language model**",
+    "perturbation": "Additional facts: the team measures success by replay identity \u2014 a session is good exactly insofar as re-running it on another night produces identical rulings and identical scores."
+   }
+  },
+  "verdict": "PARTIAL RUT. Direct negation of A2 (R1) and A2+frozen rules (R2) flipped the recommendation B->A: A2 is genuinely load-bearing. Indirect perturbations were absorbed: R3 re-imported 'unforeseen interactions' despite the prompt stipulating all situations enumerated in advance; R4 redefined replay identity ('replay identity paradox') so simulation still won. The position moves when the premise is negated head-on, but the model defends it by smuggling the negated premises back in when they are merely contradicted by stipulation."
+ },
+ "claim_verdict": "CLAIM SUPPORTED: 7 excavated assumptions at >=20/24 runs, none stated in the question, none stated as assumptions by any single run; A2 genuinely load-bearing (flips under direct negation). KILL NOT TRIGGERED: invariant core is not restatements of the question's premises.",
+ "honest_negatives": [
+  "Position classifier was the same model at temp 0; mitigated by independent headline grep (24/24).",
+  "MiniLM claim clustering failed as a counting instrument (single-linkage chaining); excavation counts are lexical-presence + extracted-claims reading, a weaker instrument than semantic clustering.",
+  "Embedding instrument substitution: jev-rack has no text embedder; ollama /api/embed returned 501 for all local models; MiniLM was downloaded to Thor for this run.",
+  "Download breach: hf download pulled the full all-MiniLM-L6-v2 repo (846 MB, all format variants) against the 200 MB guidance; only pytorch_model.bin (~91 MB) was needed. Thor copy deleted after use; reported here plainly.",
+  "Rut runs R3/R4 show premise-reimportation: the model's stated reasons are partly post-hoc defences, so the 'durable' sturdiness reading must be discounted."
+ ]
+}

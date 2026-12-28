@@ -1,0 +1,17 @@
+**Recommendation: Keep rules simulated by language model**
+
+While deterministic code might seem appealing for enforcing rigor, it would fundamentally undermine the game's purpose as an engineering rehearsal tool. Here's why:
+
+**Flexibility is crucial**: Engineering rehearsals require adapting to unexpected technical challenges. Rigid code would force artificial constraints that prevent genuine exploration of edge cases. When engineers encounter novel problems, they need the GM to respond naturally, not as a programmed decision tree.
+
+**Human judgment remains essential**: The grounding rules work because they're interpreted by human-like reasoning. A language model can simulate the GM's decision-making process without creating artificial determinism. The model can assess whether a character's action violates their sheet, whether dice rolls are properly measured, and whether refusals are clean—while maintaining the fluidity required for effective rehearsal.
+
+**Scalability concerns**: Code-based enforcement requires extensive maintenance for every rule variation. A language model can handle nuanced interpretations and adapt to new scenarios without reprogramming. The prompt engineering approach allows for refinement without disrupting core functionality.
+
+**Preserving the learning experience**: The goal is training engineers to think through complex scenarios. Rigid mechanics would transform the experience into a compliance exercise rather than a creative problem-solving session. Engineers need to understand the *reasoning* behind rules, not just pass automated checks.
+
+**Technical reality**: Current language models can reliably apply these grounding rules in prose without significant risk of bypassing them. The model's ability to reason about the rules' intent is more valuable than mechanical enforcement.
+
+**Bottom line**: A simulated GM preserves the core value of the tool while maintaining the flexibility needed for effective engineering rehearsal.
+
+The rules should guide, not constrain.

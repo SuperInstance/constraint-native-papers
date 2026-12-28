@@ -1,0 +1,21 @@
+**Recommendation: Keep grounding rules simulated by language model**
+
+The fundamental tension here is between determinism and creativity. Game night's value lies in structured yet emergent role-play, where the AI GM must balance rule enforcement with narrative fluidity.
+
+**Why simulate rather than code:**
+
+1. **Preserves emergent storytelling**: The best engineering rehearsals arise from unexpected interactions. Rigid code would constrain creative problem-solving and spontaneous decision-making that mirrors real engineering challenges.
+
+2. **Maintains human-AI collaboration**: The GM needs to interpret ambiguous situations, handle edge cases, and adapt to team dynamics—tasks requiring contextual understanding beyond deterministic rules.
+
+3. **Avoids over-constraining**: Engineering rehearsal requires exploring "what if" scenarios. Hard-coded rules would limit the GM's ability to handle novel situations or adjust difficulty dynamically.
+
+4. **Scales better**: As teams grow, the complexity of interactions increases exponentially. Language models can handle this complexity without requiring ever-expanding rule sets.
+
+5. **Preserves the human element**: The grounding rules exist to create structure that supports learning, not to replace human judgment in interpreting and applying them.
+
+**Implementation approach**: Use the language model as a sophisticated rule interpreter that applies the rules in prose, guided by carefully crafted prompts that encode the grounding principles while allowing for narrative flexibility.
+
+The team should focus on creating a prompt framework that ensures the AI consistently interprets and applies rules, rather than trying to code every possible scenario. This hybrid approach preserves both structure and creativity, which are essential for effective engineering rehearsal.
+
+**Bottom line**: Code the intent, not the execution. Let the language model be the interpreter of the rules, not the enforcer.

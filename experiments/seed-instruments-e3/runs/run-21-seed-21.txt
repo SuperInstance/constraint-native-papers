@@ -1,0 +1,21 @@
+**Recommendation: Keep grounding rules simulated by language model**
+
+While deterministic code might seem appealing for enforcing consistency, it fundamentally misunderstands the nature of role-playing and engineering rehearsal. The grounding rules exist to create a structured yet flexible environment where teams can explore complex scenarios safely.
+
+**Why simulation wins:**
+
+1. **Flexibility for emergent scenarios** - Engineering rehearsals often require adapting to unexpected technical challenges. A deterministic system would rigidly enforce constraints that prevent creative problem-solving.
+
+2. **Human judgment remains crucial** - The GM's role isn't just rule enforcement but interpreting ambiguous situations, managing team dynamics, and ensuring learning outcomes. These require human discretion, not automated checks.
+
+3. **Iterative improvement** - Teams need to experiment with rule variations during rehearsals. Code-based enforcement would make experimentation costly and slow.
+
+4. **Real-world fidelity** - Production environments rarely follow perfectly deterministic rules. Simulation better mirrors actual engineering contexts where ambiguity and judgment are essential.
+
+5. **Maintenance burden** - Keeping code updated as teams discover new rehearsal patterns, discover new constraints, or want to add new mechanics would create ongoing technical debt.
+
+The key insight is that these aren't "rules" but "frameworks" for structured exploration. The deterministic elements (character sheet boundaries, dice mechanics) can be handled through well-designed prompts and data validation, while the judgment calls (interpretation of ambiguous scenarios, adaptive responses) require human flexibility.
+
+The engineering team benefits most from a system that simulates the structure while preserving the human agency necessary for meaningful rehearsal and learning.
+
+**Bottom line:** Code enforcement would make the system too rigid for its own good, potentially undermining the very flexibility that makes these rehearsals valuable for engineering preparation.

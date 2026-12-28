@@ -1,0 +1,19 @@
+**Recommendation: Keep grounding rules simulated by language model**
+
+The fundamental tension here is between determinism and the creative flexibility essential to role-playing. Here's why the simulated approach is superior:
+
+**Flexibility for emergent storytelling**: Game nights thrive on unexpected interactions and creative problem-solving. A deterministic system would rigidly constrain narrative flow, forcing players into predetermined paths that stifle the very improvisation the tool aims to develop.
+
+**Human judgment remains crucial**: The grounding rules require nuanced interpretation—what constitutes a "clean refusal"? How does one measure "prediction attached to branches"? These require human judgment, not mechanical enforcement.
+
+**Technical complexity and maintenance**: Implementing deterministic checks for all edge cases would be computationally expensive and prone to bugs. Each rule would need precise, unambiguous specification—impossible for complex social dynamics and creative scenarios.
+
+**The spirit vs. letter of rules**: The value lies in the principles, not mechanical enforcement. Players learn through experience, not rigid compliance. A language model can apply principles flexibly while maintaining consistency.
+
+**Practical limitations**: Players might game the system, creating artificial constraints that undermine the learning objective. The goal is skill development, not rule-following.
+
+**Maintainability**: A language model approach allows rapid iteration and adaptation as the team learns what works best.
+
+The AI should act as an intelligent facilitator, not a rigid enforcer. This preserves the dynamic nature of role-playing while still providing the structured framework needed for engineering rehearsal. The grounding rules function best as principles to guide interpretation, not as deterministic constraints.
+
+**Bottom line**: Preserve the human element that makes game night effective for developing engineering skills.

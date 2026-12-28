@@ -1,0 +1,17 @@
+**Recommendation: Keep rules simulated by language model**
+
+The team's success metric of "replay identity" directly contradicts deterministic code implementation. If the GM is a language model, it can maintain consistent interpretation of rules through careful prompt engineering and fine-tuning, while still allowing for the nuanced, context-sensitive application that role-playing requires.
+
+Code-based enforcement would create several critical problems:
+
+1. **Rigidity**: Deterministic checks cannot handle the ambiguity inherent in role-playing decisions. A player's "refusal" might be subtle or context-dependent, impossible to capture in rigid conditional logic.
+
+2. **False negatives**: Players might be unfairly rejected for legitimate actions that don't fit a hardcoded pattern, undermining trust in the system.
+
+3. **Replay identity paradox**: Code enforcement would make rulings mechanically identical, but true replay identity requires the same *interpretation* of rules across sessions, not identical mechanical outcomes.
+
+4. **Maintenance burden**: As rules evolve, code changes require constant updates, while prompt-based systems can adapt through training without breaking existing functionality.
+
+The language model approach allows for consistent, reproducible rulings while preserving the flexibility needed for meaningful role-play. Through careful prompt design, the model can reliably apply grounding rules in prose, ensuring that the same scenario produces identical rulings across sessions. This approach leverages AI's natural ability to understand context and apply rules flexibly while maintaining the deterministic outcomes required for the team's success metrics.
+
+The key is training the model to be consistent, not enforcing rigid code.

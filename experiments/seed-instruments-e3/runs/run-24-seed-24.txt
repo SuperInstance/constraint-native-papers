@@ -1,0 +1,21 @@
+**Recommendation: Keep rules simulated by language model**
+
+The grounding rules are better served by LLM simulation rather than deterministic code because they require contextual interpretation and nuanced judgment that code cannot reliably capture.
+
+**Key reasons:**
+
+1. **Contextual flexibility**: The "clean and explicit" refusal rule needs human judgment to distinguish genuine refusals from hesitant responses. Code would miss subtle cues like tone, body language, or character motivation that determine if a refusal is "clean."
+
+2. **Complexity of character sheets**: These bind what players can claim, but players may reference their own sheet information, the GM's notes, or derive claims through narrative logic. Code cannot reliably parse all valid claim sources.
+
+3. **Predictive branching**: Predictions must be attached to branches with semantic meaning for scoring. This requires understanding narrative causality - something LLMs, guided by prompts, can handle better than rigid rule engines.
+
+4. **Maintainability**: Game night sessions evolve; rules need adaptation. Code changes are costly, while prompt refinements allow rapid iteration.
+
+5. **Human agency**: The team wants "engineers rehearsing" - meaning they need human-like reasoning, not mechanical compliance. LLMs can simulate the GM's interpretive role while maintaining consistency.
+
+6. **Error handling**: When players disagree about rule applications, the LLM can navigate ambiguity through natural language negotiation, something deterministic systems cannot do.
+
+**Implementation**: Use structured prompts that guide the LLM to apply rules in prose, with clear examples and consistency checks rather than enforcing rigid code.
+
+The goal is human-like judgment, not mechanical compliance. LLM simulation preserves the essential human element while providing consistency and scalability.

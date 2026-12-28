@@ -1,0 +1,13 @@
+**Recommendation: Keep grounding rules simulated by language model**
+
+The core tension here is between determinism and flexibility. Game night's value lies in its ability to adapt to emergent storytelling while maintaining structure. A deterministic code implementation would create rigid, inflexible systems that can't handle the nuanced edge cases that arise in creative roleplay.
+
+Consider the practical implications: character sheets aren't just data structures—they're narrative contracts. A language model can interpret "the character's strength is 12" and understand that this means they can lift heavy objects, but also that they can't exceed their physical limits in creative ways. A code implementation might enforce literal bounds that stifle emergent storytelling.
+
+Dice mechanics require interpretive flexibility. In a structured roleplay session, "roll 1d20 + 2" isn't just about generating a number—it's about creating tension and narrative flow. A language model can understand that a high roll might lead to a dramatic success, while a low roll can create interesting complications. Code would reduce this to mechanical outcomes, losing the storytelling dimension.
+
+The "clean refusals" requirement is particularly challenging for code-based systems. Refusals must be explicit and complete, but language models can naturally model the nuanced refusal process—characters saying "I refuse to accept your interpretation of events" while still being engaged with the narrative.
+
+More importantly, the team's goal is to use roleplay as an engineering rehearsal tool. This requires flexibility in how scenarios unfold, not rigid enforcement of rules. The language model can simulate the social dynamics and creative processes that make these sessions valuable, while still maintaining the core structure that makes them useful for engineering practice.
+
+The mechanical enforcement of rules is better handled through player behavior modeling and narrative feedback systems, rather than rigid software implementations.
