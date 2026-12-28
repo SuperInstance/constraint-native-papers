@@ -1,0 +1,208 @@
+{
+ "experiment": "h2-real-family-csi-snap",
+ "budget_B": 12,
+ "seasons": 6,
+ "tasks_per_season": 20,
+ "tau": {
+  "bytes": 30000,
+  "rmse": 0.35,
+  "lat_s": 2.0,
+  "breath_err": 0.03
+ },
+ "param_names": [
+  "db_abs",
+  "db_rel",
+  "step",
+  "hyst",
+  "heartbeat_ticks",
+  "confirm_ticks"
+ ],
+ "param_levels": [
+  [
+   "0.1",
+   "0.2",
+   "0.4"
+  ],
+  [
+   "0.005",
+   "0.01",
+   "0.02"
+  ],
+  [
+   "0.25",
+   "0.5",
+   "1.0"
+  ],
+  [
+   "0.05",
+   "0.1",
+   "0.2"
+  ],
+  [
+   "50",
+   "100",
+   "200"
+  ],
+  [
+   "0",
+   "1",
+   "2"
+  ]
+ ],
+ "default_config_task0_metrics": {
+  "bytes": 23584,
+  "rmse": 0.3267,
+  "latencies": [
+   0.7,
+   0.3
+  ],
+  "breathing_peak_hz": 0.25,
+  "breath_err": 0.0
+ },
+ "worlds": [
+  {
+   "world": "real",
+   "continuity_pearson": 0.173,
+   "season_mean_score": {
+    "random": [
+     -0.3933,
+     -0.4122,
+     -0.4158,
+     -0.4056,
+     -0.3845,
+     -0.4029
+    ],
+    "grid": [
+     -0.407,
+     -0.4448,
+     -0.4223,
+     -0.4008,
+     -0.3769,
+     -0.4166
+    ],
+    "learned": [
+     -0.4041,
+     -0.5086,
+     -0.4117,
+     -0.4505,
+     -0.3634,
+     -0.3838
+    ]
+   },
+   "season_certified_count_of_20": {
+    "random": [
+     2,
+     3,
+     4,
+     7,
+     3,
+     7
+    ],
+    "grid": [
+     2,
+     3,
+     6,
+     4,
+     4,
+     4
+    ],
+    "learned": [
+     5,
+     0,
+     5,
+     3,
+     3,
+     1
+    ]
+   },
+   "learned_experience_evals": 1440
+  },
+  {
+   "world": "scrambled-control",
+   "continuity_pearson": 0.017,
+   "season_mean_score": {
+    "random": [
+     -0.4028,
+     -0.4192,
+     -0.421,
+     -0.4213,
+     -0.3844,
+     -0.4172
+    ],
+    "grid": [
+     -0.4054,
+     -0.4035,
+     -0.4242,
+     -0.4129,
+     -0.3882,
+     -0.4092
+    ],
+    "learned": [
+     -0.399,
+     -0.4005,
+     -0.4085,
+     -0.402,
+     -0.3899,
+     -0.4144
+    ]
+   },
+   "season_certified_count_of_20": {
+    "random": [
+     8,
+     4,
+     6,
+     8,
+     4,
+     5
+    ],
+    "grid": [
+     5,
+     5,
+     7,
+     5,
+     5,
+     9
+    ],
+    "learned": [
+     4,
+     2,
+     3,
+     3,
+     1,
+     2
+    ]
+   },
+   "learned_experience_evals": 1440
+  }
+ ],
+ "summary": {
+  "real": {
+   "certified_rate_seasons3_6": {
+    "random": 0.2625,
+    "grid": 0.225,
+    "learned": 0.15
+   },
+   "certified_rate_all_seasons": {
+    "random": 0.2167,
+    "grid": 0.1917,
+    "learned": 0.1417
+   },
+   "learned_over_best_baseline_seasons3_6": 0.571
+  },
+  "scrambled-control": {
+   "certified_rate_seasons3_6": {
+    "random": 0.2875,
+    "grid": 0.325,
+    "learned": 0.1125
+   },
+   "certified_rate_all_seasons": {
+    "random": 0.2917,
+    "grid": 0.3,
+    "learned": 0.125
+   },
+   "learned_over_best_baseline_seasons3_6": 0.346
+  }
+ },
+ "wall_s": 325.8,
+ "unique_real_evaluations_cached": 10547
+}
