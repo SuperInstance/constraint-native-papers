@@ -1,0 +1,30 @@
+{
+  "baseline_delta0": {"bytes": 194764800, "syncs": 1024000, "note": "modelled denominator, as in the original claim"},
+  "arms": {
+    "loopback_unoq1": {
+      "1": {"bytes": 17978272, "syncs": 5068, "applied": 5068, "delivery": 1.0, "rx_staleness": 6.5848, "est_staleness_sender": 6.5846},
+      "2": {"bytes": 3006912, "syncs": 750, "applied": 750, "delivery": 1.0, "rx_staleness": 11.4803, "est_staleness_sender": 11.4754},
+      "3": {"bytes": 296656, "syncs": 72, "applied": 72, "delivery": 1.0, "rx_staleness": 13.9259, "est_staleness_sender": 13.9179},
+      "4": {"bytes": 12480, "syncs": 3, "applied": 3, "delivery": 1.0, "rx_staleness": 14.1830, "est_staleness_sender": 14.1763},
+      "8": {"bytes": 0, "syncs": 0, "applied": 0, "delivery": 1.0, "rx_staleness": 14.1905, "est_staleness_sender": 14.1839}
+    },
+    "wifi_orin_to_thor": {
+      "1": {"bytes": 17978272, "syncs": 5068, "applied": 5068, "delivery": 1.0, "rx_staleness": 6.951, "est_staleness_sender": 6.951},
+      "2": {"bytes": 3006912, "syncs": 750, "applied": 750, "delivery": 1.0, "rx_staleness": 12.052, "est_staleness_sender": 12.046},
+      "3": {"bytes": 296656, "syncs": 72, "applied": 72, "delivery": 1.0, "rx_staleness": 14.663, "est_staleness_sender": 14.651},
+      "4": {"bytes": 12480, "syncs": 3, "applied": 3, "delivery": 1.0, "rx_staleness": 14.961, "est_staleness_sender": 14.951},
+      "8": {"bytes": 0, "syncs": 0, "applied": 0, "delivery": 1.0, "rx_staleness": 14.973, "est_staleness_sender": 14.963}
+    },
+    "wifi_thor_to_orin": {
+      "1": {"bytes": 17978272, "syncs": 5068, "applied": 4898, "delivery": 0.9665, "rx_staleness": 6.6607, "est_staleness_sender": 6.5846},
+      "2": {"bytes": 3006912, "syncs": 750, "applied": 750, "delivery": 1.0, "rx_staleness": 11.4803, "est_staleness_sender": 11.4754},
+      "3": {"bytes": 296656, "syncs": 72, "applied": 72, "delivery": 1.0, "rx_staleness": 13.9259, "est_staleness_sender": 13.9179},
+      "4": {"bytes": 12480, "syncs": 3, "applied": 3, "delivery": 1.0, "rx_staleness": 14.1830, "est_staleness_sender": 14.1763},
+      "8": {"bytes": 0, "syncs": 0, "applied": 0, "delivery": 1.0, "rx_staleness": 14.1905, "est_staleness_sender": 14.1839}
+    }
+  },
+  "kill_criteria": {
+    "a_wifi_delta2_reduction_below_10x_while_loopback_above_40x": "not triggered (64.8x on all links)",
+    "b_staleness_delta4_below_3x_delta3_any_link": "TRIGGERED on all links (ratios 1.018-1.020) - cliff is a saturation artefact"
+  }
+}
