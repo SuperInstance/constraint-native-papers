@@ -1,0 +1,20 @@
+VERDICT RULE — guarded-mixture e-process follow-up, ProArt lane
+Written BEFORE the guarded run is executed. ProArt local date: 2026-12-27.
+
+Guard under test: per-step factor  e~_i = (1-eps) * e_i + eps * 1,
+eps = 0.01 fixed a priori, e_i = P_model(y_i) / 0.5 (frozen head, base-rate null),
+computed in log space from log_softmax. Naive and log-space-stable variants are
+computed on the same trained head and the same streams in the same run.
+
+CURED requires ALL of:
+  (a) shifted stream, guarded: min log10 E over the full trajectory > -300
+      (E never exactly 0, never below 1e-300);
+  (b) shifted stream, guarded: worst single-step drop in log10 E <= 2.05 dex
+      (construction bound is |log10 eps| = 2.00; 0.05 tolerance for float error);
+  (c) in-distribution cost: final log10 E (guarded) >= 0.98 * final log10 E
+      (naive, same run) — i.e. relative evidence cost <= 2%;
+  (d) in-distribution detection delay: steps to first log10 E >= 2 (E >= 100,
+      Ville alpha = 0.01) for guarded <= 1.25 * steps for naive.
+
+If (a)/(b) hold but (c) or (d) fails: verdict = "crash cured, cost exceeds bound".
+If (a) fails: verdict = "not cured". The verdict is reported either way.
