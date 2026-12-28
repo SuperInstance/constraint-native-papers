@@ -1,0 +1,149 @@
+{
+ "node": "orin",
+ "arms": {
+  "cont": [
+   {
+    "delta": 2,
+    "leg": "up",
+    "syncs": 0,
+    "refusals": 2,
+    "seconds": 19
+   },
+   {
+    "delta": 5,
+    "leg": "up",
+    "syncs": 0,
+    "refusals": 2,
+    "seconds": 20
+   },
+   {
+    "delta": 10,
+    "leg": "up",
+    "syncs": 0,
+    "refusals": 2,
+    "seconds": 20
+   },
+   {
+    "delta": 20,
+    "leg": "up",
+    "syncs": 0,
+    "refusals": 1,
+    "seconds": 20
+   },
+   {
+    "delta": 40,
+    "leg": "up",
+    "syncs": 0,
+    "refusals": 1,
+    "seconds": 20
+   },
+   {
+    "delta": 40,
+    "leg": "down",
+    "syncs": 0,
+    "refusals": 6,
+    "seconds": 20
+   },
+   {
+    "delta": 20,
+    "leg": "down",
+    "syncs": 0,
+    "refusals": 1,
+    "seconds": 20
+   },
+   {
+    "delta": 10,
+    "leg": "down",
+    "syncs": 0,
+    "refusals": 1,
+    "seconds": 20
+   },
+   {
+    "delta": 5,
+    "leg": "down",
+    "syncs": 0,
+    "refusals": 1,
+    "seconds": 20
+   },
+   {
+    "delta": 2,
+    "leg": "down",
+    "syncs": 0,
+    "refusals": 1,
+    "seconds": 20
+   }
+  ],
+  "wiped": [
+   {
+    "delta": 2,
+    "leg": "up",
+    "syncs": 0,
+    "refusals": 2,
+    "seconds": 19
+   },
+   {
+    "delta": 5,
+    "leg": "up",
+    "syncs": 0,
+    "refusals": 2,
+    "seconds": 19
+   },
+   {
+    "delta": 10,
+    "leg": "up",
+    "syncs": 0,
+    "refusals": 1,
+    "seconds": 19
+   },
+   {
+    "delta": 20,
+    "leg": "up",
+    "syncs": 0,
+    "refusals": 1,
+    "seconds": 19
+   },
+   {
+    "delta": 40,
+    "leg": "up",
+    "syncs": 0,
+    "refusals": 2,
+    "seconds": 19
+   },
+   {
+    "delta": 40,
+    "leg": "down",
+    "syncs": 0,
+    "refusals": 2,
+    "seconds": 19
+   },
+   {
+    "delta": 20,
+    "leg": "down",
+    "syncs": 0,
+    "refusals": 3,
+    "seconds": 19
+   },
+   {
+    "delta": 10,
+    "leg": "down",
+    "syncs": 0,
+    "refusals": 1,
+    "seconds": 19
+   },
+   {
+    "delta": 5,
+    "leg": "down",
+    "syncs": 0,
+    "refusals": 0,
+    "seconds": 19
+   },
+   {
+    "delta": 2,
+    "leg": "down",
+    "syncs": 0,
+    "refusals": 0,
+    "seconds": 19
+   }
+  ]
+ }
+}
