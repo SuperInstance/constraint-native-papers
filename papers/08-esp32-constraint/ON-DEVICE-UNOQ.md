@@ -81,3 +81,28 @@ cleared by its own kill-server, as recorded) and re-tested.
   toolchain, ETA ~46 min at check time); the MCU route may open
   independently of the Linux side once it lands.
 - Still no on-device measurements. E1a–E1c remain queued, unchanged.
+
+## Update — board moved to the Orin, 2026-12-27 ~15:08 AKST
+
+Casey unplugged the Uno Q from the ProArt and plugged it into the
+Orin (Jetson Orin Nano, kernel 6.8.12-1021-tegra). Checked from the
+Orin over SSH within minutes of the move.
+
+- **Found, clean enumeration:** `lsusb` shows Bus 001 Device 006,
+  ID 2341:0078 "Arduino SA Uno Q - uno-q", serial 577674802 — the
+  same board. dmesg shows a single attach at uptime 4626 s:
+  tegra-xusb registered the device and cdc_acm bound it as
+  `/dev/ttyACM0`. No brownout/disconnect cycling (contrast the
+  early ProArt session).
+- **Interfaces:** the composite descriptor carries the ADB
+  interface (vendor-specific class 255 / subclass 66 / protocol 1)
+  plus the CDC ACM comm + data pair — the full composite is
+  presented to this host, as on the ProArt.
+- **Serial:** `/dev/ttyACM0` present; a 6 s listen at 115200 baud
+  returned 0 bytes — factory MCU firmware still silent, as before.
+- **adb state: not testable from the Orin yet — there is no adb
+  binary installed on that box.** The board-side question (does
+  adbd complete its handshake on a fresh host with the good cord?)
+  stays open until adb is installed there; that install is the
+  recorded next step. No claim made either way.
+- Still no on-device measurements. E1a–E1c remain queued, unchanged.
