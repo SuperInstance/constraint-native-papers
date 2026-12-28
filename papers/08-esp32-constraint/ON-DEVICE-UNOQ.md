@@ -1,6 +1,7 @@
 # Paper 08 — on-device addendum: Arduino Uno Q bring-up (2026-12-27)
 
-**Status: BRING-UP PARTIAL — NO ON-DEVICE MEASUREMENTS EXIST YET.**
+**Status: LINUX SIDE REACHED VIA ADB ON THE ORIN (2026-12-27 ~15:12
+AKST) — see the last update. NO ON-DEVICE MEASUREMENTS EXIST YET.**
 This addendum records the state honestly so the E1→E3 ladder's first
 real step is on record. Nothing below is a hardware result; paper 08's
 numbers remain simulation-only (csi-snap 134,400 B fixed vs 23,584 B
@@ -106,3 +107,96 @@ Orin over SSH within minutes of the move.
   stays open until adb is installed there; that install is the
   recorded next step. No claim made either way.
 - Still no on-device measurements. E1a–E1c remain queued, unchanged.
+
+## Update — adb installed on the Orin: board is ONLINE, 2026-12-27 ~15:12 AKST
+
+The recorded next step was done: `android-tools-adb` installed on
+the Orin from the Ubuntu archive (adb 1.0.41 / platform-tools
+34.0.4). Result, exactly as observed:
+
+- **First contact state:** `adb devices` (run as the `casey` user)
+  reported `577674802  no permissions (missing udev rules?)` — a
+  host-side device-node access issue, not a board state.
+- **Root-server test:** with the adb server run under sudo,
+  `adb devices` reported **`577674802  device`** — online — and
+  stayed online across repeated polls.
+- **Permanent fix:** udev rule
+  `/etc/udev/rules.d/51-arduino-unoq.rules` (VID 2341, PID 0078,
+  MODE 0666 + uaccess) added on the Orin; after a server restart the
+  plain user-level `adb devices` also reports `device`.
+- **Verdict on the ProArt "offline":** the board's adbd handshakes
+  fine on a fresh host with the good cord. The persistent ProArt
+  `offline` was a ProArt-host-side problem (its adb stack / GlideX
+  interference are the standing suspects), NOT a board fault and NOT
+  incomplete first-boot provisioning. Blocker 1 above is retired.
+
+**Shell access confirmed** (`adb shell`, user `arduino`, uid 1000,
+member of sudo/docker/dialout groups):
+
+- `Linux uno-q 6.16.7-g0dd6551ae96b aarch64`, **Debian GNU/Linux 13
+  (trixie) 13.1**, uptime normal, load ~0.
+- RAM 3.7 GB total (~3.3 GB available); root filesystem 9.8 GB on
+  eMMC, 3.0 GB free (69% used).
+- Running services include **adbd**, **arduino-app-cli** (App CLI
+  daemon), **arduino-router** + **arduino-router-serial** (MCU
+  bridge), docker + containerd (Arduino Apps runtime), lightdm,
+  NetworkManager.
+- Board-side **arduino-cli 1.3.1** is installed at `/usr/bin`, and
+  the **`arduino:zephyr` core 0.51.0 is already installed on the
+  board itself** — the slow ProArt-side core download is not needed
+  for the board's own toolchain.
+- `/home/arduino/ArduinoApps` exists and is empty: no apps deployed
+  yet. `arduino-cli board list` over adb returned empty (the router
+  service owns the MCU path; enumeration route still to be mapped).
+
+**App Lab-less route works:** the App CLI daemon + arduino-router
+services are running on the board, so the app/sketch workflow is
+reachable over adb + arduino-cli without the App Lab GUI. What
+remains unmapped: the exact sketch-upload path to the STM32U5 from
+this shell, and whether the zephyr toolchain on the board can
+compile locally or expects host-side builds.
+
+- Still no on-device measurements. E1a–E1c remain queued; the path
+  to them is now through this adb shell instead of the ProArt.
+
+## Update — BOARD PROGRAMMABLE; queue remade and flashed (2026-12-27 ~16:0x AKST)
+
+The Orin move unblocked everything except serial readback:
+
+- **adb is ONLINE from the Orin** (`577674802 device`, shell as
+  `arduino` on the board's Debian). The ProArt `offline` was a
+  ProArt-host fault (usbipd/GlideX path), not the board: no power
+  problem, no missing first-run. Both earlier theories are dead.
+- The board carries its own toolchain (arduino-cli + zephyr core
+  0.51.0, openocd). Working recipe, exact: push sketch to the board
+  over adb; compile and upload **on the board** with
+  `TMPDIR=/home/arduino/tmpbuild` (required — the board's
+  arduino-cli defaults to the nonexistent Android path
+  /data/local/tmp); upload flashes the STM32U5 via the board's own
+  openocd/gpiod path (idcode verified, sketch slot 0x080F0000,
+  reset run). Full record: `~/unoq-lab/BRINGUP.md` on the ProArt.
+- The ProArt x86_64 core (1.1.0) also finished installing (toolchain
+  sha256-verified against the official index and relayed into
+  staging), so the ProArt route is ready whenever the board is
+  plugged back into it.
+- **The queue was remade for the board** (Casey's direction: the
+  remake is its own innovation): `deadband-link-unoq` — a header-only
+  C++ port of the deadband-link policy (deadband+heartbeat admission,
+  priority store-and-forward, windowed packer, γ+H=C ledger) plus a
+  Rust mirror, pinned decision-for-decision by a cross-check test.
+  Its bench sketch runs the full deadband-link scenario (6 channels,
+  1800 s simulated time) on-device. Host run of the identical code:
+  naive 520 packets / 1,200 drops / 92.6 s alarm latency vs policy
+  325 / 0 / 1.0 s — the sim's verdicts (520→312, 1,201→0,
+  85.8→2.2 s) reproduced in direction and magnitude.
+- The bench sketch **compiled on the board and was flashed**;
+  CPU execution post-reset is evidenced (openocd halt on the hello
+  sketch: PC in flash, live stack, thread mode).
+- **Still missing: the serial capture.** MCU serial has not been
+  read on any channel (host ttyACM0 with DTR, board monitor proxy
+  :7500, ttyHS1 busy behind arduino-router). So E1a's on-device
+  metrics line — above all the wall-clock for the 1800 s scenario —
+  is still owed; what is claimed is verified flash + verified
+  execution, not numbers. Next steps recorded in BRINGUP.md
+  (router RPC monitor session; vendor App path; brief router stop
+  to read ttyHS1 — the last needs the board's sudo password).
